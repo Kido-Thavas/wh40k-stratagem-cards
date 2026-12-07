@@ -1,0 +1,6 @@
+# 4K card PNGs are big (~2.5 MB each). Regenerate with scripts/extract_cards.py,
+# or attach them to GitHub Releases instead of committing them.
+cards/**/*.png
+__pycache__/
+*.pyc
+.DS_Store

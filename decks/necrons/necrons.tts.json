@@ -1,0 +1,1386 @@
+{
+ "ObjectStates": [
+  {
+   "Name": "DeckCustom",
+   "Nickname": "necrons stratagems",
+   "Transform": {
+    "posX": 0,
+    "posY": 1,
+    "posZ": 0,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+   },
+   "DeckIDs": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+   ],
+   "CustomDeck": {
+    "1": {
+     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/necrons_01.jpg",
+     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
+     "NumWidth": 10,
+     "NumHeight": 7,
+     "BackIsHidden": true,
+     "UniqueBack": false,
+     "Type": 0
+    },
+    "2": {
+     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/necrons_02.jpg",
+     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
+     "NumWidth": 10,
+     "NumHeight": 7,
+     "BackIsHidden": true,
+     "UniqueBack": false,
+     "Type": 0
+    }
+   },
+   "ContainedObjects": [
+    {
+     "Name": "CardCustom",
+     "Nickname": "BLOOD-FUELLED CRUELTY",
+     "CardID": 100,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "INSANITY\u2019S IRE",
+     "CardID": 101,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MASKS OF DEATH",
+     "CardID": 102,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MURDEROUS REANIMATIO",
+     "CardID": 103,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PITILESS HUNTERS",
+     "CardID": 104,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "THE SPOOR OF FRAILTY",
+     "CardID": 105,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE CONQUERING TYRA\u2026",
+     "CardID": 106,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE ETERNAL REVENAN",
+     "CardID": 107,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE HUNGRY VOI",
+     "CardID": 108,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE SUDDEN STOR",
+     "CardID": 109,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE UNDYING LEGIO\u2026",
+     "CardID": 110,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTOCOL OF THE VENGEFUL STA\u2026",
+     "CardID": 111,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "COUNTERTEMPORAL SHIF",
+     "CardID": 112,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CURSE OF THE CRYPTEK",
+     "CardID": 113,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CYNOSURE OF ERADICATIO",
+     "CardID": 114,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REACTIVE SUBROUTIN\u2026",
+     "CardID": 115,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SOLAR PULSE",
+     "CardID": 116,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUBOPTIMAL FACADE",
+     "CardID": 117,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "NANOSCARAB VIRUS",
+     "CardID": 118,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PHASE-SHIFT",
+     "CardID": 119,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "QUANTUM FLARE-SHIE\u2026",
+     "CardID": 120,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "TARGETING ALGORITH\u2026",
+     "CardID": 121,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ANIMUS CURSE",
+     "CardID": 122,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MICROSCARAB SWA\u2026",
+     "CardID": 123,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MOLECULAR TARGETI\u2026",
+     "CardID": 124,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "POTENTIALITY SYPHON",
+     "CardID": 125,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SYNERGISTIC EMPOWERME\u2026",
+     "CardID": 126,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNTAPPED POWER",
+     "CardID": 127,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DRIVEN TO BUTCHERY",
+     "CardID": 128,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "IMAGE OF DEATH",
+     "CardID": 129,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "METHODICAL MURDER",
+     "CardID": 130,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MORTIS PROTOCOLS",
+     "CardID": 131,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SPREADING MADNESS",
+     "CardID": 132,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNNATURAL AGGRESSI\u2026",
+     "CardID": 133,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BATHED IN BLOOD",
+     "CardID": 134,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "RUSH TO SLAUGHTER",
+     "CardID": 135,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SHADOW STALKERS",
+     "CardID": 136,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "TERRIFYING AMBUSH",
+     "CardID": 137,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DOMINANCE PROTOCO\u2026",
+     "CardID": 138,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "NANOSATURATION",
+     "CardID": 139,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "WILL OF THE CONQUERO",
+     "CardID": 140,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ANTI-PROXIMAL SUBROUTINE",
+     "CardID": 141,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CONTINUUM REALIGNMEN",
+     "CardID": 142,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DYNAMIC RECONFIGURATIO",
+     "CardID": 143,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HOLOGYRIC SIMULATION",
+     "CardID": 144,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "COSMIC PRECISION",
+     "CardID": 145,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DIMENSIONAL CORRIDO",
+     "CardID": 146,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ENTROPIC DAMPING",
+     "CardID": 147,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HYPERPHASIC RECA\u2026",
+     "CardID": 148,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "QUANTUM DEFLECTI\u2026",
+     "CardID": 149,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REANIMATION CRYPTS",
+     "CardID": 150,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ENSLAVED ARTIFICE",
+     "CardID": 151,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "NANOASSEMBLY PROTOCOL",
+     "CardID": 152,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SENTINELS OF ETERNI\u2026",
+     "CardID": 153,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUFFER NO RIVAL",
+     "CardID": 154,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "TERRITORIAL OBSESSION",
+     "CardID": 155,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "YOUR TIME IS NIGH",
+     "CardID": 156,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CHRONODISTORTION",
+     "CardID": 157,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DISHARMONISATION CASCA\u2026",
+     "CardID": 158,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ENTROPHASIC AURA TARGETIN",
+     "CardID": 159,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MASS TRANSMOGRIFICATIO",
+     "CardID": 160,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MOLECULAR EROSION",
+     "CardID": 161,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PHASE MELDING",
+     "CardID": 162,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "EVASIVE PROTOCOLS",
+     "CardID": 163,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "OMNILOCKED STRAFING",
+     "CardID": 164,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SWIFT AS DEATH",
+     "CardID": 165,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CHRONOSHIFT",
+     "CardID": 166,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DIMENSIONAL TUNN\u2026",
+     "CardID": 167,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ENDLESS SERVITUDE",
+     "CardID": 168,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MERCILESS RECLAMATIO",
+     "CardID": 200,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REACTIVE REPOSITION",
+     "CardID": 201,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNYIELDING FORMS",
+     "CardID": 202,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "COSMIC STORM",
+     "CardID": 203,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PARTICLE PULSE",
+     "CardID": 204,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUBSURFACE QUANTUMWEA\u2026",
+     "CardID": 205,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CONCENTRATED ATOMISATI\u2026",
+     "CardID": 206,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DISINTEGRATION BEA\u2026",
+     "CardID": 207,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DISRUPTION FIELDS",
+     "CardID": 208,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNWAVERING DEFENC",
+     "CardID": 209,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,969 @@
+{
+ "ObjectStates": [
+  {
+   "Name": "DeckCustom",
+   "Nickname": "emperors-children stratagems",
+   "Transform": {
+    "posX": 0,
+    "posY": 1,
+    "posZ": 0,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+   },
+   "DeckIDs": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154
+   ],
+   "CustomDeck": {
+    "1": {
+     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/emperors-children/emperors-children_01.jpg",
+     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/emperors-children/back.jpg",
+     "NumWidth": 10,
+     "NumHeight": 7,
+     "BackIsHidden": true,
+     "UniqueBack": false,
+     "Type": 0
+    }
+   },
+   "ContainedObjects": [
+    {
+     "Name": "CardCustom",
+     "Nickname": "DARK APPARITIONS",
+     "CardID": 100,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ECSTATIC SLAUGHTER",
+     "CardID": 101,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUSTAINED BY AGONY",
+     "CardID": 102,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SYCOPHANTIC SURGE",
+     "CardID": 103,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNCANNY REACTIONS",
+     "CardID": 104,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "VIOLENT CRESCENDO",
+     "CardID": 105,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ARMOUR OF ABHORREN\u2026",
+     "CardID": 106,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "EMBRACE THE PAIN",
+     "CardID": 107,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "MARTIAL PERFECTION",
+     "CardID": 108,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PROTECTION OF THE DARK PRIN\u2026",
+     "CardID": 109,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNBOUND ARROGANC",
+     "CardID": 110,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNSHAKEABLE OPPONEN\u2026",
+     "CardID": 111,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CATALYTIC STIMULUS",
+     "CardID": 112,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CLOSE-QUARTERS EXCRUCIATIO",
+     "CardID": 113,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CONTEMPTUOUS DISREGA\u2026",
+     "CardID": 114,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "EUPHORIC INSPIRATION",
+     "CardID": 115,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PRIDEFUL SUPERIORI\u2026",
+     "CardID": 116,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SINUOUS BREACH",
+     "CardID": 117,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DELIGHT IN AGONY",
+     "CardID": 118,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PSYCHEDELIC SOULFLAM",
+     "CardID": 119,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "WARP PLUNGE",
+     "CardID": 120,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ABSOLUTE SENSORY OVERLO\u2026",
+     "CardID": 121,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "AGONISED CACOPHONY",
+     "CardID": 122,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "POSSESSIVE MANIA",
+     "CardID": 123,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CAPRICIOUS REACTION",
+     "CardID": 124,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "COMBAT STIMMS",
+     "CardID": 125,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CRUEL RAIDERS",
+     "CardID": 126,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DARK VIGOUR",
+     "CardID": 127,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HONOUR THE PRINCE",
+     "CardID": 128,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "VIOLENT EXCESS",
+     "CardID": 129,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CRUEL BLADESMAN",
+     "CardID": 130,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CUT DOWN THE WEAK",
+     "CardID": 131,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DEATH ECSTASY",
+     "CardID": 132,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DEFT PARRY",
+     "CardID": 133,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "INCESSANT VIOLENCE",
+     "CardID": 134,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "TERRIFYING SPECTACL",
+     "CardID": 135,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ADVANCE AND CLAIM",
+     "CardID": 136,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CEASELESS ONSLAUG\u2026",
+     "CardID": 137,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DYNAMIC BREAKTHROUG",
+     "CardID": 138,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ONTO THE NEXT",
+     "CardID": 139,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "OUTFLANKING STRIK",
+     "CardID": 140,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REACTIVE DISEMBARKATIO",
+     "CardID": 141,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BEAUTIFUL DEATH",
+     "CardID": 142,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DEVOTED DUELLISTS",
+     "CardID": 143,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DIABOLIC MAJESTY",
+     "CardID": 144,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HEIGHTENED JEALOUSY",
+     "CardID": 145,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REFUSAL TO BE OUTDON",
+     "CardID": 146,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "VENGEFUL SURGE",
+     "CardID": 147,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HONOUR IS FOR FOOLS",
+     "CardID": 148,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "INTOXICATED BY TRIUMP",
+     "CardID": 149,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SINGLE-MINDED STRIK",
+     "CardID": 150,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "ALLURING GROTESQUERI",
+     "CardID": 151,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CLOYING CORRUPTI\u2026",
+     "CardID": 152,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "EAGER FOR MORE",
+     "CardID": 153,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "VYING FOR VICTORY",
+     "CardID": 154,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    }
+   ]
+  }
+ ]
+}

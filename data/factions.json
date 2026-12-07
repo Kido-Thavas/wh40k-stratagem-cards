@@ -1,0 +1,221 @@
+{
+  "edition": "11th",
+  "data_source_note": "Counts from lexmechanic.com data snapshot 2026-10-26; fill 'detachments' as you add them.",
+  "core": {
+    "slug": "core",
+    "name": "Core",
+    "group": "Core",
+    "stratagems_expected": 11,
+    "status": "cards-done",
+    "detachments": []
+  },
+  "factions": [
+    {
+      "slug": "adepta-sororitas",
+      "name": "Adepta Sororitas",
+      "group": "Imperium",
+      "stratagems_expected": 44,
+      "detachments_expected": 10,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "adeptus-custodes",
+      "name": "Adeptus Custodes",
+      "group": "Imperium",
+      "stratagems_expected": 49,
+      "detachments_expected": 15,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "adeptus-mechanicus",
+      "name": "Adeptus Mechanicus",
+      "group": "Imperium",
+      "stratagems_expected": 63,
+      "detachments_expected": 13,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "astra-militarum",
+      "name": "Astra Militarum",
+      "group": "Imperium",
+      "stratagems_expected": 65,
+      "detachments_expected": 13,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "grey-knights",
+      "name": "Grey Knights",
+      "group": "Imperium",
+      "stratagems_expected": 53,
+      "detachments_expected": 11,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "agents-of-the-imperium",
+      "name": "Agents of the Imperium",
+      "group": "Imperium",
+      "stratagems_expected": 38,
+      "detachments_expected": 7,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "imperial-knights",
+      "name": "Imperial Knights",
+      "group": "Imperium",
+      "stratagems_expected": 39,
+      "detachments_expected": 8,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "space-marines",
+      "name": "Space Marines",
+      "group": "Imperium",
+      "stratagems_expected": 158,
+      "detachments_expected": 39,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "chaos-daemons",
+      "name": "Chaos Daemons",
+      "group": "Chaos",
+      "stratagems_expected": 66,
+      "detachments_expected": 14,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "chaos-knights",
+      "name": "Chaos Knights",
+      "group": "Chaos",
+      "stratagems_expected": 39,
+      "detachments_expected": 8,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "chaos-space-marines",
+      "name": "Chaos Space Marines",
+      "group": "Chaos",
+      "stratagems_expected": 105,
+      "detachments_expected": 20,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "death-guard",
+      "name": "Death Guard",
+      "group": "Chaos",
+      "stratagems_expected": 57,
+      "detachments_expected": 13,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "emperors-children",
+      "name": "Emperor's Children",
+      "group": "Chaos",
+      "stratagems_expected": 55,
+      "detachments_expected": 11,
+      "status": "cards-done",
+      "detachments": []
+    },
+    {
+      "slug": "thousand-sons",
+      "name": "Thousand Sons",
+      "group": "Chaos",
+      "stratagems_expected": 57,
+      "detachments_expected": 12,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "world-eaters",
+      "name": "World Eaters",
+      "group": "Chaos",
+      "stratagems_expected": 47,
+      "detachments_expected": 10,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "aeldari",
+      "name": "Aeldari",
+      "group": "Xenos",
+      "stratagems_expected": 95,
+      "detachments_expected": 20,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "drukhari",
+      "name": "Drukhari",
+      "group": "Xenos",
+      "stratagems_expected": 62,
+      "detachments_expected": 14,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "genestealer-cults",
+      "name": "Genestealer Cults",
+      "group": "Xenos",
+      "stratagems_expected": 57,
+      "detachments_expected": 12,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "leagues-of-votann",
+      "name": "Leagues of Votann",
+      "group": "Xenos",
+      "stratagems_expected": 59,
+      "detachments_expected": 12,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "necrons",
+      "name": "Necrons",
+      "group": "Xenos",
+      "stratagems_expected": 79,
+      "detachments_expected": 16,
+      "status": "cards-done",
+      "detachments": []
+    },
+    {
+      "slug": "orks",
+      "name": "Orks",
+      "group": "Xenos",
+      "stratagems_expected": 48,
+      "detachments_expected": 17,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "tau-empire",
+      "name": "T'au Empire",
+      "group": "Xenos",
+      "stratagems_expected": 39,
+      "detachments_expected": 9,
+      "status": "todo",
+      "detachments": []
+    },
+    {
+      "slug": "tyranids",
+      "name": "Tyranids",
+      "group": "Xenos",
+      "stratagems_expected": 67,
+      "detachments_expected": 14,
+      "status": "todo",
+      "detachments": []
+    }
+  ]
+}
