@@ -9,7 +9,8 @@ GROUP_COLORS = {"Core": (12, 62, 122), "Imperium": (150, 105, 10),
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "")).strip("-")
 def load_factions():
-    d = json.load(open(ROOT / "data" / "factions.json"))
+    with (ROOT / "data" / "factions.json").open() as handle:
+        d = json.load(handle)
     return [d["core"]] + d["factions"]
 
 def find_source_pdf(faction, root=ROOT):

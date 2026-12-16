@@ -1,0 +1,101 @@
+name: Build faction
+
+on:
+  workflow_dispatch:
+    inputs:
+      faction:
+        description: Faction slug from data/factions.json
+        required: true
+        type: string
+      height:
+        description: Card height in pixels
+        required: true
+        default: "4096"
+        type: choice
+        options:
+          - "4096"
+          - "2048"
+      include_rules:
+        description: Build rules and enhancement cards
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Validate faction
+        id: validate
+        env:
+          FACTION: ${{ inputs.faction }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          faction = os.environ["FACTION"].strip()
+          data = json.loads(Path("data/factions.json").read_text())
+          slugs = {item["slug"] for item in [data["core"], *data["factions"]]}
+          if faction not in slugs:
+              raise SystemExit(
+                  f"Unknown faction '{faction}'. Choose one of: {', '.join(sorted(slugs))}"
+              )
+          with open(os.environ["GITHUB_OUTPUT"], "a") as handle:
+              handle.write(f"slug={faction}\n")
+          print(f"Building {faction}")
+          PY
+
+      - name: Scaffold faction
+        env:
+          FACTION: ${{ steps.validate.outputs.slug }}
+        run: python scripts/scaffold.py
+
+      - name: Build faction
+        env:
+          FACTION: ${{ steps.validate.outputs.slug }}
+          HEIGHT: ${{ inputs.height }}
+          INCLUDE_RULES: ${{ inputs.include_rules }}
+        run: |
+          args=( "$FACTION" --height "$HEIGHT" )
+          if [ "$INCLUDE_RULES" != "true" ]; then
+            args+=( --no-rules )
+          fi
+          python scripts/build_faction.py "${args[@]}"
+
+      - name: Rewrite TTS URLs
+        env:
+          FACTION: ${{ inputs.faction }}
+        run: python scripts/rewrite_urls.py "${{ github.repository_owner }}" "${{ github.event.repository.name }}" "${{ github.ref_name }}"
+
+      - name: Print status
+        run: python scripts/status.py
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.faction }}-${{ github.run_id }}
+          path: |
+            decks/${{ inputs.faction }}/
+            decks/${{ inputs.faction }}-rules/
+          if-no-files-found: warn
+          retention-days: 30
