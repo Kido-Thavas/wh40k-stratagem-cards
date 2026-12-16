@@ -18,5 +18,5 @@ if pdfs: run("extract_cards.py", pdfs[0], f"../cards/{a.slug}", "--height", a.he
 else: print(f"! no stratagem PDF at sources/*/{a.slug}/{a.slug}.pdf - print it from the generator and drop it there")
 if a.slug != "core":
     run("make_rules_cards.py", a.slug, "--height", a.height)
-    run("build_deck.py", f"{a.slug}-rules", "--cards", f"../cards/{a.slug}/rules", "--recursive", "--back", a.slug, "--base-url", f"{base}/{a.slug}-rules")
+    run("build_deck.py", f"{a.slug}-rules", "--cards", f"../cards/{a.slug}", "--kinds", "army-rule,detachment-rule,enhancements", "--back", a.slug, "--base-url", f"{base}/{a.slug}-rules")
 print("done:", a.slug)

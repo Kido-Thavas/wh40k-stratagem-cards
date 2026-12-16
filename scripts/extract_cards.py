@@ -4,11 +4,31 @@ Text is vector, so cards are re-rendered (not upscaled) and stay sharp.
 
   python scripts/extract_cards.py sources/xenos/necrons/necrons.pdf cards/necrons
 Options: --pages 1-3   only some pages        --height 4096   output height
-Resumable: existing files are skipped.  Needs: pip install pypdfium2 pillow"""
+Cards are filed per detachment: <out>/<detachment>/stratagems/NN_name.png (detachment looked up by card title in
+data/stratagems/<faction>.json, faction = name of the out folder, or --faction). Unmatched cards go to <out>/_unsorted/stratagems/.
+Resumable: existing files are skipped; cards left flat by older versions are moved into place instead of re-rendered.
+Needs: pip install pypdfium2 pillow"""
 import argparse, json, re, pathlib
 import pypdfium2 as pdfium
 from PIL import Image
-from common import X0, Y0, CW, CH, OUT_W, OUT_H, slugify
+from common import ROOT, X0, Y0, CW, CH, OUT_W, OUT_H, slugify
+
+def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
+
+def load_names(faction):
+    p = ROOT / "data" / "stratagems" / f"{faction}.json"
+    if not p.exists(): return []
+    return [(slugify(d["name"]), norm(s["name"]), s["name"]) for d in json.load(open(p))["detachments"] for s in d["stratagems"]]
+
+def pick(title, names, used):
+    t = norm(title.replace("…", ""))
+    if not t: return None, None
+    for exact in (True, False):          # exact name first, then the truncated-title prefix match
+        for i, (det, name, full) in enumerate(names):
+            if i in used: continue
+            if (name == t) if exact else (name.startswith(t) or t.startswith(name)):
+                used.add(i); return det, full
+    return None, None
 
 def cell_text(tp, ph, r, c, top_off=0, height=CH, left_pad=0, right_pad=0):
     left = X0 + c * CW + left_pad
@@ -19,9 +39,11 @@ def cell_text(tp, ph, r, c, top_off=0, height=CH, left_pad=0, right_pad=0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pdf"); ap.add_argument("out")
-    ap.add_argument("--pages", default=None); ap.add_argument("--height", type=int, default=OUT_H)
+    ap.add_argument("--pages", default=None); ap.add_argument("--faction", default=None); ap.add_argument("--height", type=int, default=OUT_H)
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    names = load_names(a.faction or out.resolve().name); used, per, unsorted = set(), {}, []
+    if not names: print("! no data/stratagems/<faction>.json found: cards will go to _unsorted")
     pdf = pdfium.PdfDocument(a.pdf)
     lo, hi = 1, len(pdf)
     if a.pages:
@@ -40,8 +62,15 @@ def main():
             slug = slugify(title.replace("…", "")).replace("-", "_").title() or f"card{n}"
             seen[slug] = seen.get(slug, 0) + 1
             if seen[slug] > 1: slug += f"_{seen[slug]}"
-            fn = out / f"{n:02d}_{slug}.png"
-            index.append({"file": fn.name, "title": title, "page": pg, "cell": cell})
+            old = out / f"{n:02d}_{slug}.png"                      # flat layout of earlier versions (truncated-title name)
+            det, full = pick(title, names, used)
+            det = det or "_unsorted"
+            if full: title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
+            if det == "_unsorted": unsorted.append(title)
+            per[det] = per.get(det, 0) + 1
+            fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
+            index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "page": pg, "cell": cell})
+            if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
             if fn.exists(): continue
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
@@ -50,4 +79,6 @@ def main():
             print(fn.name, flush=True)
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
+    print({d: c for d, c in per.items()})
+    if unsorted: print(f"! {len(unsorted)} card(s) not matched to a detachment (in _unsorted): {unsorted}")
 if __name__ == "__main__": main()

@@ -3,7 +3,8 @@
   python scripts/make_rules_cards.py necrons emperors-children      # chosen factions
   python scripts/make_rules_cards.py --all --height 2048            # everything, smaller
 Options: --kinds army,detachment,enhancement   --include-boarding   --height 4096
-Output: cards/<faction>/rules/{army,detachments/<det>,enhancements/<det>}/NN_name.png (+ index.json). Resumable."""
+Output: cards/<faction>/army-rule/ and cards/<faction>/<detachment>/{detachment-rule,enhancements}/NN_name.png (+ index-rules.json).
+Resumable; cards from the old cards/<faction>/rules/... layout are moved into place."""
 import argparse, csv, io, json, re, pathlib
 import rules_lib as rc
 from common import ROOT, slugify
@@ -28,23 +29,26 @@ def main():
         if "army" in kinds:
             for x in A:
                 if x["faction_id"] == fid:
-                    jobs.append((fid, "army", "army", x["name"], "Army Rule – " + fname[fid], x["legend"], x["description"], ("ARMY", ""), None, (), []))
+                    jobs.append((fid, "army-rule", "army", x["name"], "Army Rule – " + fname[fid], x["legend"], x["description"], ("ARMY", ""), None, (), []))
         if "detachment" in kinds:
             for x in DA:
                 if x["faction_id"] == fid and not boarding(x["detachment_id"]):
                     d = det.get(x["detachment_id"], {}); ch = [c.strip() for c in (d.get("force_disposition") or "").split(",") if c.strip()]
-                    jobs.append((fid, f"detachments/{slugify(x['detachment'])}", "detachment", x["name"], "Detachment Rule – " + x["detachment"], x["legend"], x["description"], (d.get("dp") or "BA", "DP"), fname[fid], ch, []))
+                    jobs.append((fid, f"{slugify(x['detachment'])}/detachment-rule", "detachment", x["name"], "Detachment Rule – " + x["detachment"], x["legend"], x["description"], (d.get("dp") or "BA", "DP"), fname[fid], ch, []))
         if "enhancement" in kinds:
             for x in E:
                 if x["faction_id"] == fid and not boarding(x["detachment_id"]):
-                    jobs.append((fid, f"enhancements/{slugify(x['detachment'])}", "enhancement", x["name"], "Enhancement – " + x["detachment"], x["legend"], x["description"], (x["cost"], "PTS"), fname[fid], ["Upgrade"] if x["upgrade"] == "true" else [], leader(x)))
+                    jobs.append((fid, f"{slugify(x['detachment'])}/enhancements", "enhancement", x["name"], "Enhancement – " + x["detachment"], x["legend"], x["description"], (x["cost"], "PTS"), fname[fid], ["Upgrade"] if x["upgrade"] == "true" else [], leader(x)))
     index = {}; n = {}
     for fid, sub, kind, title, banner, legend, desc, box, foot, chips, extra in jobs:
-        s = fslug[fid]; out = ROOT / "cards" / s / "rules" / sub; out.mkdir(parents=True, exist_ok=True)
+        s = fslug[fid]; out = ROOT / "cards" / s / sub; out.mkdir(parents=True, exist_ok=True)
+        d = sub.split("/")[0]; oldsub = "army" if kind == "army" else (f"detachments/{d}" if kind == "detachment" else f"enhancements/{d}")
         n[(s, sub)] = n.get((s, sub), 0) + 1; fn = out / f"{n[(s, sub)]:02d}_{slugify(title)}.png"
-        index.setdefault(s, []).append({"file": str(fn.relative_to(ROOT)), "kind": kind, "title": title, "context": banner})
+        index.setdefault(s, []).append({"file": fn.relative_to(ROOT / "cards" / s).as_posix(), "kind": kind, "title": title, "context": banner})
+        old = ROOT / "cards" / s / "rules" / oldsub / fn.name          # layout of earlier versions
+        if old.exists() and not fn.exists(): old.rename(fn); print("moved", old.name, flush=True)
         if fn.exists() or fn.with_name(fn.stem + "_1.png").exists(): continue
         rc.build(tpl, kind, title.upper(), banner, legend, desc, fn, box, foot, chips, extra, H=a.height); print(fn.name, flush=True)
-    for s, v in index.items(): json.dump(v, open(ROOT / "cards" / s / "rules" / "index.json", "w"), indent=1, ensure_ascii=False)
+    for s, v in index.items(): json.dump(v, open(ROOT / "cards" / s / "index-rules.json", "w"), indent=1, ensure_ascii=False)
     print({s: len(v) for s, v in index.items()})
 if __name__ == "__main__": main()

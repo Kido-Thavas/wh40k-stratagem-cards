@@ -16,7 +16,8 @@ stratagem-print PDFs. Card text is vector, so cards are re-rendered at high reso
 ```
 data/factions.json        every faction (+ detachments as you add them), expected counts, status
 sources/<group>/<faction>/ source print-tool PDFs
-cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases)
+cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases), filed as
+                          army-rule/ and <detachment>/{detachment-rule,stratagems,enhancements}/
 decks/<faction>/          TTS deck sheets (10x7), back, <faction>.tts.json
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status

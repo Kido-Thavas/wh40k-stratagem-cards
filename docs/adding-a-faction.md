@@ -19,12 +19,22 @@
 - Deck JSON (`decks/<faction>/<faction>.tts.json`) cards carry the full rules text in their Description, so hovering a card in TTS shows it.
 `scripts/scaffold.py` now builds `cards/<faction>/<detachment>/` folders for every detachment.
 
+## Card folders
+```
+cards/<faction>/army-rule/
+cards/<faction>/<detachment>/detachment-rule/
+cards/<faction>/<detachment>/stratagems/
+cards/<faction>/<detachment>/enhancements/
+```
+Stratagems are filed by matching each card title against `data/stratagems/<faction>.json`; check the printed per-detachment counts against `data/factions.json`, and any `_unsorted` warning.
+One detachment as its own TTS deck: `python scripts/build_deck.py necrons-canoptek-court --cards cards/necrons --detachment canoptek-court --kinds all --back necrons`.
+
 ## Army rules, detachment rules and enhancements
 Generated from the Wahapedia CSV export (`data/source/wahapedia/`), no PDF needed:
 ```bash
 python scripts/make_rules_cards.py necrons emperors-children         # 4K, ~1 min per 10 cards
 python scripts/make_rules_cards.py --all --height 2048               # everything, smaller/faster
-python scripts/build_deck.py necrons-rules --cards cards/necrons/rules --recursive --back necrons
+python scripts/build_deck.py necrons-rules --cards cards/necrons --kinds army-rule,detachment-rule,enhancements --back necrons
 ```
 Card styles: army rule (teal, ARMY tag), detachment rule (purple, DP cost + force disposition footer),
 enhancement (gold, points cost, UPGRADE / LEADER info). Add `--include-boarding` for Boarding Actions items.

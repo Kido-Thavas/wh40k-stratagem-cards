@@ -14,7 +14,7 @@ and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted 
 - Rules/enhancement cards from CSVs: `python scripts/make_rules_cards.py necrons emperors-children [--height 2048] [--include-boarding]`
 - Backs: final coloured designs live in `backs/<slug>.png` (one per faction, 1512x2112). There is no generator script; `build_deck.py` resizes them to `decks/<slug>/back.jpg`. Replace a PNG and re-run `build_deck.py` to change a back.
 - TTS decks: `python scripts/build_deck.py <slug> --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<slug>`
-  (rules decks: `build_deck.py <slug>-rules --cards cards/<slug>/rules --recursive --back <slug>`)
+  (rules decks: `build_deck.py <slug>-rules --cards cards/<slug> --kinds army-rule,detachment-rule,enhancements --back <slug>`)
 - After changing deck output: `python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards`; `python scripts/status.py` for the README table.
 
 ## Conventions / gotchas
@@ -30,3 +30,6 @@ See `.ai/handoffs/` (latest record + resume brief in `.ai/briefs/`) and "Open it
 
 ## Working with Claude on claude.ai
 The chat sandbox has no network, GitHub/DeepSeek block fetching, and web_fetch can return huge pages. Supply assets as uploads (PDFs, CSV exports, SVG zips) instead of links.
+
+## Card folder layout
+`cards/<faction>/army-rule/` and `cards/<faction>/<detachment>/{detachment-rule,stratagems,enhancements}/`. `extract_cards.py` files each stratagem by looking its title up in `data/stratagems/<faction>.json`; cards it cannot match land in `_unsorted/stratagems/` (printed as a warning). Old flat or `rules/...` layouts are moved into place on the next run. One detachment as a TTS deck: `build_deck.py <faction>-<det> --cards cards/<faction> --detachment <det> --kinds all --back <faction>`.
