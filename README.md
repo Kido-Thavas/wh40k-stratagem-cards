@@ -41,6 +41,8 @@ python scripts/extract_cards.py sources/xenos/necrons/necrons.pdf cards/necrons 
 python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons
 ```
 See [docs/tabletop-simulator.md](docs/tabletop-simulator.md) and [docs/adding-a-faction.md](docs/adding-a-faction.md).
+For a reusable guide to creating and maintaining GitHub projects, see
+[docs/repository-creation-playbook.md](docs/repository-creation-playbook.md).
 
 ## GitHub Actions
 
