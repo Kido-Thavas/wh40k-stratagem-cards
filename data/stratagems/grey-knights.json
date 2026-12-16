@@ -1,0 +1,920 @@
+{
+ "faction": "Grey Knights",
+ "slug": "grey-knights",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Argent Assault",
+   "stratagems": [
+    {
+     "id": "000010921003",
+     "name": "A THREAT ENDED",
+     "flavor": "Paladins, more than even their brother Grey Knights, must strive to lay low those heretical champions from whom the taint of damnation spreads to threaten the Imperium.",
+     "cp": 1,
+     "type": "Argent Assault Stratagem",
+     "group": "GREY KNIGHTS - Argent Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly PALADIN SQUAD unit is selected to fight.",
+     "target": "That <b>PALADIN SQUAD</b> unit.",
+     "effect": "Your unit’s melee attacks have [PRECISION].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010921004",
+     "name": "AURA OF VENGEANCE",
+     "flavor": "Chanting incantations of vengeful wrath, the Paladins cursethose who strike at them to be laid low by their own strength and hatred.",
+     "cp": 1,
+     "type": "Argent Assault Stratagem",
+     "group": "GREY KNIGHTS - Argent Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly PALADIN SQUAD unit.",
+     "target": "That <b>PALADIN SQUAD</b> unit.",
+     "effect": "That enemy unit’s melee attacks have [HAZARDOUS].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010921002",
+     "name": "TRUESILVER AEGIS",
+     "flavor": "Layered into the Paladins’ armour by shriven seers and blessed saints, these potent wards of abjuration turn aside attacks both supernatural and mundane.",
+     "cp": 1,
+     "type": "Argent Assault Stratagem",
+     "group": "GREY KNIGHTS - Argent Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly PALADIN SQUAD unit suffers a mortal wound.",
+     "target": "That <b>PALADIN SQUAD</b> unit.",
+     "effect": "Your unit has Feel No Pain 4+ against mortal wounds.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Augurium Task Force",
+   "stratagems": [
+    {
+     "id": "000010365002",
+     "name": "AGGRESSIVE ANTICIPATION",
+     "flavor": "Already knowing, blow-for-blow, how the battle they fight is predicted to play out, the Grey Knights take full advantage of their supernatural insight.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One GREY KNIGHTS PSYKER unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Your unit’s attacks can re-roll hit rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010365003",
+     "name": "APPOINTED HOUR",
+     "flavor": "This moment was foreseen in an age before the Imperium itself. Now, that ancient fragment of foretelling is put to deadly use.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Grey Knights Psyker unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010365004",
+     "name": "FOREWARNED EVASION",
+     "flavor": "These warriors have received warning of the possible junctures of fate at which they are struck down. Such intelligence allows them to avoid their destiny.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Walker unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010365007",
+     "name": "MIRAGE OF ECHOES",
+     "flavor": "Fragments of futures never to be are projected into the minds of the foe to make it seem that the Grey Knights are where they are not.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "The Reinforcements step of your opponent’s Movement phase, just after an enemy unit is set up.",
+     "target": "One Grey Knights Psyker unit from your army that is within 12\" of that enemy unit and is not within Engagement Range of one or more enemy units.",
+     "effect": "If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010365005",
+     "name": "NECESSARY END",
+     "flavor": "Sometimes, the ultimate sacrifice is required in the Emperor's name, yet with sufficient foresight, even death can be made to serve the Grey Knights' cause.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6. If the result is greater than the current battle round number, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010365006",
+     "name": "REDIRECTED STRIKE",
+     "flavor": "Precognitive intelligence, strategic cunning and potent psychic power allow these Grey Knights to be virtually in two places simultaneously.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Augurium Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "End of your Command phase.",
+     "target": "One Grey Knights Psyker unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.<br><br><b>Designer’s Note:</b> <i>This Stratagem lets players utilise abilities that retain control of objective markers and react to their missions and objectives with this unit.</i>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Baneslayer Strike",
+   "stratagems": [
+    {
+     "id": "000009494002",
+     "name": "ARMOURED AEGIS",
+     "flavor": "This warrior stands indomitable, a shining tower of strength amidst a maelstrom of foes.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Baneslayer Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One GREY KNIGHTS CHARAcTER model from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your model has the Feel No Pain 4+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009494005",
+     "name": "PSYBOLT AMMUNITION",
+     "flavor": "By entreating the machine spirit of his weapon with psychic incantations, a battle-brother can infuse it's already deadly payload with explosive mental energy.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "GREY KNIGHTS - Baneslayer Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of storm bolters equipped by models in your unit by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009494004",
+     "name": "RELENTLESS BOARDERS",
+     "flavor": "Once aboard the enemy vessel, the elite of the Grey Knights press forward relentlessly, even their momentary withdrawals only presaging another aggressive push into the next chamber.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Baneslayer Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that has not been selected to charge this phase.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009494003",
+     "name": "SANCTIC CIRCLE",
+     "flavor": "Through focused psychic might, this warrior cleanses and wards a vital location against the foe.",
+     "cp": 2,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Baneslayer Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One GREY KNIGHTS CHARAcTER or PALADIN SqUAD unit from your army.",
+     "effect": "Select one objective marker within 9” of and visible to your unit. If that objective marker does not have any enemy models within range of it (excluding Battle-shocked models), your unit must take a Leadership test, subtracting 1 from the result if that objective marker is Secured by your opponent’s army. If that test is passed, that objective marker is no longer considered Secured by your opponent’s army and is Secured by your army.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Banishers",
+   "stratagems": [
+    {
+     "id": "000010357005",
+     "name": "CELERITY",
+     "flavor": "Tried and tested tactical battlefield magick, this working accelerates its casters' swiftness of thought and movement to preternatural levels.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Grey Knights Psyker Infantry unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010357004",
+     "name": "CHAOS BANE",
+     "flavor": "The Grey Knights reserve their greatest loathing and most potent rites of banishment for those who serve the Ruinous Powers.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Grey Knights Psyker unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [ANTI-CHAOS 4+] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010357006",
+     "name": "CIRCLE OF SANCTUARY",
+     "flavor": "Autolaunchers on this warrior's armour dispense airbursting canisters of blessed waters to create an instant zone of warding against hostile manifestations.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your opponent’s Movement phase.",
+     "target": "One Grey Knights Character model from your army.",
+     "effect": "Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" horizontally of your model.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010357002",
+     "name": "HEXWROUGHT REPRISAL",
+     "flavor": "Hexagrammic wards worked into this warrior’s wargear blaze to life, bringing down a potent empyric curse upon those who dared seek to harm him.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "End of any phase.",
+     "target": "One Grey Knights Psyker unit from your army that is on the battlefield and suffered one or more mortal wounds this phase.",
+     "effect": "Select one enemy unit which inflicted one or more mortal wounds on your unit this phase, then roll a number of dice equal to the number of mortal wounds your unit suffered this phase: for each 2+, that enemy unit suffers one mortal wound (to a maximum of 6 mortal wounds). These mortal wounds are Psychic Attacks.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010357007",
+     "name": "SHADOW OF ANARCH",
+     "flavor": "This muttered incantation conjures a sympathetic shadow of the true darkness beneath Mount Anarch, through which the Grey Knights stride fearlessly to emerge elsewhere than where they began.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Grey Knights Psyker unit from your army that is within 8\" of that enemy unit and is not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to 6\" or, if it has the Deep Strike ability, it can be placed into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010357003",
+     "name": "WARDING CHANT",
+     "flavor": "The Grey Knights maintain a tireless chant of warding magicks that turn aside the blasts and blades of even the most skilled foes.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Banishers",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Psyker unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability against attacks with an unmodified Damage characteristic of 1.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Brotherhood Strike",
+   "stratagems": [
+    {
+     "id": "000010349003",
+     "name": "COMBAT MANIFESTATION",
+     "flavor": "Extensive training helps these battle-brothers to burst from the Warp recklessly close to their foes without the risk of catastrophic recorporeation.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Grey Knights unit from your army that is arriving using the Deep Strike ability this phase.",
+     "effect": "Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010349005",
+     "name": "DUTY UNENDING",
+     "flavor": "There are always more threats than the templars of Titan can attend to at once. They must strike swiftly before redeploying to the following critical combat.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit within Engagement Range of one or more Grey Knights units from your army Falls Back.",
+     "target": "One of those <b>GREY KNIGHTS</b> units that is not within Engagement Range of one or more enemy units.",
+     "effect": "If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010349007",
+     "name": "EXPEDITIOUS EXIT",
+     "flavor": "Pragmatists well aware of their irreplaceable value, the warriors of Titan will not spend themselves needlessly in losing battles.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Grey Knights Psyker Infantry unit from your army.",
+     "effect": "If every model in your unit has the Deep Strike ability, remove your unit from the battlefield and place it into Strategic Reserves.<br><br><b>Designer’s Note:</b> <i>This Stratagem allows you to remove a unit in addition to those removed using the Gate of Infinity rule, and it allows you to remove a unit within Engagement Range of one or more enemy units.</i>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010349004",
+     "name": "PURGATION PATTERN",
+     "flavor": "Employing an overlapping fire pattern coupled with destructive cantrips, the Grey Knights fill the target zone with an inescapable hail of death.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Grey Knights unit from your army that was set up using the Deep Strike ability this turn and has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010349006",
+     "name": "SHINING VEIL",
+     "flavor": "Chanting words of sorcerous concealment, the Grey Knights gather a blinding psychic shroud around themselves through which no foe can see.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights unit that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit has the Stealth ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010349002",
+     "name": "TRUESILVER CHANNELLING",
+     "flavor": "Chanting words of abjuration, the Grey Knights pour their psychic might into their weapons until they burn with a sorcerous flame.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Brotherhood Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Grey Knights Infantry unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, Psychic weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Fires of Purgation",
+   "stratagems": [
+    {
+     "id": "000010925003",
+     "name": "FOCUSED IMMOLATION",
+     "flavor": "Concentrating their fire on a single luckless target and pouring all their psychic might into every shot, the Purgators sear their victims from existence as though cauterising an infested wound in the flesh of realspace.",
+     "cp": 1,
+     "type": "Fires of Purgation Stratagem",
+     "group": "GREY KNIGHTS - Fires of Purgation",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly PURGATION SQUAD unit is selected to shoot.",
+     "target": "That <b>PURGATION SQUAD</b> unit.",
+     "effect": "Select one enemy unit. Your unit’s ranged attacks that target that unit have:<ul><li>[DEVASTATING WOUNDS].</li><li>[SUSTAINED HITS 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010925002",
+     "name": "SOUL-LOCKED",
+     "flavor": "Once these warriors have acquired a spiritual target lock upon the animus of their enemies, they can hammer them with deadly fire, no matter the circumstances.",
+     "cp": 1,
+     "type": "Fires of Purgation Stratagem",
+     "group": "GREY KNIGHTS - Fires of Purgation",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly PURGATION SQUAD unit is selected to make a fall-back move.",
+     "target": "That <b>PURGATION SQUAD</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to shoot.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010925004",
+     "name": "SPIRITSEAR",
+     "flavor": "With their spiritual armour shattered along with that of their physical forms, the very souls of the enemy fall prey to the devastating fire of the Purgators.",
+     "cp": 1,
+     "type": "Fires of Purgation Stratagem",
+     "group": "GREY KNIGHTS - Fires of Purgation",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly PURGATION SQUAD unit has shot.",
+     "target": "That <b>PURGATION SQUAD</b> unit.",
+     "effect": "Select one battle-shocked enemy unit hit by those attacks. That enemy unit suffers D3+1 mortal wounds.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Hallowed Conclave",
+   "stratagems": [
+    {
+     "id": "000010353002",
+     "name": "GIANTS OF THE BATTLEFIELD",
+     "flavor": "Seeming to loom impossibly large in the minds of their foes, the Grey Knights employ the sheer force of their presence to overwhelm the enemy.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Grey Knights Terminator unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010353005",
+     "name": "GRIND THEM UNDERFOOT",
+     "flavor": "A psychic shock wave drives foes to their knees at the moment before the Terminators' armoured mass smashes into them with killing force.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, just after a Grey Knights Terminator unit from your army ends a Charge move.",
+     "target": "That <b>GREY KNIGHTS</b> unit.",
+     "effect": "Select one enemy unit within Engagement Range of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010353004",
+     "name": "POINT-BLANK PURGATION",
+     "flavor": "Confident in the unbeatable protection of their armour and wards, the Terminators rake their foes with mass reactives at perilously close range.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Grey Knights Infantry unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, storm bolter weapons equipped by models in your unit have the [PISTOL] and [TWIN-LINKED] abilities.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010353006",
+     "name": "PRECOGNITIVE STRATEGIES",
+     "flavor": "The psychic abilities of these battle-brothers are turned toward predicting the foe's actions even before their enemies know what they will do.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Grey Knights Infantry unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010353007",
+     "name": "SHINING RESOLVE",
+     "flavor": "Undimmed by pain, hardship or horror, the Grey Knights will to see their duty done burns as bright as a purifying flame.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010353003",
+     "name": "UNENDING FIDELITY",
+     "flavor": "Unto their last breath and sometimes even beyond, the templars of Titan strive to fight on in the Emperor’s name.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Hallowed Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not shot or fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can shoot or fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Immaterial Interdiction",
+   "stratagems": [
+    {
+     "id": "000010929002",
+     "name": "BLADES FROM THE BEYOND",
+     "flavor": "With exceptional skill, these Interceptors teleport perilously close to their foes, bursting from the Immaterium into their very midst with lethal force.",
+     "cp": 1,
+     "type": "Immaterial Interdiction Stratagem",
+     "group": "GREY KNIGHTS - Immaterial Interdiction",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly INTERCEPTOR SQUAD unit that made a charge move this turn is selected to fight.",
+     "target": "That <b>INTERCEPTOR SQUAD</b> unit.",
+     "effect": "Your unit’s melee attacks have [LANCE].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010929003",
+     "name": "BY THOUGHT ALONE",
+     "flavor": "Employing telekinetic sorceries even in the midst of a furious battle, Interceptors are able to complete vital mission objectives while interdicting the foe’s forces.",
+     "cp": 1,
+     "type": "Immaterial Interdiction Stratagem",
+     "group": "GREY KNIGHTS - Immaterial Interdiction",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly INTERCEPTOR SQUAD unit starts an action.",
+     "target": "That <b>INTERCEPTOR SQUAD</b> unit.",
+     "effect": "That action does not prevent your unit from being eligible to shoot.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010929004",
+     "name": "RESPONSIVE DISPLACEMENT",
+     "flavor": "Masters of reading the ebb and flow of battle, Interceptors stay ever on the move and exploit any gap in the enemy lines with lightning swiftness.",
+     "cp": 1,
+     "type": "Immaterial Interdiction Stratagem",
+     "group": "GREY KNIGHTS - Immaterial Interdiction",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly INTERCEPTOR SQUAD unit ends a fall-back move, if that <b>INTERCEPTOR SQUAD</b> unit is unengaged.",
+     "target": "That <b>INTERCEPTOR SQUAD</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Sanctic Spearhead",
+   "stratagems": [
+    {
+     "id": "000010361003",
+     "name": "ABOMINUS-CLASS TARGETS",
+     "flavor": "Eliminating massive priority targets such as diabolical war engines or Warp-tainted monsters is often crucial to victory.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Grey Knights unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a <b>MONSTER</b> or <b>VEHICLE</b> unit, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010361007",
+     "name": "ARGENT WRATH",
+     "flavor": "Blazing with spectral silver flame and surrounded by a keening note of sorcerous dissonance that fills foes with unreasoning terror, this vehicle ploughs into enemy lines like some merciless avatar of destruction.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, just after a Grey Knights Vehicle unit from your army ends a Charge move.",
+     "target": "That <b>GREY KNIGHTS VEHICLE</b> unit.",
+     "effect": "Each enemy unit within 3\" of your unit must take a Battle-shock test, subtracting 1 from that test.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010361004",
+     "name": "ARMOURED AEGIS",
+     "flavor": "Where purely physical defences may waver or break, sorcerous warding and empyric shields can take the strain their place.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Grey Knights Psyker Vehicle unit from your army.",
+     "effect": "One model in your unit regains up to 3 lost wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010361006",
+     "name": "FORCE WAVE",
+     "flavor": "A bow wave of psychic force slams out ahead of this vehicle, ploughing obstacles from its path and forming invisible bridges over yawning chasms.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One Grey Knights Vehicle unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010361005",
+     "name": "REDOUBLED ASSAULT",
+     "flavor": "Charged with smashing a path through the enemy lines to vital objectives, this war machine lands blow after relentless blow.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Grey Knights Vehicle unit from your army Falls Back.",
+     "target": "That <b>GREY KNIGHTS VEHICLE</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010361002",
+     "name": "TRUESILVER WILL",
+     "flavor": "The combination of a Grey Knight's psychic fortitude with the warding circuitry of their armoured vehicles is potent indeed.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GREY KNIGHTS - Sanctic Spearhead",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after a Grey Knights Psyker Vehicle unit from your army suffers a mortal wound.",
+     "target": "That <b>GREY KNIGHTS PSYKER VEHICLE</b> unit.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 4+ ability against mortal wounds.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Void Purge Force",
+   "stratagems": [
+    {
+     "id": "000009486002",
+     "name": "BREACH-SHOCK",
+     "flavor": "So swift and overwhelming is a boarding assault by the Grey Knights that foes are overrun in short order before they even realise their peril.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Void Purge Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009486003",
+     "name": "HEXBANE WARDS",
+     "flavor": "These unsettling hexagrammatic wards, inscribed on the Grey Knights' wargear before boarding, cause enemy weapons to falter and misfire as machine spirits are banished or tormented to madness.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Void Purge Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in that enemy unit have the [HAZARDOUS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009486005",
+     "name": "SANCTIFIED SLAUGHTER",
+     "flavor": "With their foes cornered, the Grey Knights’ blades rise and fall, the purge thorough and unmerciful.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Void Purge Force",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Your Fight phase.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that charged this turn.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability. If such a weapon already has that ability, until the end of the phase, each time an attack is made with that weapon, a successful unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009486004",
+     "name": "TRANSLOCATION",
+     "flavor": "Employing single-use microteleportation matrices or focused psychic powers, these Grey Knights step through the warp and back to realspace in an eyeblink.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Void Purge Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One INTERcEPTOR SqUAD or GREY KNIGHTS CHARAcTER unit from your army that has not been selected to move this phase.",
+     "effect": "The next time your unit is selected to move this phase, models in that unit can move through Walls and closed Hatchways as if they were not there, but when doing so, no model can move more than 6\".",
+     "restrictions": "You can only use this Stratagem once."
+    }
+   ]
+  },
+  {
+   "name": "Warpbane Task Force",
+   "stratagems": [
+    {
+     "id": "000009778006",
+     "name": "AEGIS ETERNAL",
+     "flavor": "Channelling their shared psychic potential, these warriors form a coruscating aurora that courses through the warding sigils of their armour, causing them to flare with protective power.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit that are wholly within your Hallowed Ground have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009778005",
+     "name": "FIRES OF COVENANT",
+     "flavor": "As the enemy moves close, these warriors draw upon their pledges of duty and the bonds of their brotherhood to unleash a fiery conflagration of arcane death.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your opponent’s Movement phase.",
+     "target": "One Grey Knights Infantry unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 6\" of your unit, roll one D6, adding 2 to the result if your unit is wholly within your army’s Hallowed Ground: on a 4+, that enemy unit suffers D3 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009778003",
+     "name": "FLAMES OF SANCTITY",
+     "flavor": "As the Purifiers battle, their pooled psychic might manifests in a corona of flame that is anathema to the unclean.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One Purifier Squad unit from your army that was eligible to fight this phase.",
+     "effect": "Roll one D6 for each enemy unit within 6\" of your unit, adding 1 to the result if your unit includes Castellan Crowe: on a 4+, that enemy unit suffers D3 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009778004",
+     "name": "HALLOWED BEACON",
+     "flavor": "Newly sanctified ground serves as a luminescent beacon to guide warded battle-brothers stepping through glowing empyric gateways.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Reinforcements step of your Movement phase.",
+     "target": "One Grey Knights Infantry unit (excluding Terminator units) that is arriving using the Deep Strike ability this phase.",
+     "effect": "Set up your unit wholly within your army’s Hallowed Ground and more than 6\" horizontally away from all enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009778007",
+     "name": "REPELLING SPHERE",
+     "flavor": "Chanting a chorus of warding spells, the Grey Knights project a shimmering field of empyric forces that repels their foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One Grey Knights Infantry unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy unit declares a charge and your unit is one of the targets of that charge, subtract 1 from the Charge roll, or subtract 2 instead if your unit is wholly within your army’s Hallowed Ground.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009778002",
+     "name": "SANCTIFIED KILL ZONE",
+     "flavor": "As new ground is seized and consecrated, so are the Grey Knights lent greater ferocity and resolve.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GREY KNIGHTS - Warpbane Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>GREY KNIGHTS</b> unit from your army that has not been selected to shoot or fight this phase and that is wholly within your army’s Hallowed Ground.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, or, re-roll the Wound roll instead if your unit is a Purifier Squad.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}
