@@ -11,3 +11,30 @@ def slugify(s):
 def load_factions():
     d = json.load(open(ROOT / "data" / "factions.json"))
     return [d["core"]] + d["factions"]
+
+def find_source_pdf(faction, root=ROOT):
+    source_dir = root / "sources" / faction["group"].lower() / faction["slug"]
+    legacy_dir = root / "sources" / faction["slug"]
+    preferred = [
+        source_dir / f"{faction['slug']}.pdf",
+        legacy_dir / f"{faction['slug']}.pdf",
+    ]
+    for path in preferred:
+        if path.is_file():
+            return path
+
+    candidates = sorted({
+        path
+        for directory in (source_dir, legacy_dir)
+        if directory.is_dir()
+        for path in directory.iterdir()
+        if path.is_file() and path.suffix.lower() == ".pdf"
+    })
+    if len(candidates) > 1:
+        names = ", ".join(str(path.relative_to(root)) for path in candidates)
+        raise ValueError(
+            f"multiple faction PDFs found for {faction['slug']}: {names}; "
+            f"keep the combined faction PDF in {source_dir} or rename the intended PDF "
+            f"to {faction['slug']}.pdf"
+        )
+    return candidates[0] if candidates else None

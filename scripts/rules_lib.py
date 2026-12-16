@@ -5,6 +5,19 @@ FA="/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/ArchivoBlack-Regular
 FS="/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 FSB="/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
 FM="/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf"
+FONT_FALLBACKS = {
+    FA: [FSB, "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"],
+    FS: ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf"],
+    FSB: ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"],
+    FM: ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", "C:/Windows/Fonts/consola.ttf", "/System/Library/Fonts/Supplemental/Courier New.ttf"],
+}
+def font(path,size):
+    for candidate in (path, *FONT_FALLBACKS.get(path, [])):
+        try:
+            return ImageFont.truetype(candidate,size)
+        except OSError:
+            continue
+    raise OSError(f"could not load font {path!r} or any configured fallback")
 PALE=(214,232,200)
 KINDS={"army":dict(color=(6,118,100),label="ARMY RULE"),
        "detachment":dict(color=(86,52,128),label="DETACHMENT RULE"),
@@ -79,7 +92,7 @@ def emblem(d,kind,cx,cy,W,u):
             d.polygon([(cx,cy-r_),(cx+r_,cy),(cx,cy+r_),(cx-r_,cy)],outline=PALE,width=wd)
         d.ellipse([cx-8*u,cy-8*u,cx+8*u,cy+8*u],fill=PALE)
 def fonts(H,scale):
-    return (ImageFont.truetype(FS,int(.0198*H*scale)),ImageFont.truetype(FSB,int(.0198*H*scale)),int(.0262*H*scale),ImageFont.truetype(FM,int(.0172*H)))
+    return (font(FS,int(.0198*H*scale)),font(FSB,int(.0198*H*scale)),int(.0262*H*scale),font(FM,int(.0172*H)))
 def text_end(d,blocks,flavor,H,W,scale,has_flavor):
     L,R=int(.062*W),int(.80*W);fr,fb,lh,fm=fonts(H,scale);y=int(.195*H)
     if has_flavor and flavor:
@@ -102,15 +115,15 @@ def draw_card(tpl,kind,title,sub,legend,blocks,out,box=("",""),footer=None,chips
         t=(yy-.02*H)/(.085*H);d.line([(bx0,yy),(bx1,yy)],fill=tuple(int(hc[0][i]+(hc[1][i]-hc[0][i])*t) for i in range(3)))
     big,small=box;cxb=(bx0+bx1)/2
     if small:
-        d.text((cxb,.049*H),big,font=ImageFont.truetype(FA,int(.046*H)),fill=(10,10,10),anchor="mm")
-        d.text((cxb,.087*H),small,font=ImageFont.truetype(FA,int(.0165*H)),fill=(40,40,40),anchor="mm")
-    else: d.text((cxb,.0625*H),big,font=ImageFont.truetype(FA,int(.026*H)),fill=(10,10,10),anchor="mm")
-    sz=int(.034*H);ft=ImageFont.truetype(FA,sz);tt=title+(f"  ({part})" if part else "")
-    while d.textlength(tt,font=ft)>R-L: sz-=2;ft=ImageFont.truetype(FA,sz)
+        d.text((cxb,.049*H),big,font=font(FA,int(.046*H)),fill=(10,10,10),anchor="mm")
+        d.text((cxb,.087*H),small,font=font(FA,int(.0165*H)),fill=(40,40,40),anchor="mm")
+    else: d.text((cxb,.0625*H),big,font=font(FA,int(.026*H)),fill=(10,10,10),anchor="mm")
+    sz=int(.034*H);ft=font(FA,sz);tt=title+(f"  ({part})" if part else "")
+    while d.textlength(tt,font=ft)>R-L: sz-=2;ft=font(FA,sz)
     d.text((L,.057*H),tt,font=ft,fill=PALE,anchor="lm")
     d.rectangle([int(.006*W),int(.1135*H),int(.832*W),int(.1735*H)],fill=acc)
-    bs=int(.0145*H);fb_=ImageFont.truetype(FA,bs);tr=3*u
-    while sum(d.textlength(c,font=fb_)+tr for c in sub.upper())>R-L: bs-=1;fb_=ImageFont.truetype(FA,bs)
+    bs=int(.0145*H);fb_=font(FA,bs);tr=3*u
+    while sum(d.textlength(c,font=fb_)+tr for c in sub.upper())>R-L: bs-=1;fb_=font(FA,bs)
     x=L
     for ch in sub.upper(): d.text((x,.1435*H),ch,font=fb_,fill=(250,250,245),anchor="lm");x+=d.textlength(ch,font=fb_)+tr
     fr,fbd,lh,fm=fonts(H,scale);y=int(.195*H)
@@ -128,7 +141,7 @@ def draw_card(tpl,kind,title,sub,legend,blocks,out,box=("",""),footer=None,chips
         y+=int(.012*H)
     if footer is not None:   # footer band: faction left, chips right
         fy0,fy1=int(.947*H),int(.984*H);d.rectangle([int(.008*W),fy0,int(.832*W),fy1],fill=(14,14,12));d.rectangle([int(.008*W),fy0-int(.003*H),int(.832*W),fy0],fill=acc)
-        ff=ImageFont.truetype(FSB,int(.0138*H));d.text((L,(fy0+fy1)/2),footer.upper(),font=ff,fill=PALE,anchor="lm")
+        ff=font(FSB,int(.0138*H));d.text((L,(fy0+fy1)/2),footer.upper(),font=ff,fill=PALE,anchor="lm")
         if chips:
             txt="  •  ".join(chips).upper();d.text((int(.815*W),(fy0+fy1)/2),txt,font=ff,fill=(200,200,190),anchor="rm")
     im.save(out);return im

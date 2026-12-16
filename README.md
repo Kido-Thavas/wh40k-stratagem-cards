@@ -18,7 +18,8 @@ data/factions.json        every faction (+ detachments as you add them), expecte
 sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases), filed as
                           army-rule/ and <detachment>/{detachment-rule,stratagems,enhancements}/
-decks/<faction>/          TTS deck sheets (10x7), back, <faction>.tts.json
+decks/<faction>/          stratagem TTS deck sheets (10x7), back and saved-object JSON
+decks/<faction>-rules/    separate army/detachment rules and enhancement TTS deck
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
@@ -29,7 +30,8 @@ Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (
 ```bash
 python scripts/build_faction.py orks
 ```
-That builds stratagem cards, army/detachment rules and enhancements, the back and the TTS decks.
+That builds the stratagem deck under `decks/<faction>/` and a separate rules/enhancements deck under
+`decks/<faction>-rules/`. The rules deck includes the army rules, detachment rules and enhancements.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
 ## Quick start
