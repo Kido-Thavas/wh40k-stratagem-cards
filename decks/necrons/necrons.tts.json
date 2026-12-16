@@ -97,8 +97,8 @@
    ],
    "CustomDeck": {
     "1": {
-     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/necrons_01.jpg",
-     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons/necrons_01.jpg",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
      "NumWidth": 10,
      "NumHeight": 7,
      "BackIsHidden": true,
@@ -106,8 +106,8 @@
      "Type": 0
     },
     "2": {
-     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/necrons_02.jpg",
-     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons/necrons_02.jpg",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons/back.jpg",
      "NumWidth": 10,
      "NumHeight": 7,
      "BackIsHidden": true,
@@ -118,7 +118,7 @@
    "ContainedObjects": [
     {
      "Name": "CardCustom",
-     "Nickname": "BLOOD-FUELLED CRUELTY",
+     "Nickname": "Blood-Fuelled Cruelty",
      "CardID": 100,
      "Transform": {
       "posX": 0,
@@ -130,11 +130,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit.\nEFFECT: Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a Normal move, but must end that move as close as possible to that enemy unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INSANITY\u2019S IRE",
+     "Nickname": "Insanity’S Ire",
      "CardID": 101,
      "Transform": {
       "posX": 0,
@@ -146,11 +147,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot.\nTARGET: That DESTROYER CULT/FLAYED ONES unit.\nEFFECT: Your unit can make a surge move of up to D6\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MASKS OF DEATH",
+     "Nickname": "Masks Of Death",
      "CardID": 102,
      "Transform": {
       "posX": 0,
@@ -162,11 +164,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MURDEROUS REANIMATIO",
+     "Nickname": "Murderous Reanimation",
      "CardID": 103,
      "Transform": {
       "posX": 0,
@@ -178,11 +181,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength.\nEFFECT: Your unit’s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PITILESS HUNTERS",
+     "Nickname": "Pitiless Hunters",
      "CardID": 104,
      "Transform": {
       "posX": 0,
@@ -194,11 +198,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "THE SPOOR OF FRAILTY",
+     "Nickname": "The Spoor Of Frailty",
      "CardID": 105,
      "Transform": {
       "posX": 0,
@@ -210,11 +215,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model from your unit makes an attack that targets a unit below Starting Strength, add 1 to the Hit roll. If the target is Below Half-strength, add 1 to the Wound roll as well."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE CONQUERING TYRA\u2026",
+     "Nickname": "Protocol Of The Conquering Tyrant",
      "CardID": 106,
      "Transform": {
       "posX": 0,
@@ -226,11 +232,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, until the end of the phase, you can re-roll the Hit roll for that attack instead."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE ETERNAL REVENAN",
+     "Nickname": "Protocol Of The Eternal Revenant",
      "CardID": 107,
      "Transform": {
       "posX": 0,
@@ -242,11 +249,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Epic Deed Stratagem | 1CP\nWHEN: Any phase.\nTARGET: One NECRONS INFANTRY CHARACTER model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has half of its starting number of wounds remaining.\nRESTRICTIONS: Each model can only be targeted with this Stratagem once per battle."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE HUNGRY VOI",
+     "Nickname": "Protocol Of The Hungry Void",
      "CardID": 108,
      "Transform": {
       "posX": 0,
@@ -258,11 +266,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One NECRONS unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a Necrons Character is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration]."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE SUDDEN STOR",
+     "Nickname": "Protocol Of The Sudden Storm",
      "CardID": 109,
      "Transform": {
       "posX": 0,
@@ -274,11 +283,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One NECRONS unit from your army.\nEFFECT: Until the end of the turn, ranged weapons equipped by models in your unit have the [ASSAULT] ability. In addition, if a Necrons Character is leading your unit, until the end of the phase, you can re-roll Advance rolls made for your unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE UNDYING LEGIO\u2026",
+     "Nickname": "Protocol Of The Undying Legions",
      "CardID": 110,
      "Transform": {
       "posX": 0,
@@ -290,11 +300,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One NECRONS unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.\nEFFECT: Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit]."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PROTOCOL OF THE VENGEFUL STA\u2026",
+     "Nickname": "Protocol Of The Vengeful Stars",
      "CardID": 111,
      "Transform": {
       "posX": 0,
@@ -306,11 +317,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit destroys a NECRONS unit from your army.\nTARGET: One NECRONS CHARACTER unit from your army that was within 6\" of that NECRONS unit when it was destroyed.\nEFFECT: After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "COUNTERTEMPORAL SHIF",
+     "Nickname": "Countertemporal Shift",
      "CardID": 112,
      "Transform": {
       "posX": 0,
@@ -322,11 +334,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CURSE OF THE CRYPTEK",
+     "Nickname": "Curse Of The Cryptek",
      "CardID": 113,
      "Transform": {
       "posX": 0,
@@ -338,11 +351,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly CANOPTEK model makes an attack that targets the attacking unit, add 1 to the Hit roll and add 1 to the Wound roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CYNOSURE OF ERADICATIO",
+     "Nickname": "Cynosure Of Eradication",
      "CardID": 114,
      "Transform": {
       "posX": 0,
@@ -354,11 +368,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Battle Tactic Stratagem | 2CP\nWHEN: The start of your Shooting phase or the start of the Fight phase.\nTARGET: One CRYPTEK or CANOPTEK unit from your army that is wholly within your army’s Power Matrix.\nEFFECT: Until the end of the phase, weapons equipped by CRYPTEK or CANOPTEK models in your unit have the [DEVASTATING WOUNDS] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "REACTIVE SUBROUTIN\u2026",
+     "Nickname": "Reactive Subroutines",
      "CardID": 115,
      "Transform": {
       "posX": 0,
@@ -370,11 +385,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\nTARGET: One CANOPTEK unit from your army that is within 8\" of that enemy unit.\nEFFECT: Your unit can make a Normal move of up to 6\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SOLAR PULSE",
+     "Nickname": "Solar Pulse",
      "CardID": 116,
      "Transform": {
       "posX": 0,
@@ -386,11 +402,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Start of your Shooting phase.\nTARGET: One CRYPTEK model from your army.\nEFFECT: Select one objective marker within 18\" of your CRYPTEK model. Until the end of the phase, weapons equipped by friendly NECRONS models have the [IGNORES COVER] ability while targeting units within range of that objective marker."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUBOPTIMAL FACADE",
+     "Nickname": "Suboptimal Facade",
      "CardID": 117,
      "Transform": {
       "posX": 0,
@@ -402,11 +419,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.\nEFFECT: Your unit’s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "NANOSCARAB VIRUS",
+     "Nickname": "Nanoscarab Virus",
      "CardID": 118,
      "Transform": {
       "posX": 0,
@@ -418,11 +436,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Harvesters | Strategic Ploy Stratagem | 1CP\nWHEN: End of your Movement phase.\nTARGET: One CRYPTEK unit from your army.\nEFFECT: For each open Hatchway within 3\" of your unit, you can close that Hatchway.\nRESTRICTIONS: You can only use this Stratagem once."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PHASE-SHIFT",
+     "Nickname": "Phase-Shift",
      "CardID": 119,
      "Transform": {
       "posX": 0,
@@ -434,11 +453,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Harvesters | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One CANOPTEK WRAITHS unit from your army that has not been selected to move this phase.\nEFFECT: The next time your unit is selected to move this phase, models in that unit can move through Walls and closed Hatchways as if they were not there, but when doing so, no model can move more than 6\".\nRESTRICTIONS: You can only use this Stratagem once."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "QUANTUM FLARE-SHIE\u2026",
+     "Nickname": "Quantum Flare-Shield",
      "CardID": 120,
      "Transform": {
       "posX": 0,
@@ -450,11 +470,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Harvesters | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One CRYPTEK model from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your model has a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "TARGETING ALGORITH\u2026",
+     "Nickname": "Targeting Algorithms",
      "CardID": 121,
      "Transform": {
       "posX": 0,
@@ -466,11 +487,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Canoptek Harvesters | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One CRYPTEK model from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time your model makes an attack, you can re-roll the Hit roll and you can re-roll the Wound roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ANIMUS CURSE",
+     "Nickname": "Animus Curse",
      "CardID": 122,
      "Transform": {
       "posX": 0,
@@ -482,11 +504,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One Cryptek model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly NECRONS model makes an attack that targets the attacking unit, you can re-roll the Hit roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MICROSCARAB SWA\u2026",
+     "Nickname": "Microscarab Swarm",
      "CardID": 123,
      "Transform": {
       "posX": 0,
@@ -498,11 +521,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Cryptek Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: If your unit has the Necron Warriors keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the Immortals keyword, until the end of the phase, models in your unit have a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MOLECULAR TARGETI\u2026",
+     "Nickname": "Molecular Targeting",
      "CardID": 124,
      "Transform": {
       "posX": 0,
@@ -514,11 +538,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll. If your unit has the Cryptek keyword, you can also ignore any or all modifiers to the Wound roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "POTENTIALITY SYPHON",
+     "Nickname": "Potentiality Syphon",
      "CardID": 125,
      "Transform": {
       "posX": 0,
@@ -530,11 +555,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Command phase.\nTARGET: One NECRONS unit from your army within range of one or more objective markers.\nEFFECT: Your unit’s Reanimation Protocols activate. If it is a Cryptek unit, it reanimates an additional 1 wound."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SYNERGISTIC EMPOWERME\u2026",
+     "Nickname": "Synergistic Empowerment",
      "CardID": 126,
      "Transform": {
       "posX": 0,
@@ -546,11 +572,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Strategic Ploy Stratagem | 1CP\nWHEN: Start of your Shooting phase.\nTARGET: One Cryptek unit from your army.\nEFFECT: Select one friendly NECRONS model (excluding Monsters and Vehicles) within 12\" of a CRYPTEK model in your unit. Until the end of the phase, that friendly NECRONS model has the CRYPTEK keyword."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNTAPPED POWER",
+     "Nickname": "Untapped Power",
      "CardID": 127,
      "Transform": {
       "posX": 0,
@@ -562,11 +589,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cryptek Conclave | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One Cryptek unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time your unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment Rule, you can select one additional ability from those available."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DRIVEN TO BUTCHERY",
+     "Nickname": "Driven To Butchery",
      "CardID": 128,
      "Transform": {
       "posX": 0,
@@ -578,11 +606,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Shooting phase or your Charge phase.\nTARGET: One Destroyer Cult unit from your army.\nEFFECT: Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.\nRESTRICTIONS: You can only use this Stratagem once per turn."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IMAGE OF DEATH",
+     "Nickname": "Image Of Death",
      "CardID": 129,
      "Transform": {
       "posX": 0,
@@ -594,11 +623,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Destroyer Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "METHODICAL MURDER",
+     "Nickname": "Methodical Murder",
      "CardID": 130,
      "Transform": {
       "posX": 0,
@@ -610,11 +640,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit (excluding Monsters and Vehicles) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MORTIS PROTOCOLS",
+     "Nickname": "Mortis Protocols",
      "CardID": 131,
      "Transform": {
       "posX": 0,
@@ -626,11 +657,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after the first time a Destroyer Cult unit from your army destroys an enemy unit this turn.\nTARGET: One friendly NECRONS unit (excluding Monsters and Vehicles) within 9\" of that DESTROYER CULT unit.\nEFFECT: The friendly unit’s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SPREADING MADNESS",
+     "Nickname": "Spreading Madness",
      "CardID": 132,
      "Transform": {
       "posX": 0,
@@ -642,11 +674,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One NECRONS unit (excluding Monsters and Vehicles) from your army that has not declared a charge this phase.\nEFFECT: Until the end of the phase, each time your unit declares a charge, if one or more targets of that charge are within Engagement Range of one or more friendly units, add 2 to the Charge roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNNATURAL AGGRESSI\u2026",
+     "Nickname": "Unnatural Aggression",
      "CardID": 133,
      "Transform": {
       "posX": 0,
@@ -658,11 +691,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Cursed Legion | Strategic Ploy Stratagem | 2CP\nWHEN: End of your opponent’s Charge phase.\nTARGET: One NECRONS unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.\nEFFECT: Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "BATHED IN BLOOD",
+     "Nickname": "Bathed In Blood",
      "CardID": 134,
      "Transform": {
       "posX": 0,
@@ -674,11 +708,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Deranged Outcasts | Strategic Ploy Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit is destroyed by a DESTROYER CULT unit from your army\nTARGET: That DESTROYER CULT unit.\nEFFECT: Select one objective marker that your unit or the destroyed unit was within range of at the start of the phase. That objective marker is Secured by your army."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "RUSH TO SLAUGHTER",
+     "Nickname": "Rush To Slaughter",
      "CardID": 135,
      "Transform": {
       "posX": 0,
@@ -690,11 +725,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Deranged Outcasts | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One NECRONS unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit has the FLAYED ONES keyword, each time it moves, models in that unit can move through friendly DESTROYER CULT models as if they were not there. If your unit has the DESTROYER CULT keyword, models in it can move through friendly FLAYED ONES models as if they were not there."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SHADOW STALKERS",
+     "Nickname": "Shadow Stalkers",
      "CardID": 136,
      "Transform": {
       "posX": 0,
@@ -706,11 +742,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Deranged Outcasts | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase, at the start of the Reinforcements step.\nTARGET: One FLAYED ONES unit from your army that is in Reserves.\nEFFECT: Until the end of the phase, models in your unit have the Deep Strike ability.\nRESTRICTIONS: You can only use this Stratagem once."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "TERRIFYING AMBUSH",
+     "Nickname": "Terrifying Ambush",
      "CardID": 137,
      "Transform": {
       "posX": 0,
@@ -722,11 +759,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Deranged Outcasts | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase, just after a DESTROYER CULT unit from your army opens a Hatchway.\nTARGET: That DESTROYER CULT unit.\nEFFECT: For each enemy unit within 3\" of that Hatchway, if that Hatchway is visible to that unit and that unit is wholly on the opposite side of it from your unit, that unit must take a Leadership test, subtracting 2 from the result: if failed, until the end of the phase, that enemy unit cannot fire Overwatch."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DOMINANCE PROTOCO\u2026",
+     "Nickname": "Dominance Protocols",
      "CardID": 138,
      "Transform": {
       "posX": 0,
@@ -738,11 +776,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hand of the Dynasty | Hand of the Dynasty Stratagem | 1CP\nWHEN: Command phase.\nTARGET: One friendly IMMORTALS unit.\nEFFECT: Your unit has +1 OC until the end of the turn."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "NANOSATURATION",
+     "Nickname": "Nanosaturation",
      "CardID": 139,
      "Transform": {
       "posX": 0,
@@ -754,11 +793,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hand of the Dynasty | Hand of the Dynasty Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot.\nTARGET: That IMMORTALS/NECRON WARRIORS unit.\nEFFECT: Your unit shoots using snap shooting , but while doing so your unit can only target that enemy unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "WILL OF THE CONQUERO",
+     "Nickname": "Will Of The Conqueror",
      "CardID": 140,
      "Transform": {
       "posX": 0,
@@ -770,11 +810,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hand of the Dynasty | Hand of the Dynasty Stratagem | 1CP\nWHEN: End of your Movement phase.\nTARGET: One friendly IMMORTALS/NECRON WARRIORS unit.\nEFFECT: Select one objective your unit is controlling. That objective is secured ."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ANTI-PROXIMAL SUBROUTINE",
+     "Nickname": "Anti-Proximal Subroutines",
      "CardID": 141,
      "Transform": {
       "posX": 0,
@@ -786,11 +827,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Harbinger Cabal | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, ranged weapons equipped by models in your unit have the [PISTOL] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CONTINUUM REALIGNMEN",
+     "Nickname": "Continuum Realignment",
      "CardID": 142,
      "Transform": {
       "posX": 0,
@@ -802,11 +844,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Harbinger Cabal | Strategic Ploy Stratagem | 1CP\nWHEN: End of your Fight phase.\nTARGET: One Cryptek unit from your army.\nEFFECT: Your unit can make a Normal move of up to 3\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DYNAMIC RECONFIGURATIO",
+     "Nickname": "Dynamic Reconfiguration",
      "CardID": 143,
      "Transform": {
       "posX": 0,
@@ -818,11 +861,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Harbinger Cabal | Strategic Ploy Stratagem | 1CP\nWHEN: Start of any phase.\nTARGET: One Cryptek unit from your army.\nEFFECT: Select one of the abilities from the Arcanoscientific Expertise Detachment rule. Until the start of your next Command phase, your unit has that ability instead of any others from the Detachment Rule."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "HOLOGYRIC SIMULATION",
+     "Nickname": "Hologyric Simulation",
      "CardID": 144,
      "Transform": {
       "posX": 0,
@@ -834,11 +878,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Harbinger Cabal | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if your unit is within 6\" of a friendly Cryptek unit, you can re-roll the Hit roll. If your unit has the CRYPTEK keyword, you can re-roll the Wound roll as well."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "COSMIC PRECISION",
+     "Nickname": "Cosmic Precision",
      "CardID": 145,
      "Transform": {
       "posX": 0,
@@ -850,11 +895,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One NECRONS unit from your army (excluding MONSTER units) that is arriving using an ingress move this phase.\nEFFECT: Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.\nRESTRICTIONS: A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DIMENSIONAL CORRIDO",
+     "Nickname": "Dimensional Corridor",
      "CardID": 146,
      "Transform": {
       "posX": 0,
@@ -866,11 +912,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 2CP\nWHEN: Your Charge phase.\nTARGET: One NECRONS unit from your army that was set up on the battlefield this turn using the Eternity Gate ability of a MONOLITH model that started the turn on the battlefield.\nEFFECT: Your unit is eligible to charge this phase."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ENTROPIC DAMPING",
+     "Nickname": "Entropic Damping",
      "CardID": 147,
      "Transform": {
       "posX": 0,
@@ -882,11 +929,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One TITANIC model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit.\nEFFECT: Until the end of the phase, weapons equipped by models in the attacking unit have the [HAZARDOUS] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "HYPERPHASIC RECA\u2026",
+     "Nickname": "Hyperphasic Recall",
      "CardID": 148,
      "Transform": {
       "posX": 0,
@@ -898,11 +946,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly MONOLITH model.\nEFFECT: Remove your INFANTRY unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your MONOLITH model and not within Engagement Range of one or more enemy units."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "QUANTUM DEFLECTI\u2026",
+     "Nickname": "Quantum Deflection",
      "CardID": 149,
      "Transform": {
       "posX": 0,
@@ -914,11 +963,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "REANIMATION CRYPTS",
+     "Nickname": "Reanimation Crypts",
      "CardID": 150,
      "Transform": {
       "posX": 0,
@@ -930,11 +980,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: Your NECRONS WARLORD .\nEFFECT: For each of your NECRONS units in Reserves, that Reserves unit’s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ENSLAVED ARTIFICE",
+     "Nickname": "Enslaved Artifice",
      "CardID": 151,
      "Transform": {
       "posX": 0,
@@ -946,11 +997,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit from your army (excluding TITANIC units) that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "NANOASSEMBLY PROTOCOL",
+     "Nickname": "Nanoassembly Protocols",
      "CardID": 152,
      "Transform": {
       "posX": 0,
@@ -962,11 +1014,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SENTINELS OF ETERNI\u2026",
+     "Nickname": "Sentinels Of Eternity",
      "CardID": 153,
      "Transform": {
       "posX": 0,
@@ -978,11 +1031,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One LYCHGUARD or TRIARCH PRAETORIANS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUFFER NO RIVAL",
+     "Nickname": "Suffer No Rival",
      "CardID": 154,
      "Transform": {
       "posX": 0,
@@ -994,11 +1048,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One LYCHGUARD or TRIARCH unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the [PRECISION] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "TERRITORIAL OBSESSION",
+     "Nickname": "Territorial Obsession",
      "CardID": 155,
      "Transform": {
       "posX": 0,
@@ -1010,11 +1065,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: One Lychguard or Triarch unit from your army.\nEFFECT: Until the start of your next Command phase, add 1 to the Objective Control characteristic of models in your unit. If your unit has the VEHICLE keyword, add 3 to the Objective Control characteristic instead."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "YOUR TIME IS NIGH",
+     "Nickname": "Your Time Is Nigh",
      "CardID": 156,
      "Transform": {
       "posX": 0,
@@ -1026,11 +1082,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after your opponent’s WARLORD is destroyed.\nTARGET: Your NECRONS WARLORD .\nEFFECT: Until the end of the battle, each time an enemy unit takes a Battle-shock or Leadership test, subtract 1 from the result."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CHRONODISTORTION",
+     "Nickname": "Chronodistortion",
      "CardID": 157,
      "Transform": {
       "posX": 0,
@@ -1042,11 +1099,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DISHARMONISATION CASCA\u2026",
+     "Nickname": "Disharmonisation Cascade",
      "CardID": 158,
      "Transform": {
       "posX": 0,
@@ -1058,11 +1116,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after a Necrons Monster model from your army is destroyed, before making its Deadly Demise roll.\nTARGET: That NECRONS MONSTER model. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the phase, your model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ENTROPHASIC AURA TARGETIN",
+     "Nickname": "Entrophasic Aura Targeting",
      "CardID": 159,
      "Transform": {
       "posX": 0,
@@ -1074,11 +1133,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit (excluding Monsters) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a Hit roll of 1. If the target of that attack is unravelling, re-roll a Wound roll of 1 as well."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MASS TRANSMOGRIFICATIO",
+     "Nickname": "Mass Transmogrification",
      "CardID": 160,
      "Transform": {
       "posX": 0,
@@ -1090,11 +1150,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after a Necrons Monster unit from your army destroys an enemy unit.\nTARGET: One friendly NECRONS unit (excluding Monsters) within 6\" of that MONSTER unit.\nEFFECT: If that enemy unit was unravelling at the start of the phase, your friendly unit’s Reanimation Protocols activate.\nRESTRICTIONS: You can only use this Stratagem once per turn."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MOLECULAR EROSION",
+     "Nickname": "Molecular Erosion",
      "CardID": 161,
      "Transform": {
       "posX": 0,
@@ -1106,11 +1167,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Strategic Ploy Stratagem | 1CP\nWHEN: Command phase.\nTARGET: One Necrons Monster unit from your army.\nEFFECT: Select one unravelling enemy unit visible to your unit. That enemy unit must take a Battle-shock test. When doing so, subtract 1 from the result. If that test is failed, that enemy unit suffers D3+1 mortal wounds.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PHASE MELDING",
+     "Nickname": "Phase Melding",
      "CardID": 162,
      "Transform": {
       "posX": 0,
@@ -1122,11 +1184,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Pantheon of Woe | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back.\nTARGET: One NECRONS unit from your army that is within Engagement Range of that enemy unit.\nEFFECT: When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "EVASIVE PROTOCOLS",
+     "Nickname": "Evasive Protocols",
      "CardID": 163,
      "Transform": {
       "posX": 0,
@@ -1138,11 +1201,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "OMNILOCKED STRAFING",
+     "Nickname": "Omnilocked Strafing",
      "CardID": 164,
      "Transform": {
       "posX": 0,
@@ -1154,11 +1218,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your Movement phase, when a friendly NECRONS MOUNTED unit is selected to make a fall-back move.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: That move does not prevent your unit from being eligible to shoot."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SWIFT AS DEATH",
+     "Nickname": "Swift As Death",
      "CardID": 165,
      "Transform": {
       "posX": 0,
@@ -1170,11 +1235,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Your unit can make a normal move of up to D3+3\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CHRONOSHIFT",
+     "Nickname": "Chronoshift",
      "CardID": 166,
      "Transform": {
       "posX": 0,
@@ -1186,11 +1252,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DIMENSIONAL TUNN\u2026",
+     "Nickname": "Dimensional Tunnel",
      "CardID": 167,
      "Transform": {
       "posX": 0,
@@ -1202,11 +1269,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army.\nEFFECT: Until the end of the phase, models in your unit can move horizontally through models and terrain features."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ENDLESS SERVITUDE",
+     "Nickname": "Endless Servitude",
      "CardID": 168,
      "Transform": {
       "posX": 0,
@@ -1218,11 +1286,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: End of your Fight phase.\nTARGET: One NECRONS unit (excluding Monster and Titanic units) from your army that is within range of one or more objective markers you control.\nEFFECT: Your unit’s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "MERCILESS RECLAMATIO",
+     "Nickname": "Merciless Reclamation",
      "CardID": 200,
      "Transform": {
       "posX": 0,
@@ -1234,11 +1303,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Battle Tactic Stratagem | 2CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit (excluding Monster and Titanic units) from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of one or more objective markers, add 1 to the Wound roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "REACTIVE REPOSITION",
+     "Nickname": "Reactive Reposition",
      "CardID": 201,
      "Transform": {
       "posX": 0,
@@ -1250,11 +1320,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One NECRONS unit from your army (excluding Monster and Titanic units) that was the target of one or more of the attacking unit’s attacks.\nEFFECT: Your unit can make a Normal move of up to D6\"."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNYIELDING FORMS",
+     "Nickname": "Unyielding Forms",
      "CardID": 202,
      "Transform": {
       "posX": 0,
@@ -1266,11 +1337,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Starshatter Arsenal | Battle Tactic Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "COSMIC STORM",
+     "Nickname": "Cosmic Storm",
      "CardID": 203,
      "Transform": {
       "posX": 0,
@@ -1282,11 +1354,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot.\nTARGET: That OBELISK/TESSERACT VAULT unit.\nEFFECT: Your unit’s Tesla Sphere weapons have +1 AP ."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PARTICLE PULSE",
+     "Nickname": "Particle Pulse",
      "CardID": 204,
      "Transform": {
       "posX": 0,
@@ -1298,11 +1371,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Start of your Shooting phase.\nTARGET: One friendly NECRONS TITANIC FLY unit.\nEFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit has +3\" detection range."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUBSURFACE QUANTUMWEA\u2026",
+     "Nickname": "Subsurface Quantumweave",
      "CardID": 205,
      "Transform": {
       "posX": 0,
@@ -1314,11 +1388,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit.\nTARGET: That NECRONS TITANIC FLY unit.\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CONCENTRATED ATOMISATI\u2026",
+     "Nickname": "Concentrated Atomisation",
      "CardID": 206,
      "Transform": {
       "posX": 0,
@@ -1330,11 +1405,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Tomb Ship Complement | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One NEcRON WARRIORS or IMMORTALS unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DISINTEGRATION BEA\u2026",
+     "Nickname": "Disintegration Beams",
      "CardID": 207,
      "Transform": {
       "posX": 0,
@@ -1346,11 +1422,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Tomb Ship Complement | Strategic Ploy Stratagem | 1CP\nWHEN: Your Movement phase, just after an enemy unit attempts to prevent a NECRONS unit from you army from operating a closed Hatchway.\nTARGET: That NECRONS unit.\nEFFECT: Roll one D6: on a 2-4, that enemy unit suffers 1 mortal wound; on a 5+, that enemy unit suffers 2 mortal wounds."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DISRUPTION FIELDS",
+     "Nickname": "Disruption Fields",
      "CardID": 208,
      "Transform": {
       "posX": 0,
@@ -1362,11 +1439,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Tomb Ship Complement | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One NECRONS unit from your army.\nEFFECT: Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNWAVERING DEFENC",
+     "Nickname": "Unwavering Defence",
      "CardID": 209,
      "Transform": {
       "posX": 0,
@@ -1378,7 +1456,8 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Tomb Ship Complement | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One NECRONS unit from your army that is Set to Defend and has not fought this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 2] ability."
     }
    ]
   }
