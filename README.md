@@ -6,6 +6,12 @@ stratagem-print PDFs. Card text is vector, so cards are re-rendered at high reso
 > Unofficial fan project. Warhammer 40,000 and all associated rules text are (c) Games Workshop.
 > Not endorsed by Games Workshop. Scripts are MIT; card content remains GW's IP.
 
+## Credits and data
+- Rules text and stratagem/enhancement data: **[Wahapedia](https://wahapedia.ru/)** data export (https://wahapedia.ru/wh40k11ed/the-rules/data-export/). Thank you to Wahapedia; please support them.
+- Card layout is modelled on [pguetschow/warhammer-40k-stratagem-card-generator](https://github.com/pguetschow/warhammer-40k-stratagem-card-generator) (visual reference only; no code copied).
+- Faction emblems (when vector icons are added): [wh40k-icon](https://github.com/Certseeds/wh40k-icon) by Certseeds, shitake and farvig, CC-BY-NC-SA-4.0 (non-commercial, attribution, share-alike).
+- Warhammer 40,000 is (c) Games Workshop Limited. Unofficial fan project, non-commercial, not endorsed by Games Workshop.
+
 ## Layout
 ```
 data/factions.json        every faction (+ detachments as you add them), expected counts, status
@@ -17,11 +23,19 @@ scripts/                  extract_cards, make_backs, build_deck, scaffold, rewri
 docs/                     TTS guide, how to add a faction
 ```
 
+## Add a faction (one command)
+Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (slugs: `data/factions.json`), then:
+```bash
+python scripts/build_faction.py orks
+```
+That builds stratagem cards, army/detachment rules and enhancements, the back and the TTS decks.
+Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
+
 ## Quick start
 ```bash
 pip install -r requirements.txt
 python scripts/extract_cards.py sources/xenos/necrons/necrons.pdf cards/necrons      # 4K PNGs
-python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/USER/REPO/main/decks/necrons
+python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons
 ```
 See [docs/tabletop-simulator.md](docs/tabletop-simulator.md) and [docs/adding-a-faction.md](docs/adding-a-faction.md).
 

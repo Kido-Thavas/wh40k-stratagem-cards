@@ -4,7 +4,7 @@ Each `decks/<faction>/` folder contains the deck sheet(s) (`<faction>_01.jpg`, .
 and `<faction>.tts.json`.
 
 ## Fastest: saved object
-1. Run `python scripts/rewrite_urls.py YOUR_USER YOUR_REPO` once, commit and push (so the JSON points at your raw URLs).
+1. Run `python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards` once, commit and push (so the JSON points at your raw URLs).
 2. Copy `decks/<faction>/<faction>.tts.json` into
    `Documents/My Games/Tabletop Simulator/Saves/Saved Objects/`
    (macOS: `~/Library/Tabletop Simulator/Saves/Saved Objects/`).
@@ -18,7 +18,7 @@ Objects > Components > Cards > Custom Deck, then:
 - Number of cards: width 10, height 7, count = cards on that sheet, tick "Back is hidden".
 - Repeat per extra sheet; the deck sizes are in `decks/<faction>/*.tts.json` (`CustomDeck`) and the card counts in the README table.
 
-Raw URL pattern: `https://raw.githubusercontent.com/USER/REPO/main/decks/<faction>/<file>`
+Raw URL pattern: `https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<faction>/<file>`
 
 ## Sheet resolution
 Sheets default to 4096 px wide (safe for every TTS setup), which makes each card ~409 px wide. For crisper text:
