@@ -1,0 +1,1119 @@
+{
+ "faction": "Astra Militarum",
+ "slug": "astra-militarum",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Abhuman Auxiliaries",
+   "stratagems": [
+    {
+     "id": "000010913003",
+     "name": "LOW PROFILE",
+     "flavor": "Ratling snipers carefully scout out the most advantageous vantage points from which to unleash their kill shots, positions in which their eerie stillness and diminutive silhouette are hard to spot.",
+     "cp": 1,
+     "type": "Abhuman Auxiliaries Stratagem",
+     "group": "ASTRA MILITARUM - Abhuman Auxiliaries",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly RATLINGS unit has shot.",
+     "target": "That <b>RATLINGS</b> unit.",
+     "effect": "Those ranged attacks do not prevent your unit from being hidden.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010913004",
+     "name": "STIRRED TO ACTION",
+     "flavor": "An enemy who manages to pierce the Ogryns’ dense forms often succeeds only in attracting their attention and becoming the objects of a sudden and trampling rush.",
+     "cp": 1,
+     "type": "Abhuman Auxiliaries Stratagem",
+     "group": "ASTRA MILITARUM - Abhuman Auxiliaries",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged BULLGRYN SQUAD/OGRYN SQUAD unit has shot.",
+     "target": "That <b>BULLGRYN SQUAD/OGRYN SQUAD</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010913002",
+     "name": "THICK-SKULLED OBDURANCE",
+     "flavor": "With an order to hold the line, Ogryn auxilia will devotedly – and stubbornly – endure the most extreme firepower to see their duty done.",
+     "cp": 1,
+     "type": "Abhuman Auxiliaries Stratagem",
+     "group": "ASTRA MILITARUM - Abhuman Auxiliaries",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly BULLGRYN SQUAD/OGRYN SQUAD unit that is within range of an objective.",
+     "target": "That <b>BULLGRYN SQUAD/OGRYN SQUAD</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Armoured Infantry",
+   "stratagems": [
+    {
+     "id": "000010792004",
+     "name": "BURST OF SPEED",
+     "flavor": "Pushing bodies or engines to the limit, these warriors continue their swift advance.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that did not Remain Stationary or arrive from Reserves this phase.",
+     "effect": "Your unit can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010792006",
+     "name": "COMBINED FIRE",
+     "flavor": "Hammering the enemy, this transport’s crew share targeting solutions with nearby allies, allowing for concentrated combined fire to obliterate the foe’s infantry and even erode armour plating.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Armoured Skirmisher unit from your army has shot.",
+     "target": "That <b>ARMOURED SKIRMISHER</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover, and each time an <b>ARMOURED SKIRMISHER</b> unit from your army makes an attack that targets that unit, improve the Strength characteristic of that attack by 2.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010792003",
+     "name": "MOBILE FIREBASE",
+     "flavor": "Armoured fighting vehicles and transports keep pace with the infantry, supporting the advance as mobile gun platforms",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an Armoured Skirmisher unit from your army Advances or Falls Back.",
+     "target": "That <b>ARMOURED SKIRMISHER</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010792007",
+     "name": "OPENING SALVO",
+     "flavor": "Emerging from their armoured transports, heavily armed soldiers open fire before enemies can dive for cover or angle their stoutest armour towards the fusillade.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010792002",
+     "name": "ORDER THE ADVANCE",
+     "flavor": "At a barked order, armour and infantry surge forward as one, utilising speed and aggression to close with objectives and the enemy.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your Movement phase.",
+     "target": "One Astra Militarum Officer unit from your army.",
+     "effect": "Select one or more friendly <b>ASTRA MILITARUM</b> units within 6\" of your unit; until the end of the phase, you can re-roll Advance rolls made for those units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010792005",
+     "name": "SUPPORTING ORDNANCE",
+     "flavor": "This vehicle’s heavy weapons support lightly equipped infantry, suppressing enemy armour and bringing down lumbering monsters.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Armoured Infantry",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Armoured Skirmisher unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a visible <b>MONSTER</b> or <b>VEHICLE</b> unit, you can re-roll the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Bridgehead Strike",
+   "stratagems": [
+    {
+     "id": "000009802003",
+     "name": "FIRING HOT",
+     "flavor": "At the risk of permanently burning out power packs, hot-shot weaponry can be temporarily overcharged to provide additional punch at the crucial moment.",
+     "cp": 2,
+     "type": "Bridgehead Strike Stratagem",
+     "group": "ASTRA MILITARUM - Bridgehead Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly MILITARUM TEMPESTUS/KASRKIN unit is selected to shoot.",
+     "target": "That <b>MILITARUM TEMPESTUS/KASRKIN</b> unit.",
+     "effect": "Your unit’s Hot-shot Lascarbines, Hot-shot Lasguns, Hot-shot Laspistols, Hot-shot Marksman Rifles, Hot-shot Volley Guns and Sentry Hot-shot Volley Guns weapons that targeted an enemy unit within 12\" have +1 <b>S</b> and <b>AP</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009802002",
+     "name": "ON MY POSITION",
+     "flavor": "Circling Aeronautica Imperialis strike fighters wait above to launch strafing runs should the attack falter. In extremis, these assets can be called down upon Imperial positions in danger of being overrun, affording soldiers the desperate dignity of taking their enemies with them into death.",
+     "cp": 1,
+     "type": "Bridgehead Strike Stratagem",
+     "group": "ASTRA MILITARUM - Bridgehead Strike",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "End of your opponent’s Charge phase.",
+     "target": "One friendly engaged REGIMENT unit.",
+     "effect": "Roll one D6 for each enemy unit <b>engaged</b> with your unit:<ul><li>On a 2+ that enemy unit suffers D6 mortal wounds.</li></ul>Then, your unit suffers 3D3 <b>mortal wounds</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009802004",
+     "name": "SERVO-DESIGNATORS",
+     "flavor": "Released in a swarm from a modified Valkyrie gunship, high-altitude servo-skulls analyse targeting data from the ongoing fight and then provide updated firing solutions to the troops on the ground.",
+     "cp": 1,
+     "type": "Bridgehead Strike Stratagem",
+     "group": "ASTRA MILITARUM - Bridgehead Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly MILITARUM TEMPESTUS unit has shot.",
+     "target": "That <b>MILITARUM TEMPESTUS</b> unit.",
+     "effect": "Select one enemy unit hit by those ranged attacks. Friendly <b>MILITARUM TEMPESTUS</b> units’ ranged attacks that target that enemy unit have [IGNORES COVER].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Combined Arms",
+   "stratagems": [
+    {
+     "id": "000008381002",
+     "name": "COORDINATED ACTION",
+     "flavor": "The potency of armour and infantry is greatly enhanced when both work in close concert.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start of any phase.",
+     "target": "One Regiment unit from your army and one Squadron unit from your army within 6\" of and visible to that <b>REGIMENT</b> unit.",
+     "effect": "Until the end of the phase, Orders affecting one of your units affect the other, and vice versa.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008381005",
+     "name": "FIELDS OF FIRE",
+     "flavor": "Armour and infantry work in concert, forming overlapping fields of fire against which neither cover nor heavy armour can protect.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Regiment unit and one Squadron unit from your army that have not been selected to shoot this phase.",
+     "effect": "Select one enemy unit. Until the end of the phase, each time your selected <b>REGIMENT</b> and <b>SQUADRON</b> units make an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008381004",
+     "name": "FLEXIBLE COMMAND",
+     "flavor": "Some Astra Militarum officers have served with infantry and armour, and are equally adept at commanding either.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "Any number of Astra Militarum Officer units from your army.",
+     "effect": "Until the end of the phase, your Officers can issue Orders to Regiment units and Squadron units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008381006",
+     "name": "INSPIRED COMMAND",
+     "flavor": "The greatest officers make their voices heard at the critical moment, their orders swift and decisive.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "oppTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your opponent’s Command phase.",
+     "target": "One Astra Militarum Officer unit from your army.",
+     "effect": "Your <b>OFFICER</b> can issue one Order as if it were your Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008381003",
+     "name": "REINFORCEMENTS!",
+     "flavor": "So numerous are the infantry of the Astra Militarum that fresh reserves can be called up at a moment’s notice.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One Infantry Regiment unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
+     "effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength and with all of its wounds remaining.",
+     "restrictions": "This Stratagem cannot be used to return destroyed <b>CHARACTER</b> units to Attached units. You can only use this Stratagem once per battle."
+    },
+    {
+     "id": "000008381007",
+     "name": "STALWART PROTECTOR",
+     "flavor": "The indefatigable tanks of the Astra Militarum serve as mobile cover for the troops marching in their shadow.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Combined Arms",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Astra Militarum Vehicle unit from your army.",
+     "effect": "Until the end of the phase, each time a ranged attack is allocated to an <b>INFANTRY</b> model from your army, if that model is not fully visible to every model in the attacking unit because of your <b>VEHICLE</b>, that model has the Benefit of Cover against that attack.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Designation Force",
+   "stratagems": [
+    {
+     "id": "000010917002",
+     "name": "CLOSE-RANGE DETECTION",
+     "flavor": "With a daring reconnaissance dangerously close to the hiding enemy, soldiers can provide more accurate reports of their location.",
+     "cp": 1,
+     "type": "Designation Force Stratagem",
+     "group": "ASTRA MILITARUM - Designation Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY unit.",
+     "effect": "While a visible enemy unit is within 6\" of your unit, that unit has +3\" detection range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010917004",
+     "name": "SUMP-SMOG SCREEN",
+     "flavor": "Named for the density and reek of their concealing smoke, varied packs of foul chemicals are carried by elite scouts that can be ignited to foul the enemy’s aim.",
+     "cp": 1,
+     "type": "Designation Force Stratagem",
+     "group": "ASTRA MILITARUM - Designation Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your opponent’s Shooting phase",
+     "target": "One friendly ASTRA MILITARUM INFANTRY SMOKE unit.",
+     "effect": "When an attack targets either your unit, or a unit that is not fully visible to the attacking model because of one or more models in your unit, the target has the benefit of cover against that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010917003",
+     "name": "TRIGGERED ALERTS",
+     "flavor": "Alerted by proximity snares set up by recon teams, readied soldiers can evade their prowling foes to prepare new firing lines.",
+     "cp": 1,
+     "type": "Designation Force Stratagem",
+     "group": "ASTRA MILITARUM - Designation Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ASTRA MILITARUM INFANTRY unit.",
+     "target": "That <b>ASTRA MILITARUM INFANTRY</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\"",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Embarked Regiment",
+   "stratagems": [
+    {
+     "id": "000009381002",
+     "name": "AGAINST THE ODDS",
+     "flavor": "Imperial Guardsmen faced by nightmarish foes in the close quarters of a boarding action may be driven to fight as never before to survive.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Embarked Regiment",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army (excluding OGRYN units) that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 2.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009381005",
+     "name": "BRUTAL CHOKE POINT",
+     "flavor": "The Tactica Imperialis teaches well how to exploit choke points to slaughter the foe. Its lessons transfer well to voidship corridors and chambers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Embarked Regiment",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent's Movement or Charge phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army (excluding OGRYN units) that has not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009381003",
+     "name": "DUCK AND COVER",
+     "flavor": "Between training and the Human instinct for self-preservation, these soldiers manage to make the most of the available cover.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Embarked Regiment",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army (excluding OGRYN units) that was selected as the target of one or more of the attacking unit’s attacks and has one or more models on the opposite side of an open Hatchway from one or more models in the attacking unit.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009381004",
+     "name": "IDLE HANDS",
+     "flavor": "Spending a long time stuck in one section of a voidship leads bored soldiers to explore their surroundings and discover useful shortcuts in case of emergency.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Embarked Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that has not been selected to move this phase and is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one closed Hatchway within 1\" of your unit. Your unit can operate that Hatchway.",
+     "restrictions": "Until the end of the turn, your unit cannot operate a Hatchway again."
+    }
+   ]
+  },
+  {
+   "name": "Grizzled Company",
+   "stratagems": [
+    {
+     "id": "000010638007",
+     "name": "ADDITIONAL ARMOUR",
+     "flavor": "Veteran soldiers know the value of additional protection, whether welded to vehicles or worn under flak armour.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010638006",
+     "name": "MORDIAN MINUTE",
+     "flavor": "Named for the soldiers of Mordian, this rapid-fire drill requires exceptional accuracy and coordination, but renders even the humble lasgun highly lethal.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Astra Militarum Infantry unit from your army affected by the First Rank, Fire! Second Rank, Fire! Order.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, improve the Strength characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010638003",
+     "name": "NO RETREAT!",
+     "flavor": "Battle-hardened and zealous, the company’s grizzled elites will gladly give their lives to honour the Emperor.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army affected by the Duty and Honour! Order.",
+     "effect": "If your unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010638005",
+     "name": "PURGING FIRE",
+     "flavor": "Clear the area and defend your objectives. Take no prisoners.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army affected by an Order that has not been selected to shoot this phase.",
+     "effect": "If your unit is within range of an objective marker, until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010638002",
+     "name": "SNAP TO IT",
+     "flavor": "Reading the flow of battle and reacting in accordance, this officer expects their barked orders to be followed post-haste.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start of any phase.",
+     "target": "One Astra Militarum Officer unit from your army.",
+     "effect": "Your unit’s <b>OFFICER</b> model can issue 1 Order as if it were your Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010638004",
+     "name": "VETERAN SHARPSHOOTERS",
+     "flavor": "Marksmanship is a skill that only increases with experience.",
+     "cp": 1,
+     "type": "Grizzled Company Stratagem",
+     "group": "ASTRA MILITARUM - Grizzled Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Hammer of the Emperor",
+   "stratagems": [
+    {
+     "id": "000009866007",
+     "name": "ABLATIVE PLATING",
+     "flavor": "Crews routinely reinforce their vehicle's armour, adding ablative plating, track links, sandbags and other means to protect the hull.",
+     "cp": 2,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Astra Militarum Vehicle unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009866003",
+     "name": "BLAZING ADVANCE",
+     "flavor": "By petitioning the machine spirits of their vehicles, tank crews push their armoured steeds beyond conventional limits.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Squadron unit from your army Advances.",
+     "target": "That <b>SQUADRON</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009866005",
+     "name": "CRASH THROUGH",
+     "flavor": "Ruins, barricades, bunkers; few such structures can impede the grinding advance of an Astra Militarum armoured corps.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One Astra Militarum Vehicle unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features as if they were not there.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009866002",
+     "name": "FINAL HOUR",
+     "flavor": "Even with flames licking through the interior of their vehicle, this crew refuse to abandon their positions, regardless of the risk to their lives.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Squadron unit from your army that is Below Half-strength (excluding Officer units).",
+     "effect": "Until the end of the battle round, ranged weapons equipped by models in your unit (excluding <b>[ONE SHOT]</b> weapons) have the [HAZARDOUS] ability, and each time a model in your unit makes a ranged attack, you can ignore any or all modifiers to that attack’s Ballistic Skill characteristic and to the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009866006",
+     "name": "FURIOUS CANNONADE",
+     "flavor": "At close range, armoured vehicles open up with their full complement of weapons, dispensing the Emperor’s righteous wrath.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Squadron unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within 12\", improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009866004",
+     "name": "TACTICAL WITHDRAWAL",
+     "flavor": "Even in retreat, the armoured fist of the Astra Militarum keep their cannons firing.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Hammer of the Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Squadron unit from your army Falls Back.",
+     "target": "That <b>SQUADRON</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Mechanised Assault",
+   "stratagems": [
+    {
+     "id": "000009862004",
+     "name": "CLEAR AND SECURE",
+     "flavor": "Mechanised charges rely upon shock, awe and speed to secure ground. Any enemies that block the path must be obliterated swiftly.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009862006",
+     "name": "HASTY EXTRACTION",
+     "flavor": "Should the tide turn against them, mechanised forces swiftly re-embark their transports in order to reposition.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, after an enemy unit has selected targets for its charge but before it makes a Charge move.",
+     "target": "One Astra Militarum Infantry unit from your army that was selected as a target of that charge.",
+     "effect": "Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an AsTRA Militarum Transport from your army, it can embark within that <b>TRANSPORT</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009862007",
+     "name": "MOVE OUT",
+     "flavor": "High command’s priorities have shifted. Swift embarkation and redeployment is required.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "End of your opponent’s turn.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army.",
+     "effect": "Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an Astra Militarum Transport from your army, it can embark within that <b>TRANSPORT</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009862003",
+     "name": "RAPID DISPERSAL",
+     "flavor": "Troops trained in mechanised combat disembark swiftly from their transport’s hatches, avoiding incoming fire and advancing on their objectives.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Astra Militarum Infantry unit from your army that disembarked from a Transport this phase.",
+     "effect": "Your <b>INFANTRY</b> unit can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009862005",
+     "name": "SWIFT INTERCEPTION",
+     "flavor": "Fast-moving armoured transports allow a commander to react quickly to enemy movements and intercept outflanking opponents.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Transport unit from your army (excluding AIRCRAFT and TiTANic units) that is not within Engagement Range of one or more enemy units, and is within 8\" of the enemy unit that just ended that move.",
+     "effect": "Your <b>TRANSPORT</b> can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009862002",
+     "name": "VOX-RELAY",
+     "flavor": "This armoured transport has been modified to house a tactical command suite and vox-relay, enabling embarked officers to give orders from relative safety.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Mechanised Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Infantry Officer unit from your army embarked within a Transport. You can use this Stratagem on that unit even though it is embarked within a <b>TRANSPORT</b>.",
+     "effect": "Until the end of the phase, your unit can issue Orders even though it is not on the battlefield, and it can issue Orders to Astra Militarum Transport units from your army [excluding TiTANic units) regardless of the distance to and from your unit’s <b>TRANSPORT</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Recon Element",
+   "stratagems": [
+    {
+     "id": "000009870005",
+     "name": "COURAGEOUS DIVERSION",
+     "flavor": "These soldiers scream blood-curdling battle cries as they rush forwards, emboldening their squadmates and causing the enemy to waver.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your opponent’s Shooting phase.",
+     "target": "One Astra Militarum Infantry or Astra Militarum Mounted unit from your army.",
+     "effect": "Until the end of the phase, your unit has the Feel No Pain 6+ ability, and each time an enemy model makes an attack, if your unit is the closest eligible target, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009870002",
+     "name": "CRACK SHOTS",
+     "flavor": "Reconnaissance units are often comprised of experienced survivalists and hunters, many of whom are expert marksmen.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Platoon unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [PRECISION] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009870003",
+     "name": "DRAW THEM OUT",
+     "flavor": "Light infantry utilise harassing fire to draw their enemies into position for an ambush.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Platoon unit from your army that is within 8\" of that enemy unit, and is not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009870007",
+     "name": "SCOUTING OUTRIDERS",
+     "flavor": "Sentinels and cavalry units use their speed and mobility to outflank the foe, ready to strike at the most opportune moment.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "oppTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "End of your opponent’s turn.",
+     "target": "One Astra Militarum Mounted or Astra Militarum Walker unit from your army that is wholly within 10\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009870004",
+     "name": "SCRAMBLE FIELD",
+     "flavor": "This unit is equipped with a scramble field generator, a device capable of disrupting teleportation beacons and other homing technology.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your opponent’s Reinforcements step.",
+     "target": "One Astra Militarum Infantry unit from your army.",
+     "effect": "Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" of your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009870006",
+     "name": "TANGLEFOOT GRENADES",
+     "flavor": "Employed by skirmishers and recon troops, tanglefoot grenades ensnare advancing infantry, slowing their advance.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Recon Element",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One ASTRA MILITARUM GRENADES unit from your army.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Siege Regiment",
+   "stratagems": [
+    {
+     "id": "000009858005",
+     "name": "CALLOUS SACRIFICE",
+     "flavor": "All victory requires sacrifice. The destruction of the enemy must always take priority over the preservation of lives.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Platoon unit from your army that is within Engagement Range of one or more enemy units.",
+     "effect": "Until the end of the phase, enemy units are not considered to be within Engagement Range of your unit for the purposes of selecting targets of ranged weapons. Until the end of the phase, each time an enemy model loses a wound, while that model’s unit is within Engagement Range of your unit, roll one D6: on a 4+, one model from your unit is destroyed after the attacking unit has finished making its attacks.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009858004",
+     "name": "FLARE BURST",
+     "flavor": "As the infantry assault proceeds, flares are fired into the skies, illuminating opponents below.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Astra Militarum Character unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time your unit makes an attack that targets a visible enemy unit within 12\", you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009858006",
+     "name": "FURIOUS FUSILLADE",
+     "flavor": "Whilst accuracy has its benefits, sheer weight of fire is no less effective at bringing down the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Platoon unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, add 1 to the Attacks characteristic of ranged weapons equipped by models in your unit while targeting an enemy unit within half range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009858007",
+     "name": "MINEFIELD",
+     "flavor": "Sappers have laid down a network of mines across the battlefield. Should the enemy attempt an ill-advised assault, they will surely suffer for it.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One Platoon unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy unit ends a Charge move within Engagement Range of your unit, roll one D6 for each model in that enemy unit: for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009858003",
+     "name": "OVER THE TOP",
+     "flavor": "The whistle blows to signal the attack. Waves of infantry emerge from cover to advance upon the foe.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Start of your Command phase.",
+     "target": "One Infantry Officer model from your army.",
+     "effect": "Until the end of the phase, when your model issues the Move! Move! Move! Order, it can issue that Order to any number of eligible friendly Infantry Regiment units, regardless of range to your model.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009858002",
+     "name": "TRENCH FIGHTERS",
+     "flavor": "Inured to the savage horrors of trench warfare, these warriors will fight until their last breath.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Siege Regiment",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Astra Militarum Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 2 to the result if it is a Regiment model. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Steel Hammer",
+   "stratagems": [
+    {
+     "id": "000010788007",
+     "name": "ACCURACY UNDER PRESSURE",
+     "flavor": "Only the most disciplined soldiers and vehicle crews can maintain accuracy in the deafening confusion of an armoured clash.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010788004",
+     "name": "ADAMANTINE BEHEMOTH",
+     "flavor": "Barricades, trenches, bunkers and ruins: these obstacles are ground to dust by the obdurate advance of Astra Militarum armour.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One Astra Militarum Vehicle unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010788002",
+     "name": "ENGINE OF WRATH",
+     "flavor": "An unstoppable engine of destruction, this super-heavy tank thunders forward, crushing enemies to bloody pulp beneath its steel treads.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Astra Militarum Titanic unit from your army that has not been selected to fight this phase.",
+     "effect": "Select one enemy unit within Engagement Range of your unit. Until the end of the phase, add 6 to the Attacks characteristic of melee weapons equipped by models in your unit, improve the Armour Penetration characteristic of those weapons by 2, and each time a model in your unit fights, it can only target that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010788003",
+     "name": "IMPOSING ARRIVAL",
+     "flavor": "The arrival of a super-heavy tank on the battlefield can swiftly turn the tide of the fight.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Reinforcements step of your Movement phase, from the second battle round onwards.",
+     "target": "One Astra Militarum Titanic unit from your army that is in Reserves.",
+     "effect": "Set up your unit on the battlefield, wholly within 8\" of the battlefield edge and more than 6\" horizontally away from all enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010788005",
+     "name": "SHATTERING SALVO",
+     "flavor": "Turrets and sponsons unleash a tempest of fury, toppling fortifications and leaving stunned and wounded enemies exposed to incoming fire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Astra Militarum Titanic unit from your army has shot.",
+     "target": "That <b>ASTRA MILITARUM TITANIC</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010788006",
+     "name": "WITHERING FIREPOWER",
+     "flavor": "Subjected to a thunderous volley of explosive shells and bullets, enemies begin to waver.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Steel Hammer",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Astra Militarum Vehicle unit from your army has shot.",
+     "target": "That <b>ASTRA MILITARUM VEHICLE</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from that test.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tempestus Boarding Regiment",
+   "stratagems": [
+    {
+     "id": "000009390002",
+     "name": "BRUTAL TRAINING",
+     "flavor": "Tempestus Scions are trained in a range of specialist hand-to-hand combat techniques. Coupled with combat stimms, these make them bruising foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Tempestus Boarding Regiment",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One MILITARUM TEMPESTUS unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, add 1 to the Attacks and Strength characteristics of melee weapons equipped by models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009390003",
+     "name": "COORDINATED STRIKE",
+     "flavor": "Employing coordinated helm chronos, the Scions execute a pre-arranged simultaneous tactical manoeuvre.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Tempestus Boarding Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Start of your Command phase.",
+     "target": "One OffIcER model from your army.",
+     "effect": "Select one Order your model can issue. Every <b>ASTRA MILITARUM</b> unit from your army is issued that Order (regardless of any keywords those units are normally required to have).",
+     "restrictions": "Until the end of the turn, <b>OFFICER</b> models from your army cannot issue Orders. You can only use this Stratagem once."
+    },
+    {
+     "id": "000009390005",
+     "name": "FIRE-PATTERN HURRICANUS",
+     "flavor": "Emptying the magazines of their weapons in an indiscriminate hail of fire, the Scions create a zone of lethality that foes will struggle to advance into.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "ASTRA MILITARUM - Tempestus Boarding Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after a MILITARUM TEMPESTUS unit from your army has shot.",
+     "target": "That <b>MILITARUM TEMPESTUS</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, subtract 2 from the Move characteristic of models in that enemy unit, and subtract 2 from Advance and Charge rolls made for it.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009390004",
+     "name": "LOCKDOWN",
+     "flavor": "Voidborne Scions are trained to swiftly goad the machine spirits of bulkheads and hatches, slamming them shut in their wake to trap the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "ASTRA MILITARUM - Tempestus Boarding Regiment",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>ASTRA MILITARUM</b> unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, after your unit ends a move, you can select one open Hatchway it moved through during that move; close that Hatchway.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

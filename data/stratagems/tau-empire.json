@@ -1,0 +1,682 @@
+{
+ "faction": "T’au Empire",
+ "slug": "tau-empire",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Advanced Acquisition Cadre",
+   "stratagems": [
+    {
+     "id": "000010897004",
+     "name": "AUTOREACTIVE CAMOUFLAGE",
+     "flavor": "An experimental new form of portable electrocamouflage generators, these small devices interweave active energy shielding with passive sensor damping to further protect T’au soldiery in hiding.",
+     "cp": 1,
+     "type": "Advanced Acquisition Cadre Stratagem",
+     "group": "T’AU EMPIRE - Advanced Acquisition Cadre",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly PATHFINDER TEAM/ STEALTH BATTLESUITS unit, if that friendly unit is hidden.",
+     "target": "That <b>PATHFINDER TEAM/STEALTH BATTLESUITS</b> unit.",
+     "effect": "Your unit has +1 <b>Sv</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010897002",
+     "name": "MARKER BEACON",
+     "flavor": "These small devices emit tightbeam triangulation signals for follow‑up waves of incoming T’au forces, silently marking out strategically vital sites to be secured.",
+     "cp": 1,
+     "type": "Advanced Acquisition Cadre Stratagem",
+     "group": "T’AU EMPIRE - Advanced Acquisition Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly PATHFINDER TEAM/STEALTH BATTLESUITS unit.",
+     "effect": "Select one objective your unit is controlling. That <b>objective</b> is secured.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010897003",
+     "name": "MICRODRONE SUPPORT",
+     "flavor": "Deployed from overflights of heavier stealth‑capable carrier drones, these tiny machines provide versatile battlefield support for T’au stealth specialists, even in the midst of vicious firefights.",
+     "cp": 1,
+     "type": "Advanced Acquisition Cadre Stratagem",
+     "group": "T’AU EMPIRE - Advanced Acquisition Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly PATHFINDER TEAM/ STEALTH BATTLESUITS unit starts an action.",
+     "target": "That <b>PATHFINDER TEAM/STEALTH BATTLESUITS</b> unit.",
+     "effect": "That <b>action</b> does not prevent your unit from being eligible to shoot.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Auxiliary Cadre",
+   "stratagems": [
+    {
+     "id": "000009840003",
+     "name": "ALIEN EXPERTISE",
+     "flavor": "There is much that the alien auxiliaries of the T’au empire can teach the Fire caste, not least through practical and deadly battlefield demonstrations.",
+     "cp": 1,
+     "type": "Auxiliary Cadre Stratagem",
+     "group": "T’AU EMPIRE - Auxiliary Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to make an advance move.",
+     "target": "That <b>KROOT/VESPID STINGWINGS</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009840002",
+     "name": "EXPERIMENTAL MODIFICATIONS",
+     "flavor": "These experimental Earth caste weapon upgrades can only activate for short bursts at a time, but the extra stopping power they provide is formidable.",
+     "cp": 1,
+     "type": "Auxiliary Cadre Stratagem",
+     "group": "T’AU EMPIRE - Auxiliary Cadre",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly KROOT/VESPID STINGWINGS unit is selected to attack.",
+     "target": "That <b>KROOT/VESPID STINGWINGS</b> unit.",
+     "effect": "Your unit’s attacks have +1 <b>AP</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009840004",
+     "name": "GUIDED BY UNITY",
+     "flavor": "Firing on coordinates provided by selfless alien auxiliaries, the T’au are able to scythe down their targets with pinpoint precision.",
+     "cp": 1,
+     "type": "Auxiliary Cadre Stratagem",
+     "group": "T’AU EMPIRE - Auxiliary Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly T’AU EMPIRE unit (excluding KROOT/VESPID STINGWINGS units) is selected to shoot.",
+     "target": "That <b>T’AU EMPIRE</b> unit.",
+     "effect": "Your unit’s ranged attacks that target a unit within 9\" of a friendly <b>KROOT/VESPID STINGWINGS</b> unit have [LETHAL HITS].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Experimental Prototype Cadre",
+   "stratagems": [
+    {
+     "id": "000009984002",
+     "name": "EXPERIMENTAL AMMUNITION",
+     "flavor": "From hardened warheads and amplified ion capacitors, to hyperaccelerated pulse fields and refined fusion cores, the T’au are forever innovating improvements to improve the lethality of their ammunition.",
+     "cp": 1,
+     "type": "Experimental Prototype Cadre Stratagem",
+     "group": "T’AU EMPIRE - Experimental Prototype Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly BATTLESUIT CHARACTER unit is selected to shoot.",
+     "target": "That <b>BATTLESUIT CHARACTER</b> unit.",
+     "effect": "Your unit’s ranged attacks have:<ul><li>+1 <b>S</b>.</li><li><b><u>OR:</u></b> +1 <b>S</b>, <b>AP</b> and [HAZARDOUS].</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Kauyon",
+   "stratagems": [
+    {
+     "id": "000008443002",
+     "name": "A TEMPTING TRAP",
+     "flavor": "Kauyon teaches that many things can be used to bait a trap, luring the foe into position.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>T’AU EMPIRE</b> unit from your army that has not been selected to shoot this phase. The first time you use this Stratagem, you must also select one objective marker that is not in your opponent’s deployment zone; until the end of the battle, this becomes your Trap objective marker.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Trap objective marker, add 1 to the Wound roll.",
+     "restrictions": "You cannot use this Stratagem during the first or second battle rounds."
+    },
+    {
+     "id": "000008443005",
+     "name": "COMBAT EMBARKATION",
+     "flavor": "Those who act as the lure in the Kauyon must be ready to make a hasty withdrawal once the enemy closes into killing range, lest they be trapped.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
+     "target": "One T’au Empire Infantry unit from your army that was selected as one of the targets of that charge, and one friendly Transport.",
+     "effect": "Your unit can embark within that <b>TRANSPORT</b>. If it does, your opponent can select new targets for that charge.",
+     "restrictions": "Every model in your <b>T’AU EMPIRE INFANTRY</b> unit must be within 3\" of that <b>TRANSPORT</b> and there must be sufficient transport capacity to embark the entire unit."
+    },
+    {
+     "id": "000008443004",
+     "name": "COORDINATE TO ENGAGE",
+     "flavor": "T’au Hunter Cadres work in close coordination to destroy the most dangerous enemy targets.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>T’AU EMPIRE</b> unit from your army that has just been selected as an Observer unit (see For the Greater Good).",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets their Spotted unit, improve the Ballistic Skill characteristic of that attack by 1 and, if your unit has the Markerlight keyword, that attack has the [IGNORES COVER] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008443006",
+     "name": "PHOTON GRENADES",
+     "flavor": "Hurling a volley of photon grenades, the T’au leave their enemies dazzled and disorientated, unable to close the distance into combat at a crucial moment.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent's charge phase, just after an enemy unit has selected its charge target.",
+     "target": "One T’AU EMPIRE GRENADES unit from your army that was selected as one of the targets of that charge.",
+     "effect": "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 2 from Charge rolls made for that enemy unit.",
+     "restrictions": "You cannot target a unit that is within Engagement Range of one or more enemy units."
+    },
+    {
+     "id": "000008443003",
+     "name": "POINT-BLANK AMBUSH",
+     "flavor": "Devastating firepower need not be applied from afar, especially when striking an unsuspecting foe.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>T’AU EMPIRE</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within 9\", improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": "You cannot use this Stratagem during the first or second battle rounds."
+    },
+    {
+     "id": "000008443007",
+     "name": "WALL OF MIRRORS",
+     "flavor": "T’au Stealth Cadres utilise obfuscation fields and wide-band refraction beams to mask their advance.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kauyon",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Stealth, Ghostkeel or Commander Shadowsun unit from your army.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": "You cannot target a unit that is within Engagement Range of one or more enemy units."
+    }
+   ]
+  },
+  {
+   "name": "Kroot Hunting Pack",
+   "stratagems": [
+    {
+     "id": "000008822003",
+     "name": "A TRAP WELL LAID",
+     "flavor": "The Kroot have long perfected the art of ambush hunting, their packs working in deadly concert.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Kroot unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "After your unit has resolved its attacks this phase, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, each time a <b>KROOT</b> model from your army makes an attack that targets that enemy unit, unless the attacking unit is Battle-shocked, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008822004",
+     "name": "EMP GRENADES",
+     "flavor": "Furnished by T’au allies or returning Farstalkers, these electromagnetic grenades wreak havoc with the animuses of armoured fighting vehicles.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy <b>VEHICLE</b> unit is selected to shoot or fight.",
+     "target": "One Kroot Grenades unit from your army within 8\" of that enemy <b>VEHICLE</b> unit.",
+     "effect": "Until the end of the phase, worsen the Weapon Skill and Ballistic Skill characteristics of that enemy <b>VEHICLE</b> unit’s weapons by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008822006",
+     "name": "GUERRILLA WARRIORS",
+     "flavor": "Kroot see no value in stand-up fights, caring little for honour or glory. They hit and fade, frustrating their foes and bleeding them by degrees until - weakened and out of position - they are rendered vulnerable.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Kroot unit from your army Falls Back.",
+     "target": "That <b>KROOT</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008822007",
+     "name": "HIDDEN HUNTERS",
+     "flavor": "The Kroot are experts in camouflage and concealment, able to utilise cover in ways most foes would never consider and - to their great misfortune - do not anticipate.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Kroot unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008822002",
+     "name": "JOIN THE HUNT",
+     "flavor": "When a Kroot Hunting Pack closes in on its prey, there are often other hunters waiting to join in the fray and take their share of any spoils.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One Kroot Infantry or Kroot Hounds unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.",
+     "restrictions": "This Stratagem cannot be used to return destroyed Character units to Attached units. You can only use this Stratagem once per battle."
+    },
+    {
+     "id": "000008822005",
+     "name": "THE GRISLY FEAST",
+     "flavor": "The psychological impact of witnessing one's comrades being dismembered and devoured by gore-splattered Kroot cannot be overstated.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Kroot Hunting Pack",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Kroot unit from your army that destroyed one or more enemy units this phase.",
+     "effect": "In your opponent’s next Command phase, each enemy unit within 6\" of your unit must take a Battle-shock test. If the unit taking that test is Below Half-strength, subtract 1 from that test. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Kroot Raiding Party",
+   "stratagems": [
+    {
+     "id": "000009646002",
+     "name": "BOARDING BLADES",
+     "flavor": "Expecting close-quarters carnage, these Kroot have adapted the blades on their weapons to slice through even thick armour.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Kroot Raiding Party",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One KROOT unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. In addition, each time a model in your unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by an additional 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009646004",
+     "name": "BRUTE FORCE",
+     "flavor": "Where cunning will not suffice, the brutal strength of Krootox sees hatchways and bulkheads smashed to pieces, filling the corridors beyond with whickering shrapnel.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Kroot Raiding Party",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a KROOTOX RIDERS unit from your army opens a Hatchway.",
+     "target": "That <b>KROOTOX RIDERS</b> unit.",
+     "effect": "Roll one D6 for each unit that is within 3\" of that Hatchway, if that Hatchway is visible to that unit and that unit is wholly on the opposite side of it from your unit: on a 2-4, that enemy unit suffers 1 mortal wound; on a 5+, that enemy unit suffers 2 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009646003",
+     "name": "SWEEPING AMBUSH",
+     "flavor": "Once they spring their ambush these Kroot move fast, hacking through one band of foes and pouncing on the next before the enemy can regain their footing.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Kroot Raiding Party",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One KROOT unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". In addition, when making a Consolidation move, that model can end that move within Engagement Range of the closest enemy unit that was not visible to its unit when it started that move.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009646005",
+     "name": "TANGLEBOMB BOLAS",
+     "flavor": "Sent spinning in to entangle their targets, these weapons leave their victims easy prey for the screeching Kroot.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Kroot Raiding Party",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One KROOT unit from your army.",
+     "effect": "Select one enemy unit within 9\" of and visible to your unit and roll one D6: on a 2+, until the start of your next Shooting phase, halve the Move characteristic of models in that enemy unit and halve Advance and Charge rolls made for it.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Mont’ka",
+   "stratagems": [
+    {
+     "id": "000008812003",
+     "name": "AGGRESSIVE MOBILITY",
+     "flavor": "By advancing swiftly into commanding positions, Mont’ka forces maximise the benefits of their enemies' shock and disorientation.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>T’AU EMPIRE</b> unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008812005",
+     "name": "COMBAT DEBARKATION",
+     "flavor": "The most aggressive Fire caste warriors sometimes spring from moving transports, roll with the impact of landing, and come up with weapons already blazing.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One T’au Empire Infantry unit from your army that disembarked from a <b>TRANSPORT</b> this turn.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets the closest enemy unit, you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008812007",
+     "name": "COUNTERFIRE DEFENCE SYSTEMS",
+     "flavor": "Point-defence systems trigger as incoming fire is detected, blasting projectiles from the air and lessening the power of the enemy fusillade.",
+     "cp": 2,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>T’AU EMPIRE</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008812004",
+     "name": "FOCUSED FIRE",
+     "flavor": "Mont’ka doctrine heavily emphasises the massed concentration of fire upon a single target at a time, obliterating each component of the enemy force in succession with a series of unrelenting barrages.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "Two <b>T’AU EMPIRE</b> units from your army that have not been selected to shoot this phase, and one enemy unit.",
+     "effect": "Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target for that attack), and when resolving that attack, improve the Armour Penetration characteristic by 1.",
+     "restrictions": "You cannot use this Stratagem during the fourth or fifth battle rounds."
+    },
+    {
+     "id": "000008812002",
+     "name": "PINPOINT COUNTER-OFFENSIVE",
+     "flavor": "Mont’ka emphasises rapid evolving threat-analysis and the application of overwhelming firepower to eliminate emergent high-priority targets.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One <b>T’AU EMPIRE</b> unit (excluding Kroot units) from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "Until the end of the battle, each time a <b>T’AU EMPIRE</b> unit (excluding <b>KROOT</b> units) from your army makes an attack that targets the enemy unit that just destroyed your unit, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008812006",
+     "name": "PULSE ONSLAUGHT",
+     "flavor": "Rather than charge into hand-to-hand combat, T’au soldiery instead intensify their fire patterns, pinning their advancing foes and staving off their onslaught.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Mont’ka",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One T’au Empire Infantry unit (excluding Kroot units) from your army that has just shot, and one enemy unit (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) hit by one or more of those attacks.",
+     "effect": "Until the end of your opponent’s next turn, that enemy unit is shaken. While a unit is shaken, subtract 2 from its Move characteristic and subtract 2 from Advance and Charge rolls made for it.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Retaliation Cadre",
+   "stratagems": [
+    {
+     "id": "000008816002",
+     "name": "FAIL-SAFE DETONATOR",
+     "flavor": "Devices are incorporated into some battlesuits either to prevent high-ranking pilots being taken alive for interrogation or to prevent just such fatal explosions.",
+     "cp": 2,
+     "type": "Epic Deed Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after a T’au Empire Battlesuit model from your army is destroyed.",
+     "target": "That destroyed model’s unit. You can use this Stratagem on that unit even if that unit was just destroyed.",
+     "effect": "Before removing your model from play, if it has the Deadly Demise ability, do not roll for that ability; instead, you can choose whether the result of that roll is a 1 or a 6. If your model does not have the Deadly Demise ability, roll one D6 for each unit within 6\" of it: on a 4+, that unit suffers D3 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008816007",
+     "name": "GRAV-INHIBITOR FIELD",
+     "flavor": "First used by O’Jir during the battle for Laguna Shard, these battlesuit-mounted emitters batter advancing foes backwards with gravitic pulse waves.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
+     "target": "One T’au Empire Battlesuit unit from your army that was selected as a target of that charge.",
+     "effect": "That enemy unit must immediately take a Battle-shock test and you must roll one D6 for each model in that enemy unit: for each 6, that enemy unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008816003",
+     "name": "STIMM INJECTORS",
+     "flavor": "On-board hypodermics shunt pain-blockers and chemical stimulants into the pilot's system.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One T’au Empire Battlesuit unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008816005",
+     "name": "THE ARRO’KON PROTOCOL",
+     "flavor": "Commander Arro’kon’s teachings are considered pre-eminent in the art of engaging and eliminating numerically overwhelming enemy formations.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One T’au Empire Battlesuit unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit that contains 6 or more models, that attack has the [SUSTAINED HITS 1] ability. If that attack targets an enemy unit that contains 11 or more models, it has the [SUSTAINED HITS 2] ability instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008816004",
+     "name": "THE SHORTENED BLADE",
+     "flavor": "Made famous by Commander Farsight and his protege Brightsword, this philosophy encourages pilots to drop into the very teeth of the enemy army and apply their firepower at point-blank range.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One T’au Empire Battlesuit unit from your army that is arriving using the Deep Strike ability this phase.",
+     "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.",
+     "restrictions": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+    },
+    {
+     "id": "000008816006",
+     "name": "THE TORCHSTAR GAMBIT",
+     "flavor": "Though now disgraced by association with O'Shovah, Sub-Commander Torchstar’s strike-and-fade tactics are still taught - albeit officially under other names - in many Fire caste academies.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Retaliation Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One T’au Empire Battlesuit unit from your army that can <b>FLY</b> whose attacks have been resolved this phase.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, it can make a Normal move. If it does, your unit cannot declare a charge this turn",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Starfire Cadre",
+   "stratagems": [
+    {
+     "id": "000009637002",
+     "name": "FIRING LINE",
+     "flavor": "Should the foe break through one line of Fire caste defence, the next is ready to push them back from vital sites aboard the contested ship.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Starfire Cadre",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit destroys a <b>T’AU EMPIRE</b> unit from your army.",
+     "target": "One FIRE WARRIOR or PATHfINDER TEAM unit from your army that is not within Engagement Range of one or more enemy units, has not fired Overwatch this turn and is within 9\" of that enemy unit.",
+     "effect": "Your unit can shoot as if it were your Shooting phase, but when doing so, models in your unit can only target that enemy unit (and only if it is an eligible target) and, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ is required to score a hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009637005",
+     "name": "PULSE BARRAGE",
+     "flavor": "The tight confines of voidship warfare funnel the enemy right into the waiting T'au guns.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Starfire Cadre",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent’s Movement or Charge phase.",
+     "target": "One FIRE WARRIOR or PATHfINDER TEAM unit from your army that has not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009637004",
+     "name": "RESPONSIVE VOLLEY",
+     "flavor": "Should enemy forces be suddenly revealed during such close-confines combat, Fire caste soldiery are trained to loose immediate, punishing firepower.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "T’AU EMPIRE - Starfire Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a FIRE WARRIOR or PATHfINDER TEAM unit from your army opens a Hatchway.",
+     "target": "That <b>FIRE WARRIOR</b> or <b>PATHFINDER TEAM</b> unit.",
+     "effect": "Until the end of the turn, each time a model in your unit makes a ranged attack that targets an enemy unit wholly on the opposite side of that Hatchway from them, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009637003",
+     "name": "RETREATING FIRE",
+     "flavor": "Collapsing lines of infantry provide a defence in depth through the shipboard confines, allowing the enemy to overextend even as retreating T'au continue to pour fire into them.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "T’AU EMPIRE - Starfire Cadre",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One FIRE WARRIOR or PATHfINDER TEAM unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to shoot in a turn in which it Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

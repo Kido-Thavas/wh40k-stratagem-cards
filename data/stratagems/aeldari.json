@@ -1,0 +1,1791 @@
+{
+ "faction": "Aeldari",
+ "slug": "aeldari",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Armoured Warhost",
+   "stratagems": [
+    {
+     "id": "000009770002",
+     "name": "LAYERED WARDS",
+     "flavor": "The wraithbone superstructure of this vehicle has been interlaced with warding runes, enabling its hull to resist incoming fire.",
+     "cp": 1,
+     "type": "Armoured Warhost Stratagem",
+     "group": "AELDARI - Armoured Warhost",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly AELDARI VEHICLE unit suffers a mortal wound.",
+     "target": "That <b>AELDARI VEHICLE</b> unit.",
+     "effect": "Your unit has Feel No Pain 5+ against mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009770003",
+     "name": "SOULSIGHT",
+     "flavor": "Spirit stones containing the souls of gifted seers have been embedded into this vehicle’s targeting matrices. The essences within lend guidance even in death.",
+     "cp": 1,
+     "type": "Armoured Warhost Stratagem",
+     "group": "AELDARI - Armoured Warhost",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly AELDARI VEHICLE unit is selected to shoot.",
+     "target": "That <b>AELDARI VEHICLE</b> unit.",
+     "effect": "Your unit’s attacks can re-roll:<ul><li><u>One</u> hit roll.</li><li><u>One</u> wound roll.</li><li><u>One</u> damage roll.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000009770004",
+     "name": "VECTORED ENGINES",
+     "flavor": "The result of exquisite and ingenious Aeldari engineering, vectored engines enable grav vehicles to evade their enemies while maintaining accurate fire.",
+     "cp": 1,
+     "type": "Armoured Warhost Stratagem",
+     "group": "AELDARI - Armoured Warhost",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly AELDARI VEHICLE unit makes a fall-back move.",
+     "target": "That <b>AELDARI VEHICLE</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to shoot.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Army Rules",
+   "stratagems": [
+    {
+     "id": "000009895007",
+     "name": "FADE BACK",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "In your opponent’s Shooting phase, just after an enemy unit has shot."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "One eligible unit from your army (excluding Titanic units) that was hit by one or more of those attacks can make a Normal move of up to D6+1\"."
+      }
+     ]
+    },
+    {
+     "id": "000009895003",
+     "name": "FLITTING SHADOWS",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at that unit."
+      }
+     ]
+    },
+    {
+     "id": "000009895006",
+     "name": "OPPORTUNITY SEIZED",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "When an enemy unit ends a Fall Back move."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "One eligible unit from your army (excluding Titanic units) that started the phase within Engagement Range of that enemy unit can make a Normal move of up to D6+1\"."
+      }
+     ]
+    },
+    {
+     "id": "000009895004",
+     "name": "STAR ENGINES",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "When an eligible Vehicle unit from your army is selected to make an Advance move."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Until the end of the turn, Ranged weapons equipped by this unit have the [ASSAULT] ability."
+      }
+     ]
+    },
+    {
+     "id": "000009895005",
+     "name": "SUDDEN STRIKE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "When an eligible unit from your army ends a charge move."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Until the end of the turn, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\"."
+      }
+     ]
+    },
+    {
+     "id": "000009895002",
+     "name": "SWIFT AS THE WIND",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Agile Manoeuvre",
+     "group": "AELDARI - Army Rules",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "TRIGGER:",
+       "html": "When an eligible unit from your army is selected to make a Normal, Advance or Fall Back move. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time)."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Until the end of the phase, add 2\" to the Move characteristic of models in that unit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aspect Host",
+   "stratagems": [
+    {
+     "id": "000009928005",
+     "name": "DOOM INESCAPABLE",
+     "flavor": "Cast with the force of a thunderbolt, the Avatar's weapon strikes the foe with meteoric force.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Avatar of Khaine model from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, your model’s Wailing Doom ranged weapon has a Range characteristic of 18\" and a Damage characteristic of 8.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009928007",
+     "name": "KHAINE’S VENGEANCE",
+     "flavor": "Embodying the rage of Khaine himself, these warriors press home their attack and strike down those cowards who seek to flee their fury.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) is selected to Fall Back.",
+     "target": "One Aspect Warriors or Avatar of Khaine unit from your army that is within Engagement Range of that enemy unit.",
+     "effect": "All models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009928006",
+     "name": "PRETERNATURAL PRECISION",
+     "flavor": "Analysing their targets' weaknesses with incredible skill, the Aeldari fire for lethal effect.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Aspect Warriors unit from your army that has not been selected to shoot this phase.",
+     "effect": "Each time you use this Stratagem, you can remove one Aspect Shrine token your unit has (see datasheets). Then, select one of the following abilities, or select two of the following abilities if you removed an Aspect Shrine token during this usage of this Stratagem: [IGNORES COVER], [LETHAL HITS], [SUSTAINED HITS 1]. Until the end of the phase, ranged weapons equipped by models in your unit have the selected abilities.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009928004",
+     "name": "SKYBORNE SANCTUARY",
+     "flavor": "The Aeldari excel in striking swiftly then leaping back into the safety of their skimming transports.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One unengaged ASURYANI unit from your army that was eligible to fight this phase and one friendly TRANSPORT it is able to embark within.",
+     "effect": "If your <b>ASURYANI</b> unit is wholly within 6” of that <b>TRANSPORT</b>, it can embark within it.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009928003",
+     "name": "TO THEIR FINAL BREATH",
+     "flavor": "As champions and defenders of a dying race, these warriors fight furiously to the very end.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Aspect Warriors or Avatar of Khaine unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Each time you use this Stratagem, you can remove one Aspect Shrine token your unit has (see datasheets). Then, until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if you removed an Aspect Shrine token during this usage of this Stratagem. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009928002",
+     "name": "WARRIOR FOCUS",
+     "flavor": "So absolute is the focus of these warriors in battle that nothing can distract them or stay their blows.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Aspect Host",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Aspect Warriors or Avatar of Khaine unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to that attack’s Ballistic Skill, Weapon skill, Strength, Armour Penetration and Damage characteristics and/or any or all modifiers to the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Corsair Coterie",
+   "stratagems": [
+    {
+     "id": "000010705006",
+     "name": "CLOAK AND SHADOW",
+     "flavor": "Having secured their prize, the Anhrathe melt into the shadows, leaving their foes shooting at shadows.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Aeldari Infantry unit from your army that is within range of an objective marker that you control and that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Stealth ability and your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010705005",
+     "name": "INTO THE BREACH",
+     "flavor": "Corsair raiders are swift to exploit gaps in the enemy line and advance upon their objectives.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Anhrathe unit from your army destroyed one or more enemy units.",
+     "target": "That <b>ANHRATHE</b> unit.",
+     "effect": "After your unit has resolved all of its shooting attacks, it can make a Normal move of up to D6+1\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010705003",
+     "name": "LETHAL RUSE",
+     "flavor": "With a final flurry of gunshots, blade strikes and explosives, these warriors feign retreat before striking again with renewed aggression.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an <b>AELDARI</b> unit from your army Falls Back.",
+     "target": "That <b>AELDARI</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back. If it is an Anhrathe unit, also select one enemy unit your unit was within Engagement Range of at the start of the phase, and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010705004",
+     "name": "OUTCAST AMBUSH",
+     "flavor": "Anhrathe raiders often find common ground with other Aeldari Outcasts, who use the distraction of the Corsair onslaught to ambush unsuspecting foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Rangers or Shroud Runners unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] and [RAPID FIRE 1] abilities, and until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010705002",
+     "name": "PIRATES’ DUE",
+     "flavor": "In their pursuit of riches, Anhrathe warriors will fight with violent fury to seize their due.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "The Fight phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1. If your unit has the Anhrathe keyword, then until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit within range of an objective marker, you can re-roll the Wound roll instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010705007",
+     "name": "VENGEFUL SORROW",
+     "flavor": "Anhrathe share bonds forged in battle. The loss of an ally inspires sorrow and fury in equal measure.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Corsair Coterie",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One AELDARI INFANTRY unit from your army, if one or more models in that unit were destroyed as a result of those attacks, and if that <b>AELDARI</b> unit is neither Battle-shocked nor within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a surge move of up to D6+1\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Devoted of Ynnead",
+   "stratagems": [
+    {
+     "id": "000009920007",
+     "name": "DEATH ANSWERS DEATH",
+     "flavor": "As the foe slays their warriors, a terrible vigour grips the Ynnari and compels them to repay the slaughter in kind.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "End of your opponent’s Shooting phase.",
+     "target": "One Ynnari unit from your army (excluding Wraith Construct units), if one or more models in that unit were destroyed this phase.",
+     "effect": "Your unit can shoot as if it were your Shooting phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009920004",
+     "name": "EMISSARIES OF YNNEAD",
+     "flavor": "Immersed in murder and gripped by holy purpose, these warriors bring Ynnead’s fatal message and his final gift to all who face them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a Ynnari Infantry unit from your army has selected its targets.",
+     "target": "That <b>YNNARI INFANTRY</b> unit.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1. If your unit is below its Starting Strength, you can re-roll the Hit roll instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009920003",
+     "name": "MACABRE RESILIENCE",
+     "flavor": "Such is the conviction and power of the Ynnari that sometimes even mortal wounds cannot slow them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Ynnari Infantry or Ynnari Mounted unit from your army (excluding Wraith Construct units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009920002",
+     "name": "PALL OF DREAD",
+     "flavor": "Even after they fall, the most fervent Ynnari leave a sinister sense of watchfulness in their wake like some invisible death shroud.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One Ynnari unit from your army that was just destroyed while it was within range of one or more objective markers you controlled at the end of the previous phase. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "Select one of those objective markers. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009920005",
+     "name": "PARTING THE VEIL",
+     "flavor": "In the moment of transcendent glory, before the Ynnari give their essence to their god, they fight harder than ever to take the foe with them to death.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Ynnari unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009920006",
+     "name": "SOULSIGHT",
+     "flavor": "Perceiving the flickering soulstuff of their foes, the Ynnari strike with ruthless precision.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Devoted of Ynnead",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Ynnari unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] and [IGNORES COVER] abilities.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Eldritch Raiders",
+   "stratagems": [
+    {
+     "id": "000010700006",
+     "name": "IMPEDING FIRE",
+     "flavor": "As the foes attempt to close in, Yriel’s cunning outcasts stymie their assault with a dazzling burst of distracting fire.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One Rangers, Shroud Runners or Starfang unit from your army.",
+     "effect": "Select one enemy unit (excluding <b>TITANIC</b> units) visible to and within 36\" of your unit. Until the end of the phase, each time that enemy unit declares a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010700005",
+     "name": "NO PREY TOO BIG",
+     "flavor": "By accurately targeting weak points in anatomies and superstructures, the Anhrathe can bring down even the most resilient of foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Anhrathe, Rangers or Shroud Runners unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if the Strength characteristic of that attack is less than the highest Toughness characteristic of models in the target unit, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010700002",
+     "name": "RAIDERS’ SPOILS",
+     "flavor": "Even as battle rages around them, the Eldritch Raiders prioritise the seizing of treasures above the destruction of their foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One Anhrathe unit from your army that is within Engagement Range of one or more enemy units.",
+     "effect": "Until the start of the next Command phase, add 1 to the Objective Control characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010700003",
+     "name": "RUTHLESS KILLERS",
+     "flavor": "These are Yriel’s chosen killers, and there is no escape for their prey.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Corsair Voidscarred unit from your army that has not been selected to shoot or Fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010700007",
+     "name": "WITHDRAW AND REINFORCE",
+     "flavor": "Prince Yriel commands resources beyond the dreams of most Corsair Princes. Depleted bands may fall back from the battlefield to be reinforced and resupplied at a moment’s notice.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Anhrathe unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves. If that unit is below Starting Strength, return all destroyed models (excluding <b>CHARACTER</b> models) to that unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010700004",
+     "name": "YRIEL’S EXAMPLE",
+     "flavor": "Inspired by their prince, who has felt Ynnead’s touch, the Eldritch Raiders laugh in the face of death.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "AELDARI - Eldritch Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Aeldari Infantry unit from your army (excluding Wraith Construct units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Fateful Performance",
+   "stratagems": [
+    {
+     "id": "000011045004",
+     "name": "DECEPTIVE FEINT",
+     "flavor": "Advancing foes assured of cutting the Harlequins down are often left thwarted with naught but a swirl of holofield shards where their prey once stood.",
+     "cp": 1,
+     "type": "Fateful Performance Stratagem",
+     "group": "AELDARI - Fateful Performance",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged HARLEQUINS INFANTRY unit.",
+     "target": "That <b>HARLEQUINS INFANTRY</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011045003",
+     "name": "EXIT THE STAGE",
+     "flavor": "Players know when to fade back from the stage of war, ready to strike again when their moment comes.",
+     "cp": 1,
+     "type": "Fateful Performance Stratagem",
+     "group": "AELDARI - Fateful Performance",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged HARLEQUINS unit.",
+     "effect": "Place your unit in strategic reserves",
+     "restrictions": ""
+    },
+    {
+     "id": "000011045002",
+     "name": "HEROES’ FALL",
+     "flavor": "Though they may be slain, this step of the saedath calls on the players to act out the demise of tragic heroes who take their enemies with them to death.",
+     "cp": 1,
+     "type": "Fateful Performance Stratagem",
+     "group": "AELDARI - Fateful Performance",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly HARLEQUINS unit.",
+     "target": "That <b>HARLEQUINS</b> unit.",
+     "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:<ul><li>On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ghosts of the Webway",
+   "stratagems": [
+    {
+     "id": "000009916006",
+     "name": "BLOODY DANCE",
+     "flavor": "Enemies goaded into following the steps of the saedath come unwittingly on cue to their executions.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "End of your opponent’s Charge phase.",
+     "target": "One Harlequins Infantry or Harlequins Mounted unit from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.",
+     "effect": "Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge.",
+     "restrictions": "Note that even if this charge is successful, your unit does not receive any Charge bonus this turn."
+    },
+    {
+     "id": "000009916007",
+     "name": "EXIT THE STAGE",
+     "flavor": "Players know when to fade back from the stage of war, ready to strike again when their moment comes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Harlequins unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009916003",
+     "name": "HEROES’ FALL",
+     "flavor": "Though they may be slain, this step of the saedath calls on the players to act out the demise of tragic heroes who take their enemies with them to death.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Harlequins unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009916004",
+     "name": "MOCKING FLIGHT",
+     "flavor": "The Harlequins tumble away in mock terror and panic before spinning back into the fight with cruel laughter and redoubled fury.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Harlequins unit from your army Falls Back.",
+     "target": "That <b>HARLEQUINS</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009916002",
+     "name": "STAGED DEATH",
+     "flavor": "A feigned death and sudden, shocking return are as impactful as dismaying to the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One Harlequins Character model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "At the end of the phase, set your model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with half of its starting number of wounds remaining.",
+     "restrictions": "Each model can only be targeted with this Stratagem once per battle."
+    },
+    {
+     "id": "000009916005",
+     "name": "TRICKSTERS’ RETORT",
+     "flavor": "To the Harlequins, the foe are simply unwitting dance partners, their every move matched with graceful aplomb.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Ghosts of the Webway",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Troupe unit from your army that is within 8\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Guardian Battlehost",
+   "stratagems": [
+    {
+     "id": "000009912006",
+     "name": "BLADES OF ASURYAN",
+     "flavor": "Asuryani martial teachings enable those wielding ranged weapons to employ them as close-quarter implements of death as well.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Dire Avengers or Guardians unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [PISTOL] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009912007",
+     "name": "COST OF VICTORY",
+     "flavor": "In so desperate and vital a fight, the Aeldari must accept casualties they would normally avoid and even send fresh warriors in to bolster the flagging ranks if it means victory.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Guardians unit from your army.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, remove it from the battlefield and place it into Strategic Reserves. When doing so, return every destroyed <b>GUARDIANS</b> model to your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009912003",
+     "name": "SHIELD NODES",
+     "flavor": "Exploiting a spar of old Aeldari technology, these warriors engage the flickering ghosts of ancient defensive force fields.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Dire Avengers or Guardians unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "If your unit is within range of one or more objective markers, until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009912005",
+     "name": "TIME TO STRIKE",
+     "flavor": "Storm Guardians train to recognise where and when their selfless aggression can best benefit their craftworld and never to miss such opportunities.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Storm Guardians unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit. Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009912004",
+     "name": "VAUL’S VENGEANCE",
+     "flavor": "Swift and terrible vengeance comes for those who dare strike down the warriors of the Aeldari in the form of searing heavy weapons fire.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit destroys a Dire Avengers or Guardians unit from your army.",
+     "target": "One War Walkers unit from your army.",
+     "effect": "After that enemy unit has finished making its attacks, your unit can shoot as if it were your Shooting phase, but when resolving those attacks, it can only target that enemy unit (and only if it is an eligible target).",
+     "restrictions": "You can only use this Stratagem once per battle round."
+    },
+    {
+     "id": "000009912002",
+     "name": "WARDING SALVOES",
+     "flavor": "Woe betide the foe that seeks to claim the holdings of armed and determined Asuryani.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Guardian Battlehost",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Dire Avengers or Guardians unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit within range of one or more objective markers, you can re-roll the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Khaine’s Arrow",
+   "stratagems": [
+    {
+     "id": "000009326003",
+     "name": "BLADEFOCUS",
+     "flavor": "Those Aspect Warriors best versed in close-quarters combat fight all the harder, knowing they must act as the piercing tip of their host's strike.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Khaine’s Arrow",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One HOwLING BANSHEES or STRIKING ScORPIONS unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if it made a Charge move this turn, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009326004",
+     "name": "CRITICAL CAPTURE",
+     "flavor": "These warriors know precisely which strategic sites must be secured, and in what order.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Khaine’s Arrow",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One <b>AELDARI</b> unit from your army (excluding CHARAcTER units).",
+     "effect": "Until the start of your next Command phase, add 1 to the Objective Control characteristic of models in your unit. In addition, at the end of your turn, select one objective marker you control that your unit is within range of. That objective marker is Secured by your army.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009326005",
+     "name": "FOCUSED FUSILLADE",
+     "flavor": "The fiery passage of Khaine's Arrow scours the enemy away, leaving them nowhere to hide.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Khaine’s Arrow",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One DIRE AvENGERS, FIRE DRAGONS, SwOOPING HAwKS or WARP SPIDERS unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009326002",
+     "name": "VOID GHOSTS",
+     "flavor": "Exploiting the fluctuating gravity of voidship fighting and flowing with the nigh-imperceptible movements of the vessel around them, the Aeldari acrobatically evade the blasts and blades of their foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Khaine’s Arrow",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>AELDARI</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Path of the Outcast",
+   "stratagems": [
+    {
+     "id": "000011049003",
+     "name": "CASTING BACK THE VEIL",
+     "flavor": "Once these snipers have found their range to a shrouded foe with marksmen’s instincts and esoteric targeting technology, they swiftly pass this knowledge onto their allies.",
+     "cp": 1,
+     "type": "Path of the Outcast Stratagem",
+     "group": "AELDARI - Path of the Outcast",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.",
+     "target": "That <b>RANGERS/SHROUD RUNNERS</b> unit.",
+     "effect": "Select one enemy unit hit by those ranged attacks. That enemy unit has +6\" detection range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011049002",
+     "name": "ELDRITCH SUPPRESSION",
+     "flavor": "Struck by a sudden volley of precision shots when no foe can be pinpointed can shake the resolve of the most stoic warriors.",
+     "cp": 1,
+     "type": "Path of the Outcast Stratagem",
+     "group": "AELDARI - Path of the Outcast",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.",
+     "target": "That <b>RANGERS/SHROUD RUNNERS</b> unit.",
+     "effect": "Select one enemy unit hit by those ranged attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll if a model in that enemy unit was destroyed by those attacks.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011049004",
+     "name": "NOMADS OF THE HIDDEN WAY",
+     "flavor": "The unconstrained nomadism of a craftworld’s outcasts extends to the battlefield, such that few foes can respond before they melt back into hiding to hunt elsewhere.",
+     "cp": 1,
+     "type": "Path of the Outcast Stratagem",
+     "group": "AELDARI - Path of the Outcast",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly RANGERS/SHROUD RUNNERS unit has shot.",
+     "target": "That <b>RANGERS/SHROUD RUNNERS</b> unit.",
+     "effect": "<ul><li>Your unit can make a normal move of up to D6\".</li><li>Your unit is <u>not</u> eligible to declare a charge or embark within a TRANSPORT until the end of the turn.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Protector Host",
+   "stratagems": [
+    {
+     "id": "000009335005",
+     "name": "RAPID AMBUSH",
+     "flavor": "Reacting with a speed most mortal beings could not dream of, the Aeldari engulf emerging foes in a sudden hail of gunfire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Protector Host",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit opens a Hatchway.",
+     "target": "One DIRE AvENGERS or GUARDIANS unit from your army that has not fired Overwatch this phase and is wholly on the opposite side of that Hatchway from that enemy unit.",
+     "effect": "If that enemy unit is within 9\" of and visible to your unit, roll one D6: on a 2-5, that enemy unit suffers 1 mortal wound; on a 6, that enemy unit suffers 2 mortal wounds. If that enemy unit suffers one or more mortal wounds in this way, your unit can then make a Normal move of up to D6”.",
+     "restrictions": "Until the end of the turn, your unit cannot fire Overwatch."
+    },
+    {
+     "id": "000009335004",
+     "name": "SHIELD OF BLADES",
+     "flavor": "A discipline refined for shipboard battle, this feat of marksmanship sees the Aeldari overlap annihilating hails of defensive fire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Protector Host",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent’s Movement or Charge phase.",
+     "target": "One DIRE AvENGERS or GUARDIAN DEfENDERS unit from your army that has not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009335003",
+     "name": "SHURIKEN STORM",
+     "flavor": "Shuriken weaponry fill corridors and chambers with inescapable hails of monomolecular discs and reduce enemy boarding parties to bloodied ruin.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Protector Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, add 1 to the Strength characteristic of Avenger shuriken catapults, shuriken catapults, shuriken pistols and shuriken cannons equipped by models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009335002",
+     "name": "VOID GHOSTS",
+     "flavor": "Exploiting the fluctuating gravity of voidship fighting and flowing with the nigh-imperceptible movements of the vessel around them, the Aeldari acrobatically evade the blasts and blades of their foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Protector Host",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>AELDARI</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Seer Council",
+   "stratagems": [
+    {
+     "id": "000009924005",
+     "name": "FATE INESCAPABLE",
+     "flavor": "The Aeldari have already seen how best to lay low this enemy and strike in the sure knowledge the foe cannot evade their terrible fate.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Asuryani Infantry unit from your army (excluding Wraith Construct units) that has not been selected to shoot this phase and is within 9\" of one or more friendly Asuryani Psyker models.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability and each time a model in your unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009924003",
+     "name": "FOREWARNED",
+     "flavor": "Having foreseen already how this fight will play out, the seer projects their insights and warnings into the minds of the Aeldari who must fight it.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Asuryani Infantry unit from your army (excluding Wraith Construct units) that was selected as the target of one or more of the attacking unit’s attacks and is within 9\" of one or more friendly Asuryani Psyker models.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll and subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009924006",
+     "name": "ISHA’S FURY",
+     "flavor": "Leaping from the seer’s outstretched hand, this blast of empyric energy is a raw expression of the sorrow and bitterness suffered by the Aeldari people.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Asuryani Psyker model from your army within 9\" of that enemy unit.",
+     "effect": "Roll six D6: for each 3+, that enemy unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009924002",
+     "name": "PRESENTIMENT OF DREAD",
+     "flavor": "The seer plucks fate to find the foe suffering a horrible death, then projects it into their minds.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One Asuryani Psyker model from your army.",
+     "effect": "Select one enemy unit within 18\" of and visible to your model. That enemy unit must take a Battle-shock test, subtracting 1 from that test.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009924007",
+     "name": "PSYCHIC SHIELD",
+     "flavor": "A twist of the seer's psychic powers raises a whirling shield of empyric energy and psychokinetic debris to screen the Aeldari from enemy fire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Asuryani Infantry unit from your army (excluding Wraith Construct units) that was selected as the target of one or more of the attacking unit’s attacks and is within 9\" of one or more friendly Asuryani Psyker models.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009924004",
+     "name": "UNSHROUDED TRUTH",
+     "flavor": "Dispelling the psychosomatic mirage that has so far beguiled and assailed the foe, the seer reveals the true location of the warriors it was masquerading as.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Seer Council",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Asuryani Infantry unit from your army (excluding Wraith Construct units) that has not been selected to move this phase, was not set up on the battlefield this phase, and is within 9\" of one or more friendly Asuryani Psyker models.",
+     "effect": "<ul><li>Place your unit in strategic reserves.</li><li>Your unit has Deep Strike.</li><li>Your unit must make an ingress move this phase.</li></ul>",
+     "restrictions": "Until the end of the phase, your unit is not eligible to be selected to move."
+    }
+   ]
+  },
+  {
+   "name": "Serpent’s Brood",
+   "stratagems": [
+    {
+     "id": "000010650002",
+     "name": "FANGS OF THE BROOD",
+     "flavor": "Many are the heads of the brood, and many their fangs. As they spring and tumble over their foes, the Harlequins’ weapons echo the multiplicity of strikes unleashed by that mythic nest of snakes.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "One Troupe unit from your army.",
+     "effect": "Until the end of the phase, when using your unit’s Dance of Death ability, you can select three of the abilities for your unit to gain, instead of one.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010650007",
+     "name": "SKYWARD LUNGE",
+     "flavor": "Like a serpent rearing back to strike at its prey anew, the Harlequins sweep high and appear to quit the field, ready to descend in fury a moment later.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Harlequins Vehicle or Harlequins Mounted unit from your army.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010650004",
+     "name": "STRIKING STRIDE",
+     "flavor": "Springing between pillars and rubble, bounding forwards as though running on thin air, the Harlequins acrobatically hurl themselves into battle.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Harlequins unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010650003",
+     "name": "VENOMOUS WRATH",
+     "flavor": "Embodying the serpent that strikes with blinding swiftness, this grav-skimmer lunges suddenly into range and unleashes its full fury on the foe.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Harlequins Vehicle unit from your army that has not been selected to shoot this phase.",
+     "effect": "After your unit has shot, if it is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\". Until the end of the turn, your unit is not eligible to declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010650005",
+     "name": "WEAVERS’ COILS",
+     "flavor": "Inescapable yet impossible to catch, this unit personifies the ever-winding and incorporeal coils of the Skyweavers of myth.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your Fight phase.",
+     "target": "One Harlequins Mounted unit from your army that was eligible to fight this phase.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, it can make a Normal move. Otherwise, your unit can make a Fall Back move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010650006",
+     "name": "WEAVING STRIDE",
+     "flavor": "Maintaining their blistering pace, these warriors respond to their foes’ steps in the saedath with their own gravity-defying motions.",
+     "cp": 1,
+     "type": "Serpent’s Brood Stratagem",
+     "group": "AELDARI - Serpent’s Brood",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Harlequins Infantry unit from your army that is within 8\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Spirit Conclave",
+   "stratagems": [
+    {
+     "id": "000009908004",
+     "name": "BLADES FROM BEYOND",
+     "flavor": "Sometimes, the twinned perceptions of ghost warriors allow them to perceive - and strike at - the souls of their foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Wraithblades, Wraithlord or Wraithknight unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009908007",
+     "name": "CRUSHING STRIDES",
+     "flavor": "Elegant they may be, but the weight and implacable strength of wraith constructs on the charge can smash enemies to the ground bloody and broken.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, just after a Wraithblades, Wraithlord or Wraithknight unit from your army ends a Charge move.",
+     "target": "That <b>WRAITHBLADES</b>, <b>WRAITHLORD</b> or <b>WRAITHKNIGHT</b> unit.",
+     "effect": "Select one enemy unit within Engagement Range of your unit and roll one D6 for each <b>WRAITHBLADES</b> model in your unit, or roll four D6 if your unit has the <b>WRAITHLORD</b> keyword, or roll six D6 if your unit has the <b>WRAITHKNIGHT</b> keyword: for each 3+, that enemy unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009908002",
+     "name": "SEER’S EYE",
+     "flavor": "Seeing their prey as much through the eyes of their guiding seer as with any sense of their own, the wraith constructs strike swift and true.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Aeldari Psyker model from your army and one friendly Wraith Construct unit within 12\" of it that has not been selected to shoot or fight this phase.",
+     "effect": "Select one enemy unit visible to your <b>PSYKER</b> model. Until the end of the phase, each time a model in your <b>WRAITH CONSTRUCT</b> unit makes an attack that targets that enemy unit, you can ignore any or all modifiers to the Armour Penetration and/or Damage characteristics of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009908005",
+     "name": "SOUL BRIDGE",
+     "flavor": "It is risky for a Spiritseer to cast their awareness so far, but aiding the dead is sometimes necessary.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Wraithblades, Wraithguard or Wraithlord unit from your army and one Asuryani Psyker model from your army.",
+     "effect": "Until the start of your next Command phase, your <b>WRAITHBLADES</b>, <b>WRAITHGUARD</b> or <b>WRAITHLORD</b> unit is considered to be within 12\" of your <b>PSYKER</b> model for the purposes of the Psychic Guidance and Spirit Guides abilities.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009908006",
+     "name": "SPIRIT TOKEN",
+     "flavor": "By leaving psycho-resonant wraithbone markers upon the battlefield, these warriors wreathe vital strategic locations in an aura of dread not easily overcome.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your Movement phase.",
+     "target": "One Wraithblades or Wraithguard unit from your army.",
+     "effect": "Select one objective marker you control that your unit is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009908003",
+     "name": "WRAITHBONE ARMOUR",
+     "flavor": "The apparent fragility of wraith constructs’ lithe bodies be/ies their incredible resilience.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Spirit Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Wraith Construct unit from your army (excluding TiTANic units] that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Star-dancer Masque",
+   "stratagems": [
+    {
+     "id": "000009352005",
+     "name": "ACROBATIC LEAPS",
+     "flavor": "Reacting with a speed most mortal beings could not dream of, the Aeldari engulf emerging foes in a sudden hail of gunfire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Star-dancer Masque",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, Desperate Escape tests taken for models in your unit are automatically passed, and each time your unit makes a Normal, Advance or Fall Back move, models in your unit can move through other models as if they were not there.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009352003",
+     "name": "DARTING STRIKES",
+     "flavor": "Shuriken weaponry fill corridors and chambers with inescapable hails of monomolecular discs and reduce enemy boarding parties to bloodied ruin.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Star-dancer Masque",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009352004",
+     "name": "SERPENT STRIKE",
+     "flavor": "A discipline refined for shipboard battle, this feat of marksmanship sees the Aeldari overlap annihilating hails of defensive fire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Star-dancer Masque",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an <b>AELDARI</b> unit from your army destroys an enemy unit.",
+     "target": "That <b>AELDARI</b> unit.",
+     "effect": "Until the end of the phase, each time your unit makes a Consolidation move, it can move up to D3+3\" instead of up to 3\" and, if it cannot end that move within Engagement Range of one or more enemy units that are visible to it (and in Unit Coherency), it can still make that Consolidation move, and when doing so can move in any direction.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009352002",
+     "name": "VOID GHOSTS",
+     "flavor": "Exploiting the fluctuating gravity of voidship fighting and flowing with the nigh-imperceptible movements of the vessel around them, the Aeldari acrobatically evade the blasts and blades of their foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Star-dancer Masque",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>AELDARI</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Twilight Flickers",
+   "stratagems": [
+    {
+     "id": "000011053003",
+     "name": "CAPTIVATING PERFORMANCE",
+     "flavor": "With the placement of sentinel nodes and a performance that echoes their guardianship of things lost to other Aeldari, the Harlequins guard well that which is sacred to them.",
+     "cp": 1,
+     "type": "Twilight Flickers Stratagem",
+     "group": "AELDARI - Twilight Flickers",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly TROUPE unit.",
+     "effect": "Select one objective your unit is controlling. That <b>objective</b> is secured.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011053004",
+     "name": "PHANTASMAL MIRAGE",
+     "flavor": "The mirage launchers carried by a masque’s graceful craft can be triggered to produce haunting simulacra long enough to deceive the foe and allow a crew to manoeuvre away again to their next stage.",
+     "cp": 1,
+     "type": "Twilight Flickers Stratagem",
+     "group": "AELDARI - Twilight Flickers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly HARLEQUINS VEHICLE unit has shot.",
+     "target": "That <b>HARLEQUINS VEHICLE</b> unit.",
+     "effect": "<ul><li>Your unit can make a normal move of up to D6\".</li><li>Your unit is <u>not</u> eligible to declare a charge until the end of the turn.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011053002",
+     "name": "PRESAGED REHEARSAL",
+     "flavor": "Amongst the performances of a saedath is the climactic sundering of monstrous foes or the enemy’s hateful barques, acts the Harlequins have long mastered.",
+     "cp": 1,
+     "type": "Twilight Flickers Stratagem",
+     "group": "AELDARI - Twilight Flickers",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly TROUPE unit is selected to fight.",
+     "target": "That <b>TROUPE</b> unit.",
+     "effect": "Your unit’s melee attacks have [LANCE].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Warhost",
+   "stratagems": [
+    {
+     "id": "000009900005",
+     "name": "BLITZING FIREPOWER",
+     "flavor": "When unleashed in a close-ranged storm, Aeldari weapons fire can completely eradicate all life within the target zone.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Asuryani unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability while targeting an enemy unit within 12\". If such a weapon already has that ability, until the end of the phase, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009900004",
+     "name": "FEIGNED RETREAT",
+     "flavor": "What appears to be a full retreat one moment is revealed as the deceptive prelude to a devastating attack the next.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an Asuryani unit from your army Falls Back.",
+     "target": "That <b>ASURYANI</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009900006",
+     "name": "FIRE AND FADE",
+     "flavor": "The Aeldari are masters of hit-and-run tactics, engaging a target with a flurry of shots before swiftly ducking back out of harm's way.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Asuryani Infantry unit from your army (excluding Aircraft, Asurmen and Wraith Construct units) has shot.",
+     "target": "That <b>ASURYANI</b> unit.",
+     "effect": "Your unit can make a Normal move of up to D6+1\".",
+     "restrictions": "Until the end of the turn, your unit is not eligible to declare a charge or embark within a Transport."
+    },
+    {
+     "id": "000009900002",
+     "name": "LIGHTNING-FAST REACTIONS",
+     "flavor": "Processing events at incredible speed, these warriors easily evade attacks that would have slain any less celeritous combatants.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Asuryani unit from your army (excluding Wraith Construct units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009900003",
+     "name": "SKYBORNE SANCTUARY",
+     "flavor": "The Aeldari excel in striking swiftly, then leaping back into the safety of their skimming transports.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One unengaged ASURYANI unit from your army that was eligible to fight this phase and one friendly TRANSPORT it is able to embark within.",
+     "effect": "If your <b>ASURYANI</b> unit is wholly within 6” of that <b>TRANSPORT</b>, it can embark within it.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009900007",
+     "name": "WEBWAY TUNNEL",
+     "flavor": "By slipping away into the ethereal confines of the Webway, Aeldari warriors can circumnavigate the foe and strike from new and unexpected quarters.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Warhost",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Asuryani Infantry unit from your army that is wholly within 9\" of one or more battlefield edges.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, remove it from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Windrider Host",
+   "stratagems": [
+    {
+     "id": "000009904005",
+     "name": "DARING RIDERS",
+     "flavor": "Some of the Windrider Hosts are especially aggressive, unable to restrain the fierce joy of racing perilously close to the foe while strafing them with fire.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "The Reinforcements step of your Movement phase.",
+     "target": "One Asuryani Mounted or VYPER unit from your army in Reserves.",
+     "effect": "Until the end of the phase, when setting up your unit on the battlefield from Reserves, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units. When doing so, if your unit is set up within 8\" horizontally of one or more enemy units, until the end of the turn, it is not eligible to declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009904002",
+     "name": "DEATH FROM ON HIGH",
+     "flavor": "Streaking suddenly down from on high, the Aeldari strike like the fall of an executioner's blade.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Asuryani Mounted or VYPER unit from your army that was set upon the battlefield from Reserves this turn and has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009904006",
+     "name": "FOCUSED FIREPOWER",
+     "flavor": "Able to analyse and assess target data at incredible speeds, these Aeldari isolate the foe's weak spot and pour all their fire into it as they hurtle past.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Asuryani Mounted or VYPER unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009904003",
+     "name": "OVERFLIGHT",
+     "flavor": "These airborne warriors arc up and away from the ruin of their foes, already seeking fresh prey.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "End of your Shooting phase or the end of the Fight phase.",
+     "target": "One Asuryani Mounted unit from your army that destroyed one or more enemy units this phase.",
+     "effect": "Your unit can make a Normal move of up to 7\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009904007",
+     "name": "SPIRALLING EVASION",
+     "flavor": "None but the Aeldari could risk such breakneck and seemingly suicidal evasive manoeuvres to jink around incoming enemy fire.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Asuryani Mounted or VYPER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009904004",
+     "name": "WIND OF BLADES",
+     "flavor": "Warriors such as these cannot be pinned down or held back. They hit and run at will, hammering the foe with constant fire and slashing blows.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Windrider Host",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Asuryani Mounted or Vyper unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Wraiths of the Void",
+   "stratagems": [
+    {
+     "id": "000009343004",
+     "name": "D-STRIKE",
+     "flavor": "Recognising the importance of liminal boundaries in void warfare, the ghost warriors unleash their fury upon such a space to the shock of their foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Wraiths of the Void",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One WRAITH CONSTRUcT unit from your army that has not been selected to shoot this phase.",
+     "effect": "Select one closed Hatchway that is visible to and within range of one or more of the ranged weapons equipped by models in your unit. Open that Hatchway and, until the end of the battle, that Hatchway cannot be closed. For each enemy unit within 3\" of that Hatchway and wholly on the opposite side of it from your unit, until the start of your next Shooting phase, that enemy unit is stunned. While a unit is stunned, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+     "restrictions": "Until the end of the phase, your unit is not eligible to shoot."
+    },
+    {
+     "id": "000009343002",
+     "name": "GUARDIAN CONSTRUCTS",
+     "flavor": "Like graven sentinels the wraith constructs stand immovable, barring the enemy's path.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Wraiths of the Void",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One WRAITH CONSTRUcT unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the attacking model is wholly on the opposite side of a Hatchway from your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009343005",
+     "name": "UNFLINCHING FIRE",
+     "flavor": "None can match the calm, patient precision of those who have already known death and do not fear it.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "AELDARI - Wraiths of the Void",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent’s Movement or Charge phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009343003",
+     "name": "WRAITHSIGHT",
+     "flavor": "There are advantages to perceiving the foe as glimmering souls without the obstruction of intervening walls and bulkheads.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "AELDARI - Wraiths of the Void",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>AELDARI</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability. In addition, each time a model in your unit makes an attack, you can ignore any or all modifiers to that attack's Ballistic Skill characteristic and/or to the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

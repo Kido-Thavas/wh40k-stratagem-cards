@@ -1,0 +1,1376 @@
+{
+ "faction": "Necrons",
+ "slug": "necrons",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Annihilation Legion",
+   "stratagems": [
+    {
+     "id": "000008405006",
+     "name": "BLOOD-FUELLED CRUELTY",
+     "flavor": "Whatever strange afflictions eat away at the sanity of Destroyers and Flayed Ones, mercy is not one of them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.",
+     "target": "One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit.",
+     "effect": "Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a Normal move, but must end that move as close as possible to that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008405007",
+     "name": "INSANITY’S IRE",
+     "flavor": "To strike down one horror is merely to draw the rest of the pack's insane and murderous focus.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot.",
+     "target": "That <b>DESTROYER CULT/FLAYED ONES</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008405002",
+     "name": "MASKS OF DEATH",
+     "flavor": "Wreathed in tendrils of transdimensional shadow that intensify their deathly visages, these killing machines evoke such terror that steady aims tremble and blade arms are sapped of strength.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008405004",
+     "name": "MURDEROUS REANIMATION",
+     "flavor": "Through some quirk of their kind's shared insanity, a spark of gruesome satisfaction surges through them with every enemy life snuffed out, triggering quiescent power reserves that drive them onwards.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength.",
+     "effect": "Your unit’s Reanimation Protocols activate.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008405005",
+     "name": "PITILESS HUNTERS",
+     "flavor": "Driven into a state of hyperaggression, an Annihilation Legion's most eager hunters plunge into their prey's midst to maximise their butchery.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008405003",
+     "name": "THE SPOOR OF FRAILTY",
+     "flavor": "Where one foe falls, logic dictates all others must follow. Where blood is shed, ever must more flow.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Annihilation Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model from your unit makes an attack that targets a unit below Starting Strength, add 1 to the Hit roll. If the target is Below Half-strength, add 1 to the Wound roll as well.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Awakened Dynasty",
+   "stratagems": [
+    {
+     "id": "000008371006",
+     "name": "PROTOCOL OF THE CONQUERING TYRANT",
+     "flavor": "The legions employ the strategies of their masters in perfect synchronicity, laying down hails of mechanically coordinated fire.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, until the end of the phase, you can re-roll the Hit roll for that attack instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008371002",
+     "name": "PROTOCOL OF THE ETERNAL REVENANT",
+     "flavor": "Necron rulers possess enhanced self-repair systems.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One NECRONS INFANTRY CHARACTER model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has half of its starting number of wounds remaining.",
+     "restrictions": "Each model can only be targeted with this <b>Stratagem</b> once per battle."
+    },
+    {
+     "id": "000008371004",
+     "name": "PROTOCOL OF THE HUNGRY VOID",
+     "flavor": "Necrons strike with data-augmented accuracy.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a Necrons Character is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration].",
+     "restrictions": ""
+    },
+    {
+     "id": "000008371005",
+     "name": "PROTOCOL OF THE SUDDEN STORM",
+     "flavor": "Arcing energies leap from one Necron to the next, lending them unnatural speed and surety",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>NECRONS</b> unit from your army.",
+     "effect": "Until the end of the turn, ranged weapons equipped by models in your unit have the [ASSAULT] ability. In addition, if a Necrons Character is leading your unit, until the end of the phase, you can re-roll Advance rolls made for your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008371003",
+     "name": "PROTOCOL OF THE UNDYING LEGIONS",
+     "flavor": "Nanoscarabs are released in boiling black clouds that whirl about the legions and effect rapid repairs",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.",
+     "target": "One <b>NECRONS</b> unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.",
+     "effect": "Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit].",
+     "restrictions": ""
+    },
+    {
+     "id": "000008371007",
+     "name": "PROTOCOL OF THE VENGEFUL STARS",
+     "flavor": "Criss-crossfire leaps from the Necron ranks, forming a blazing corona of deadly energy to punish those who dare threaten the indignant nobility's legions.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Awakened Dynasty",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit destroys a <b>NECRONS</b> unit from your army.",
+     "target": "One NECRONS CHARACTER unit from your army that was within 6\" of that <b>NECRONS</b> unit when it was destroyed.",
+     "effect": "After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Canoptek Court",
+   "stratagems": [
+    {
+     "id": "000008547006",
+     "name": "COUNTERTEMPORAL SHIFT",
+     "flavor": "With a twist to the fabric of time, a bubble of another moment enshrouds these constructs. Strange emissions from long-dead elder stars or utter darkness from a nighttime far in the future occludes them from their master’s foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008547002",
+     "name": "CURSE OF THE CRYPTEK",
+     "flavor": "Vindictive Crypteks often hardwire vengeance sub protocols into the ancient cores of their unliving servants, by which a last act of reprisal is assured.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.",
+     "target": "One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks. <br>You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "Until the end of the battle, each time a friendly CANOPTEK model makes an attack that targets the attacking unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008547003",
+     "name": "CYNOSURE OF ERADICATION",
+     "flavor": "Only the foolish tread where a Cryptek has set their sights, for these arcane scientists will suffer no threat to their works.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "The start of your Shooting phase or the start of the Fight phase.",
+     "target": "One CRYPTEK or CANOPTEK unit from your army that is wholly within your army’s Power Matrix.",
+     "effect": "Until the end of the phase, weapons equipped by <b>CRYPTEK</b> or <b>CANOPTEK</b> models in your unit have the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008547005",
+     "name": "REACTIVE SUBROUTINES",
+     "flavor": "Canoptek constructs spent the long Great Sleep in watchful vigilance. Triggering a surge of power, they are capable of responsive manoeuvres to outwit the swiftest of attackers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One CANOPTEK unit from your army that is within 8\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008547004",
+     "name": "SOLAR PULSE",
+     "flavor": "By remotely accessing a hidden engine's most illuminating protocols, a Cryptek can release the awesome power of a caged solar flare.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One CRYPTEK model from your army.",
+     "effect": "Select one objective marker within 18\" of your <b>CRYPTEK</b> model. Until the end of the phase, weapons equipped by friendly <b>NECRONS</b> models have the [IGNORES COVER] ability while targeting units within range of that objective marker.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008547007",
+     "name": "SUBOPTIMAL FACADE",
+     "flavor": "Canoptek constructs use sophisticated metalogic to craft sinister ambushes. Luring the foe in by appearing at suboptimal operation, a surge of reanimation protocols suddenly swells their numbers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Court",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
+     "target": "One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.",
+     "effect": "Your unit’s Reanimation Protocols activate.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Canoptek Harvesters",
+   "stratagems": [
+    {
+     "id": "000009605005",
+     "name": "NANOSCARAB VIRUS",
+     "flavor": "The Necrons possess swarms of minute nanoscarabs that burrow into power networks and wrest control of cogitator systems.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Harvesters",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One CRYPTEK unit from your army.",
+     "effect": "For each open Hatchway within 3\" of your unit, you can close that Hatchway.",
+     "restrictions": "You can only use this Stratagem once."
+    },
+    {
+     "id": "000009605004",
+     "name": "PHASE-SHIFT",
+     "flavor": "A Canoptek Wraith's dimensional destabilisation matrix allows it to phase through solid matter to breach sealed hatches and even solid walls.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Canoptek Harvesters",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One CANOPTEK WRAITHS unit from your army that has not been selected to move this phase.",
+     "effect": "The next time your unit is selected to move this phase, models in that unit can move through Walls and closed Hatchways as if they were not there, but when doing so, no model can move more than 6\".",
+     "restrictions": "You can only use this Stratagem once."
+    },
+    {
+     "id": "000009605003",
+     "name": "QUANTUM FLARE-SHIELD",
+     "flavor": "Crypteks enhance their living metal forms with all manner of reactive defences, including single-use quantum shields that flare into life to deflect incoming fire.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "NECRONS - Canoptek Harvesters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One CRYPTEK model from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your model has a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009605002",
+     "name": "TARGETING ALGORITHMS",
+     "flavor": "A Cryptek's enhanced oculars possess exceptional visual acuity. Even in pitch-dark corridors, there can be no hiding from a Cryptek's wrath.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Canoptek Harvesters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One CRYPTEK model from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time your model makes an attack, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Cryptek Conclave",
+   "stratagems": [
+    {
+     "id": "000010665004",
+     "name": "ANIMUS CURSE",
+     "flavor": "A portion of the Cryptek’s animus clings to the battlefield just long enough to possess their servants and use them to exact revenge.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.",
+     "target": "One Cryptek model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "Until the end of the battle, each time a friendly <b>NECRONS</b> model makes an attack that targets the attacking unit, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010665003",
+     "name": "MICROSCARAB SWARM",
+     "flavor": "This thrumming cloud of minute nanoscarabs whirls around the Necrons, affecting instantaneous repairs.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Cryptek Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "If your unit has the Necron Warriors keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the Immortals keyword, until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010665002",
+     "name": "MOLECULAR TARGETING",
+     "flavor": "Targeting analysis of the targets’ molecular makeup allows all attempts at shielding or obfuscation to be bypassed with contemptuous ease.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll. If your unit has the Cryptek keyword, you can also ignore any or all modifiers to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010665007",
+     "name": "POTENTIALITY SYPHON",
+     "flavor": "Drawing upon the accumulated precausal potential energies that coalesce around significant locations, the conclave are able to steal that power and use it to trigger the unrealized probable remanifestation matrices of their own forces.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "oppTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your opponent’s Command phase.",
+     "target": "One <b>NECRONS</b> unit from your army within range of one or more objective markers.",
+     "effect": "Your unit’s Reanimation Protocols activate. If it is a Cryptek unit, it reanimates an additional 1 wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010665005",
+     "name": "SYNERGISTIC EMPOWERMENT",
+     "flavor": "Quantum reservoirs of potent energies held within this Cryptek’s warrior jewellery release a fragment of their charge to augment nearby Necron forces.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One Cryptek unit from your army.",
+     "effect": "Select one friendly <b>NECRONS</b> model (excluding Monsters and Vehicles) within 12\" of a <b>CRYPTEK</b> model in your unit. Until the end of the phase, that friendly <b>NECRONS</b> model has the <b>CRYPTEK</b> keyword.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010665006",
+     "name": "UNTAPPED POWER",
+     "flavor": "Accessing previously undreamed of skeins of cosmic power, the Cryptek unleashes terrible destructive energies onto the battlefield.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Cryptek Conclave",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Cryptek unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time your unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment Rule, you can select one additional ability from those available.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Cursed Legion",
+   "stratagems": [
+    {
+     "id": "000010669005",
+     "name": "DRIVEN TO BUTCHERY",
+     "flavor": "The murderous goad of the Destroyer madness pushes these android killers to seemingly impossible efforts to get to grips with the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting",
+      "charge"
+     ],
+     "when": "Your Shooting phase or your Charge phase.",
+     "target": "One Destroyer Cult unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+     "restrictions": "You can only use this Stratagem once per turn."
+    },
+    {
+     "id": "000010669003",
+     "name": "IMAGE OF DEATH",
+     "flavor": "Confronted with these android spectres of terminal mortality, even the most courageous enemies find their aim wavering and their limbs shaking.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Destroyer Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010669002",
+     "name": "METHODICAL MURDER",
+     "flavor": "In the grip of the Destroyer madness, these Necrons strike and slay with inhuman speed and efficiency.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monsters and Vehicles) from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010669004",
+     "name": "MORTIS PROTOCOLS",
+     "flavor": "In the absolute destruction of their enemies, the corrupted Necrons find fresh purpose and a macabre simulacrum of new life.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after the first time a Destroyer Cult unit from your army destroys an enemy unit this turn.",
+     "target": "One friendly <b>NECRONS</b> unit (excluding Monsters and Vehicles) within 9\" of that <b>DESTROYER CULT</b> unit.",
+     "effect": "The friendly unit’s Reanimation Protocols activate.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010669006",
+     "name": "SPREADING MADNESS",
+     "flavor": "It is as though witnessing other Necrons engaged in acts of merciless butchery stokes the Destroyer madness in their fellows.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monsters and Vehicles) from your army that has not declared a charge this phase.",
+     "effect": "Until the end of the phase, each time your unit declares a charge, if one or more targets of that charge are within Engagement Range of one or more friendly units, add 2 to the Charge roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010669007",
+     "name": "UNNATURAL AGGRESSION",
+     "flavor": "The android soldiery of the cursed legion are maddened with the desire to engage and slay their victims at close quarters.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Cursed Legion",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "End of your opponent’s Charge phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.",
+     "effect": "Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Deranged Outcasts",
+   "stratagems": [
+    {
+     "id": "000009597002",
+     "name": "BATHED IN BLOOD",
+     "flavor": "The Destroyer Cults leave only blood, yore and butchered bodies to mark the decks they have taken.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Deranged Outcasts",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit is destroyed by a DESTROYER CULT unit from your army",
+     "target": "That <b>DESTROYER CULT</b> unit.",
+     "effect": "Select one objective marker that your unit or the destroyed unit was within range of at the start of the phase. That objective marker is Secured by your army.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009597004",
+     "name": "RUSH TO SLAUGHTER",
+     "flavor": "Often drawn to the same blood-soaked environs, Flayed Ones and Destroyers weave around one another in their desire to kill.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Deranged Outcasts",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit has the FLAYED ONES keyword, each time it moves, models in that unit can move through friendly DESTROYER CULT models as if they were not there. If your unit has the <b>DESTROYER CULT</b> keyword, models in it can move through friendly <b>FLAYED ONES</b> models as if they were not there.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009597003",
+     "name": "SHADOW STALKERS",
+     "flavor": "Flayed Ones stalk the shadowy perimeters of the battlefield, descending upon the unwary to spill blood and harvest trophies from their corpses.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Deranged Outcasts",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, at the start of the Reinforcements step.",
+     "target": "One FLAYED ONES unit from your army that is in Reserves.",
+     "effect": "Until the end of the phase, models in your unit have the Deep Strike ability.",
+     "restrictions": "You can only use this Stratagem once."
+    },
+    {
+     "id": "000009597005",
+     "name": "TERRIFYING AMBUSH",
+     "flavor": "The sudden appearance through a bulkhead or a hatchway of a blood-slick Necron Destroyer is enough to cause the boldest warrior to quiver.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Deranged Outcasts",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a DESTROYER CULT unit from your army opens a Hatchway.",
+     "target": "That <b>DESTROYER CULT</b> unit.",
+     "effect": "For each enemy unit within 3\" of that Hatchway, if that Hatchway is visible to that unit and that unit is wholly on the opposite side of it from your unit, that unit must take a Leadership test, subtracting 2 from the result: if failed, until the end of the phase, that enemy unit cannot fire Overwatch.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Hand of the Dynasty",
+   "stratagems": [
+    {
+     "id": "000010884002",
+     "name": "DOMINANCE PROTOCOLS",
+     "flavor": "Simple and inescapable directives compel these Immortals to seize strategically vital battlefield sites and fight with redoubled fury to defend them from the foe.",
+     "cp": 1,
+     "type": "Hand of the Dynasty Stratagem",
+     "group": "NECRONS - Hand of the Dynasty",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One friendly IMMORTALS unit.",
+     "effect": "Your unit has +1 <b>OC</b> until the end of the turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010884004",
+     "name": "NANOSATURATION",
+     "flavor": "In response to enemy threats, these Necron footsoldiers unseal canoptek urns and unleash a localised nanoscarab plague to saturate the site they are holding.",
+     "cp": 1,
+     "type": "Hand of the Dynasty Stratagem",
+     "group": "NECRONS - Hand of the Dynasty",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot.",
+     "target": "That <b>IMMORTALS/NECRON WARRIORS</b> unit.",
+     "effect": "Your unit shoots using <b>snap shooting</b>, but while doing so your unit can only target that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010884003",
+     "name": "WILL OF THE CONQUEROR",
+     "flavor": "Moved like playing pieces by the irresistible will of their noble masters, the Necron soldiery rapidly secured ever more dynastic territory.",
+     "cp": 1,
+     "type": "Hand of the Dynasty Stratagem",
+     "group": "NECRONS - Hand of the Dynasty",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly IMMORTALS/NECRON WARRIORS unit.",
+     "effect": "Select one <b>objective</b> your unit is controlling. That objective is <b>secured</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Harbinger Cabal",
+   "stratagems": [
+    {
+     "id": "000010736004",
+     "name": "ANTI-PROXIMAL SUBROUTINES",
+     "flavor": "To counter the close-quarters threats in the depths of enemy vessels, Necrons employ firing patterns to scour enemy positions regardless of their proximity.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Harbinger Cabal",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [PISTOL] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010736005",
+     "name": "CONTINUUM REALIGNMENT",
+     "flavor": "Crypteks use strange technologies beyond the ken of other species, and are capable of altering space-time itself to ensure they are exactly where they need to be.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Harbinger Cabal",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your Fight phase.",
+     "target": "One Cryptek unit from your army.",
+     "effect": "Your unit can make a Normal move of up to 3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010736002",
+     "name": "DYNAMIC RECONFIGURATION",
+     "flavor": "When a Cryptek's foes threaten to thwart their schemes, rapid reassessment of the situation ensures the most effective technoarcana is employed.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Harbinger Cabal",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start of any phase.",
+     "target": "One Cryptek unit from your army.",
+     "effect": "Select one of the abilities from the Arcanoscientific Expertise Detachment rule. Until the start of your next Command phase, your unit has that ability instead of any others from the Detachment Rule.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010736003",
+     "name": "HOLOGYRIC SIMULATION",
+     "flavor": "By creating a bubble of cycling holographic simulations, a Cryptek can analyse thousands of minutely varying outcomes in a moment, ensuring they or their servants can exploit their foes' weaknesses.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Harbinger Cabal",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if your unit is within 6\" of a friendly Cryptek unit, you can re-roll the Hit roll. If your unit has the <b>CRYPTEK</b> keyword, you can re-roll the Wound roll as well.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Hypercrypt Legion",
+   "stratagems": [
+    {
+     "id": "000008555005",
+     "name": "COSMIC PRECISION",
+     "flavor": "With a sanity-defying mechanism at the heart of the tomb, dynastic astromancers divine the pre-aligned point in space and time where a crucial role can be played in the wider battle plan.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>NECRONS</b> unit from your army (excluding MONSTER units) that is arriving using an ingress move this phase.",
+     "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.",
+     "restrictions": "A unit targeted with this Stratagem is not eligible to declare a charge in the same turn."
+    },
+    {
+     "id": "000008555006",
+     "name": "DIMENSIONAL CORRIDOR",
+     "flavor": "As the tomb's warriors pass through a dimensional displacement corridor, the passage’s surface is lit with data-glyphs providing hyperlogical tactical information. When they step from an eternity gate, they are already prepared for the hunt.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One <b>NECRONS</b> unit from your army that was set up on the battlefield this turn using the Eternity Gate ability of a MONOLITH model that started the turn on the battlefield.",
+     "effect": "Your unit is eligible to charge this phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008555007",
+     "name": "ENTROPIC DAMPING",
+     "flavor": "Towering war engines rise from an erupting tomb in its defence, directing entropic energies to weaken and fracture the enemies' own weapons and turning them into dangerous tools only the desperate would use.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One TITANIC model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit.",
+     "effect": "Until the end of the phase, weapons equipped by models in the attacking unit have the [HAZARDOUS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008555002",
+     "name": "HYPERPHASIC RECALL",
+     "flavor": "Obeying recall protocols, threatened tomb defenders will phase out of existence, only to be relocated to a more advantageous position by the tomb's hulking Monoliths.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.",
+     "target": "One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly MONOLITH model.",
+     "effect": "Remove your <b>INFANTRY</b> unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your <b>MONOLITH</b> model and not within Engagement Range of one or more enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008555003",
+     "name": "QUANTUM DEFLECTION",
+     "flavor": "Necron quantum shielding is a true marvel of techno-arcana. Channelled with energy reserves from the rising tomb structures, the shielding is capable of adaptive remodulation to diffuse and deflect the most powerful enemy attacks.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008555004",
+     "name": "REANIMATION CRYPTS",
+     "flavor": "There is no rest for Necrons who fall in the service of their master. In dark crypts, their bodies are repaired and they are dispatched once more to war.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Hypercrypt Legion",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "Your <b>NECRONS WARLORD</b>.",
+     "effect": "For each of your <b>NECRONS</b> units in Reserves, that Reserves unit’s Reanimation Protocols activate.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Obeisance Phalanx",
+   "stratagems": [
+    {
+     "id": "000008551003",
+     "name": "ENSLAVED ARTIFICE",
+     "flavor": "It is not only android soldiery that be compelled to serve. With a command, prized war engines and ornate weapons are empowered to hyperlethality.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army (excluding TITANIC units) that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008551004",
+     "name": "NANOASSEMBLY PROTOCOLS",
+     "flavor": "A tomb world’s war engines are the pride of its nobility and they will suffer no affront to them, demanding the reassembly of slablike armour atom by atom even as the foe seek to sunder the vehicles.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008551005",
+     "name": "SENTINELS OF ETERNITY",
+     "flavor": "Lychguard never tire, nor give a thought to their own safety over that of their master. With parrying blows and blocking shots they protect their liege even as they continue to strike down their opponents.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One LYCHGUARD or TRIARCH PRAETORIANS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008551006",
+     "name": "SUFFER NO RIVAL",
+     "flavor": "Few enemy are worthy of a duel. What dangerous vermin are encountered are prioritised for execution to safeguard the nobles' honour.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One LYCHGUARD or TRIARCH unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [PRECISION] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008551007",
+     "name": "TERRITORIAL OBSESSION",
+     "flavor": "The ancient and arrogant will of the nobility drives their powerful servants to stand their ground defiantly as they claim the dynasty's rightful lands.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Lychguard or Triarch unit from your army.",
+     "effect": "Until the start of your next Command phase, add 1 to the Objective Control characteristic of models in your unit. If your unit has the VEHICLE keyword, add 3 to the Objective Control characteristic instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008551002",
+     "name": "YOUR TIME IS NIGH",
+     "flavor": "With a pulse of necroneural energy that erodes the foe’s will, the Necron commander declares the fall of the enemy general, promising their remaining forces that it is only a matter of time until they join their master in ignoble death.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "NECRONS - Obeisance Phalanx",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after your opponent’s <b>WARLORD</b> is destroyed.",
+     "target": "Your <b>NECRONS WARLORD</b>.",
+     "effect": "Until the end of the battle, each time an enemy unit takes a Battle-shock or Leadership test, subtract 1 from the result.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Pantheon of Woe",
+   "stratagems": [
+    {
+     "id": "000010673006",
+     "name": "CHRONODISTORTION",
+     "flavor": "With the battlefield shuddering in and out of sync with time and space, slain Necrons still strike at their enemies through cracks in temporal causality",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>NECRONS</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010673002",
+     "name": "DISHARMONISATION CASCADE",
+     "flavor": "Tear one shard suddenly from the complex web of atomic resonances and its severing triggers a violent energistic dissonance blast.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after a Necrons Monster model from your army is destroyed, before making its Deadly Demise roll.",
+     "target": "That <b>NECRONS MONSTER</b> model. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "Until the end of the phase, your model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010673005",
+     "name": "ENTROPHASIC AURA TARGETING",
+     "flavor": "Necrons’ android senses can target the foe by reading the exotic radiation signatures wreathed about them by the C’tan shards onslaught.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monsters) from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a Hit roll of 1. If the target of that attack is unravelling, re-roll a Wound roll of 1 as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010673004",
+     "name": "MASS TRANSMOGRIFICATION",
+     "flavor": "The power of the C’tan rips the foe’s greatest assets apart and forcibly reknits nearby Necron soldiery using the stolen corporeal matter.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after a Necrons Monster unit from your army destroys an enemy unit.",
+     "target": "One friendly <b>NECRONS</b> unit (excluding Monsters) within 6\" of that <b>MONSTER</b> unit.",
+     "effect": "If that enemy unit was unravelling at the start of the phase, your friendly unit’s Reanimation Protocols activate.",
+     "restrictions": "You can only use this Stratagem once per turn."
+    },
+    {
+     "id": "000010673003",
+     "name": "MOLECULAR EROSION",
+     "flavor": "Those without the will to hold themselves together start to physically tatter apart in a molecular haze in the presence of so many god shards.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One Necrons Monster unit from your army.",
+     "effect": "Select one unravelling enemy unit visible to your unit. That enemy unit must take a Battle-shock test. When doing so, subtract 1 from the result. If that test is failed, that enemy unit suffers D3+1 mortal wounds.",
+     "restrictions": "You can only use this Stratagem once per battle round."
+    },
+    {
+     "id": "000010673007",
+     "name": "PHASE MELDING",
+     "flavor": "The very stuff of reality flows together at an atomic level, and the foe find to their horror that they are literally – and gruesomely – rooted to the spot.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Pantheon of Woe",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back.",
+     "target": "One <b>NECRONS</b> unit from your army that is within Engagement Range of that enemy unit.",
+     "effect": "When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Skyshroud Spearhead",
+   "stratagems": [
+    {
+     "id": "000010888004",
+     "name": "EVASIVE PROTOCOLS",
+     "flavor": "So rapidly and seemingly randomly does this skyborne unit jink through incoming fire that it is almost impossible for foes to land a solid direct hit.",
+     "cp": 1,
+     "type": "Skyshroud Spearhead Stratagem",
+     "group": "NECRONS - Skyshroud Spearhead",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit.",
+     "target": "That <b>NECRONS MOUNTED</b> unit.",
+     "effect": "Ranged attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010888002",
+     "name": "OMNILOCKED STRAFING",
+     "flavor": "Once their targeting imperatives are locked in place, these hurtling Necron killers keep hammering their targets with fire even as they spiral and swoop back and forth across the enemy lines.",
+     "cp": 1,
+     "type": "Skyshroud Spearhead Stratagem",
+     "group": "NECRONS - Skyshroud Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly NECRONS MOUNTED unit is selected to make a fall-back move.",
+     "target": "That <b>NECRONS MOUNTED</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to shoot.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010888003",
+     "name": "SWIFT AS DEATH",
+     "flavor": "Reacting with android hyperresponsiveness, these skimmer Necrons fire thrusters and surge across the battlefield.",
+     "cp": 1,
+     "type": "Skyshroud Spearhead Stratagem",
+     "group": "NECRONS - Skyshroud Spearhead",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit.",
+     "target": "That <b>NECRONS MOUNTED</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Starshatter Arsenal",
+   "stratagems": [
+    {
+     "id": "000009750004",
+     "name": "CHRONOSHIFT",
+     "flavor": "The time-bending technologies in the nobility’s powerful vehicles allow them to traverse the battlefield in stuttering bursts of hypervelocity.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009750005",
+     "name": "DIMENSIONAL TUNNEL",
+     "flavor": "Using phase-shifting technology, Necron war engines can slip into alternate dimensions, leaving only ghostly traces as they move through solid matter.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army.",
+     "effect": "Until the end of the phase, models in your unit can move horizontally through models and terrain features.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009750006",
+     "name": "ENDLESS SERVITUDE",
+     "flavor": "Should the unclean thralls of lesser species threaten dynastic territories, the fallen Necron soldiery will rise to repel the interlopers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your Fight phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monster and Titanic units) from your army that is within range of one or more objective markers you control.",
+     "effect": "Your unit’s Reanimation Protocols activate.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009750002",
+     "name": "MERCILESS RECLAMATION",
+     "flavor": "The Necrons are driven to reclaim what is theirs, exterminating all who would impede such efforts without mercy.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>NECRONS</b> unit (excluding Monster and Titanic units) from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of one or more objective markers, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009750007",
+     "name": "REACTIVE REPOSITION",
+     "flavor": "Subroutines buried deep within the neural networks of Necron soldiers and crews enable them to react instantaneously to targeting locks, repositioning themselves to evade incoming fire or close in upon the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One <b>NECRONS</b> unit from your army (excluding Monster and Titanic units) that was the target of one or more of the attacking unit’s attacks.",
+     "effect": "Your unit can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009750003",
+     "name": "UNYIELDING FORMS",
+     "flavor": "Wrought from living metal and further protected by the arcane technologies of Crypteks, the forms of Necron vehicles and steeds are almost impervious to conventional weapons.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Starshatter Arsenal",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "The Phaeron's Armoury",
+   "stratagems": [
+    {
+     "id": "000010892004",
+     "name": "COSMIC STORM",
+     "flavor": "Transdimensional conduits harvest esoteric energy from coronal stellar scoops, beaming its coruscating fury into capacitor channels within this war engine, thence into the enemy lines in vivid arcs.",
+     "cp": 1,
+     "type": "The Phaeron's Armoury Stratagem",
+     "group": "NECRONS - The Phaeron's Armoury",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot.",
+     "target": "That <b>OBELISK/TESSERACT VAULT</b> unit.",
+     "effect": "Your unit’s Tesla Sphere weapons have +1 <b>AP</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010892003",
+     "name": "PARTICLE PULSE",
+     "flavor": "From the war machine’s pinnacle rolls an expanding wave of invisible particles that paints the foe in sharp relief upon Necron targeting systems.",
+     "cp": 1,
+     "type": "The Phaeron's Armoury Stratagem",
+     "group": "NECRONS - The Phaeron's Armoury",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly NECRONS TITANIC FLY unit.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has +3\" detection range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010892002",
+     "name": "SUBSURFACE QUANTUMWEAVE",
+     "flavor": "The layers of this war machine’s armour are interspersed with molecule‑thin webs of additional quantum shielding to absorb and localise impacts.",
+     "cp": 1,
+     "type": "The Phaeron's Armoury Stratagem",
+     "group": "NECRONS - The Phaeron's Armoury",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit.",
+     "target": "That <b>NECRONS TITANIC FLY</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tomb Ship Complement",
+   "stratagems": [
+    {
+     "id": "000009589004",
+     "name": "CONCENTRATED ATOMISATION",
+     "flavor": "Concentrated gauss fire is exceptionally difficult to avoid in the tight confines of a voidship.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Tomb Ship Complement",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One NEcRON WARRIORS or IMMORTALS unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009589005",
+     "name": "DISINTEGRATION BEAMS",
+     "flavor": "Necron boarding parties are often fitted with disintegrator tools, perfect for breaching solid metal to strike hidden foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "NECRONS - Tomb Ship Complement",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an enemy unit attempts to prevent a <b>NECRONS</b> unit from you army from operating a closed Hatchway.",
+     "target": "That <b>NECRONS</b> unit.",
+     "effect": "Roll one D6: on a 2-4, that enemy unit suffers 1 mortal wound; on a 5+, that enemy unit suffers 2 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009589002",
+     "name": "DISRUPTION FIELDS",
+     "flavor": "Fitted by ingenious Cryptek engineers, disruption fields lend Necron infantry greater killing power.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Tomb Ship Complement",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army.",
+     "effect": "Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009589003",
+     "name": "UNWAVERING DEFENCE",
+     "flavor": "When tasked with defending a position, Necron infantry will fight with unwavering determination and uncanny skill.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "NECRONS - Tomb Ship Complement",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>NECRONS</b> unit from your army that is Set to Defend and has not fought this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 2] ability.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

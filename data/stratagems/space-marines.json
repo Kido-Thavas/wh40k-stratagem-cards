@@ -1,0 +1,2763 @@
+{
+ "faction": "Space Marines",
+ "slug": "space-marines",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Angelic Inheritors",
+   "stratagems": [
+    {
+     "id": "000009836002",
+     "name": "FOCUSED FURY",
+     "flavor": "Keeping the beast within under tight control, the Blood Angels nonetheless tap into that inner rage and shackle it to their precisely aimed blows.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s melee attacks:<ul><li>Have [LETHAL HITS].</li><li><u>Or:</u> If your unit is a Character unit, have [LETHAL HITS], [LANCE].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000009836007",
+     "name": "IN THE SHADOW OF GREAT WINGS",
+     "flavor": "The enemy are engulfed in a soul-deep shadow for just a moment, as though mighty wings have spread above them and marred their vision with occluding darkness.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.",
+     "target": "That <b>ADEPTUS ASTARTES CHARACTER</b> unit.",
+     "effect": "Your unit has:<ul><li>Stealth.</li><li>-3\" detection range.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000009836004",
+     "name": "INSTANT OF GRACE",
+     "flavor": "In this most desperate moment of need, a lone battle-brother rises to the challenge as a true inheritor of the Angel’s legacy.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Adeptus Astartes Infantry unit.",
+     "effect": "Your unit has <b>CHARACTER</b> until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009836005",
+     "name": "MEASURED STRATEGIST",
+     "flavor": "Stern and level-headed, this Blood Angels commander is a beacon of composure amidst the tempest of his brothers’ fury, providing much-needed tactical guidance for his impetuous battle-brothers.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Adeptus Astartes Character unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009836003",
+     "name": "STRIKE NOW FOR GLORY",
+     "flavor": "Knowing instinctively that the pivotal moment has arrived, these battle-brothers aim and hammer their foes with unrelenting volleys.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a friendly Adeptus Astartes unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s ranged attacks have [SUSTAINED HITS 1].",
+     "restrictions": ""
+    },
+    {
+     "id": "000009836006",
+     "name": "UNTO THE BURNING SKIES",
+     "flavor": "In the face of encroaching doom, as the world seems to burn around them, these scions of Sanguinius leap high into the tormented heavens, ready to strike down with vengeful fury upon the enemy teeming below.",
+     "cp": 1,
+     "type": "Angelic Inheritors Stratagem",
+     "group": "SPACE MARINES - Angelic Inheritors",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly The Sanguinor/unengaged Adeptus Astartes Jump Pack unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Assault Brethren",
+   "stratagems": [
+    {
+     "id": "000011205002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Assault Brethren Stratagem",
+     "group": "SPACE MARINES - Assault Brethren",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011205004",
+     "name": "DUTY IN DEATH",
+     "flavor": "Imminent death does not prevent a Space Marine from enacting their final justice upon the Emperor’s foes.",
+     "cp": 1,
+     "type": "Assault Brethren Stratagem",
+     "group": "SPACE MARINES - Assault Brethren",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:<ul><li>On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011205003",
+     "name": "GENE-WROUGHT MIGHT",
+     "flavor": "Space Marines are blessed with incredible strength.",
+     "cp": 1,
+     "type": "Assault Brethren Stratagem",
+     "group": "SPACE MARINES - Assault Brethren",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s melee attacks have:<ul><li>[Lance].</li><li><u>Or:</u> If the assault doctrine is active for your unit, [Lance] and +1 <b>AP</b>.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Black Spear Task Force",
+   "stratagems": [
+    {
+     "id": "000008523006",
+     "name": "ADAPTIVE TACTICS",
+     "flavor": "Only a truly versatile approach to warfare allows the tactical genius of the Deathwatch to best the myriad xenos foes they face.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008523002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008523005",
+     "name": "DRAGONFIRE ROUNDS",
+     "flavor": "Dragonfire rounds are designed to explode just before contact, saturating foes in cover with searing gas and flames.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks:<ul><li>Can re-roll wound rolls of 1.</li><li>Have [IGNORES COVER].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000008523004",
+     "name": "HELLFIRE ROUNDS",
+     "flavor": "Hellfire rounds douse their targets in voracious acids that are utterly lethal to organic life.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].",
+     "restrictions": ""
+    },
+    {
+     "id": "000008523003",
+     "name": "KRAKEN ROUNDS",
+     "flavor": "Kraken rounds utilise adamantine cores and improved propellants to penetrate the thickest hide.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks:<ul><li>Have +6\" <b>R</b>.</li><li>Have +1 <b>S</b>.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000008523007",
+     "name": "SITE-TO-SITE TELEPORTATION",
+     "flavor": "Site-to-site battlefield teleportation is a rare capability indeed, used only by the Deathwatch in extreme situations.",
+     "cp": 1,
+     "type": "Black Spear Task Force Stratagem",
+     "group": "SPACE MARINES - Black Spear Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged ADEPTUS ASTARTES INFANTRY unit.",
+     "effect": "<ul><li>Place your unit in strategic reserves.</li><li>If your unit has Kill Team, your unit has Deep Strike until the end of your next Movement phase.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Blade of Ultramar",
+   "stratagems": [
+    {
+     "id": "000010634002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010634005",
+     "name": "COURAGE AND HONOUR!",
+     "flavor": "Roaring their famed battle cry, the Ultramarines hurl themselves into the fight, striving all the harder to prevail beneath the unwavering eye of their Chapter Master.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s melee attacks have [Lance].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010634003",
+     "name": "EXEMPLARY VIGILANCE",
+     "flavor": "Long have the Ultramarines guarded both Ultramar and the wider Imperium. No foe can hide from their vengeful gaze or evade the reach of their wrath.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s ranged attacks have [IGNORES COVER].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010634006",
+     "name": "PRACTICAL TACTICS",
+     "flavor": "After rapidly making a theoretical assessment of the foes’ probable next moves, the Ultramarines apply practical repositioning to counter them.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010634007",
+     "name": "TACTICAL FORESIGHT",
+     "flavor": "With the enemy’s countermeasures and responses predicted and allowed for in advance, the Ultramarines can weather their most ferocious attacks.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit with a <b>S</b> greater than this unit’s <b>T</b> have -1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010634004",
+     "name": "ULTRAMARIAN ADAPTIVITY",
+     "flavor": "No Chapter’s warriors know better the breadth - theoretical and practical - of the Codex Astartes’ teachings, and how these can and should be adapted to ensure victory.",
+     "cp": 1,
+     "type": "Blade of Ultramar Stratagem",
+     "group": "SPACE MARINES - Blade of Ultramar",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Boarding Strike",
+   "stratagems": [
+    {
+     "id": "000009241003",
+     "name": "CERAMITE BULWARK",
+     "flavor": "The Space Marines present a wall of ceramite and plasteel shoulder guards to the breach as they force passage through.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Boarding Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Adeptus Astartes Battleline unit from your army that has not been selected to fight this phase.",
+     "effect": "Select any number of models in your unit. Until the end of the phase, add 1 to the Attacks and Strength characteristics of melee weapons equipped by the selected models and each time you select targets for attacks made by those models, they must target an enemy unit that is wholly on the opposite side of a Hatchway from them.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009241004",
+     "name": "DUTY AND DEFIANCE",
+     "flavor": "Even when wounded unto death, still the Adeptus Astartes fight on in hopes their final efforts will spell the difference between defeat and victory.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Boarding Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit has the Battleline keyword: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009241002",
+     "name": "IN THE EMPEROR’S NAME",
+     "flavor": "Space Marines will suffer any hardship and endure the savagery of the most monstrous foes to see their duty done.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Boarding Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Adeptus Astartes Battleline unit from your army that is within range of an objective marker and was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009241005",
+     "name": "VOX-AMPLIFIED ROAR",
+     "flavor": "In the echoing confines of a voidship, the deafening battle cries of the Space Marines evoke terror in the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Boarding Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, just after an <b>ADEPTUS ASTARTES</b> unit from your army declares a charge.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Each target of that charge must take a Battle-shock test.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ceramite Sentinels",
+   "stratagems": [
+    {
+     "id": "000010760004",
+     "name": "AUGMENTED TARGETING",
+     "flavor": "Auto-sense targeting subroutines specially adapted for defensive fire patterns aid these warriors’ aim.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>[LETHAL HITS].</li><li><u>Or:</u> [SUSTAINED HITS 1].</li><li><u>Or:</u> If your unit is entrenched, [LETHAL HITS] and [SUSTAINED HITS 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010760005",
+     "name": "ESTABLISH SUPREMACY",
+     "flavor": "Steadfast and determined, the Imperial Fists favour methodical advances, securing and consolidating positions to establish battlefield dominance before turning their attention to the elimination of remaining foes.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly entrenched ADEPTUS ASTARTES INFANTRY unit is selected to make a consolidation move.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "You can select the objective consolidation mode for that <b>consolidation move</b>, regardless of that <b>consolidation move</b>’s Before Moving restrictions.<br><br><b>Designer’s Note:</b> <i>This means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode.</i>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010760007",
+     "name": "EVASIVE REPOSITIONING",
+     "flavor": "Codex doctrine when conducting an aggressive defence is to swiftly take up new positions whenever the foe finds your range.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit has shot.",
+     "target": "One friendly unengaged Adeptus Astartes Infantry/Mounted unit that lost a wound as a result of those attacks.",
+     "effect": "<ul><li>Your unit can make a normal move of up to D6\".</li><li><u>Or:</u> If your unit is entrenched, your unit can make a normal move of up to D3+3\".</li></ul>Your unit is <u>not</u> able to embark within a <b>TRANSPORT</b> until the end of the turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010760006",
+     "name": "PRIORITY STRIKE",
+     "flavor": "Eliminating key enemy assets is crucial to stalling then reversing the foe’s momentum.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit’s attacks that target a <b>MONSTER</b>/<b>VEHICLE</b> unit, have +1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010760003",
+     "name": "STAND TO THE END",
+     "flavor": "Aware of how vital it is that the defence line holds, these warriors fight even to their last breath.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit (excluding <b>MONSTER</b>/<b>VEHICLE</b> units).",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "<ul><li>Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls.</li><li><u>Or:</u> If your unit is entrenched, attacks that target your unit have -1 to wound rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010760002",
+     "name": "UNYIELDING MIGHT",
+     "flavor": "Knowing that this strategically vital site must be secure for the defence lines to hold, Space Marines stand indomitable in the face of the foe.",
+     "cp": 1,
+     "type": "Ceramite Sentinels Stratagem",
+     "group": "SPACE MARINES - Ceramite Sentinels",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit that is within range of an objective.",
+     "effect": "Your unit has +1 <b>OC</b> until the end of the turn.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Champions of Fenris",
+   "stratagems": [
+    {
+     "id": "000009852004",
+     "name": "BIRTH OF A SAGA",
+     "flavor": "Heroes are forged in the heat of battle, rising from obscurity to become the warriors of epic sagas.",
+     "cp": 1,
+     "type": "Champions of Fenris Stratagem",
+     "group": "SPACE MARINES - Champions of Fenris",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit (excluding Monster/Vehicle units).",
+     "effect": "Until the start of your next Command phase, your unit has <b>CHARACTER</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009852002",
+     "name": "CHAMPION'S GUIDANCE",
+     "flavor": "A paragon of Fenrisian savagery, this champion guides his warriors with confidence and precision.",
+     "cp": 1,
+     "type": "Champions of Fenris Stratagem",
+     "group": "SPACE MARINES - Champions of Fenris",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Adeptus Astartes Character unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES CHARACTER</b> unit.",
+     "effect": "Your unit’s melee attacks can re-roll hit rolls of 1 and wound rolls of 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009852003",
+     "name": "HEROIC RESOLVE",
+     "flavor": "This warrior’s indomitable fortitude is the stuff of legend, galvanizing his pack to remain standing before an avalanche of incoming attacks.",
+     "cp": 2,
+     "type": "Champions of Fenris Stratagem",
+     "group": "SPACE MARINES - Champions of Fenris",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.",
+     "target": "That <b>ADEPTUS ASTARTES CHARACTER</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>D</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Darkflight Pursuit",
+   "stratagems": [
+    {
+     "id": "000011096002",
+     "name": "SKYBORNE SURVEILLANCE",
+     "flavor": "The auspicators of the Ravenwing are sleepless, and from ideal hunting vantages, there is nowhere the foe can hide for long.",
+     "cp": 1,
+     "type": "Darkflight Pursuit Stratagem",
+     "group": "SPACE MARINES - Darkflight Pursuit",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Ravenwing Fly unit has shot.",
+     "target": "That <b>RAVENWING FLY</b> unit.",
+     "effect": "Visible enemy units within 6\" of your unit have +3\" detection range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011096003",
+     "name": "WE ARE VENGEANCE",
+     "flavor": "The Ravenwing's aerial assets are capable of swift and reactive manoeuvring to new firing positions, ensuring opportunities for rapid vengeance.",
+     "cp": 1,
+     "type": "Darkflight Pursuit Stratagem",
+     "group": "SPACE MARINES - Darkflight Pursuit",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Ravenwing Fly unit has shot.",
+     "target": "That <b>RAVENWING FLY</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011096004",
+     "name": "WINGS OF SHADOW",
+     "flavor": "Through subtle manoeuvring and empowered cameleoline armour, the swiftest of the Ravenwing evade attempts to bring their hunt to an end.",
+     "cp": 1,
+     "type": "Darkflight Pursuit Stratagem",
+     "group": "SPACE MARINES - Darkflight Pursuit",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Ravenwing Fly/Mounted unit.",
+     "target": "That <b>RAVENWING FLY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit has Stealth.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Deathwatch Support",
+   "stratagems": [
+    {
+     "id": "000011169005",
+     "name": "BLACKSTAR EXTRACTION",
+     "flavor": "Swooping low with transport bays yawning wide, Corvus Blackstar gunships extract Deathwatch warriors from the battlefield and convey them to locations where their lethal talents are most required.",
+     "cp": 1,
+     "type": "Deathwatch Support Stratagem",
+     "group": "SPACE MARINES - Deathwatch Support",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged KILL TEAM unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011169003",
+     "name": "DRAGONFIRE ROUNDS",
+     "flavor": "Dragonfire rounds are designed to explode just before contact, saturating foes in cover with searing gas and flames.",
+     "cp": 1,
+     "type": "Deathwatch Support Stratagem",
+     "group": "SPACE MARINES - Deathwatch Support",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks:<ul><li>Can re-roll wound rolls of 1.</li><li>Have [IGNORES COVER].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011169004",
+     "name": "HELLFIRE ROUNDS",
+     "flavor": "Hellfire rounds douse their targets in voracious acids that are utterly lethal to organic life.",
+     "cp": 1,
+     "type": "Deathwatch Support Stratagem",
+     "group": "SPACE MARINES - Deathwatch Support",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011169002",
+     "name": "KRAKEN ROUNDS",
+     "flavor": "Kraken rounds utilise adamantine cores and improved propellants to penetrate the thickest hide.",
+     "cp": 1,
+     "type": "Deathwatch Support Stratagem",
+     "group": "SPACE MARINES - Deathwatch Support",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+     "target": "That <b>KILL TEAM</b> unit.",
+     "effect": "Your unit’s ranged attacks have:<ul><li>Have +6\" <b>R</b>.</li><li>Have +1 <b>S</b>.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Devastator Brethren",
+   "stratagems": [
+    {
+     "id": "000011213002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Devastator Brethren Stratagem",
+     "group": "SPACE MARINES - Devastator Brethren",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011213004",
+     "name": "HAIL OF VENGEANCE",
+     "flavor": "Space Marines’ incredible battlefield awareness enables them to instinctively identify the origin of any enemy fire and punish their attackers.",
+     "cp": 2,
+     "type": "Devastator Brethren Stratagem",
+     "group": "SPACE MARINES - Devastator Brethren",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011213003",
+     "name": "STORM OF FIRE",
+     "flavor": "There is no escaping the wrath of the Space Marines, and they use their weapons to bring swift death to their foes wherever they may hide.",
+     "cp": 1,
+     "type": "Devastator Brethren Stratagem",
+     "group": "SPACE MARINES - Devastator Brethren",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s ranged attacks have:<ul><li>[Ignores Cover].</li><li><u>Or:</u> If the devastator doctrine is active for your unit, [Ignores Cover] and +1 <b>AP</b>.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Encarmine Speartip",
+   "stratagems": [
+    {
+     "id": "000011084004",
+     "name": "BLINDING BLURS OF VENGEANCE",
+     "flavor": "When they power forward in rapid leaps, the glare emitted by their jump packs' nacelles reflecting from the mirrored gleam of their armour, the Sanguinary Guard seem to glow with a blinding radiance few can look upon.",
+     "cp": 1,
+     "type": "Encarmine Speartip Stratagem",
+     "group": "SPACE MARINES - Encarmine Speartip",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Sanguinary Guard unit.",
+     "target": "That <b>SANGUINARY GUARD</b> unit.",
+     "effect": "Your unit has:<ul><li>Stealth.</li><li>-3\" detection range.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011084003",
+     "name": "INEXORABLE VALOUR",
+     "flavor": "Ever reaching for the heights of exemplary valour instilled in their forebears by Sanguinius, the golden host seize every opportunity to claim positions from which to strike anew.",
+     "cp": 1,
+     "type": "Encarmine Speartip Stratagem",
+     "group": "SPACE MARINES - Encarmine Speartip",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly Sanguinary Guard unit ends a fall-back move, if that <b>SANGUINARY GUARD</b> unit is unengaged.",
+     "target": "That <b>SANGUINARY GUARD</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011084002",
+     "name": "JUDGEMENT OF THE GOLDEN HOST",
+     "flavor": "The meteoric impact of the Sanguinary Guard is an unavoidable judgement on those who have incurred the Chapter's wrath.",
+     "cp": 1,
+     "type": "Encarmine Speartip Stratagem",
+     "group": "SPACE MARINES - Encarmine Speartip",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly Sanguinary Guard unit form your army ends a charge move.",
+     "target": "That <b>SANGUINARY GUARD</b> unit.",
+     "effect": "Select one enemy unit engaged with your unit. Roll one D6 for each model in your unit <b>engaged</b> with that enemy unit:<ul><li>For each 3+, that enemy unit suffers 1 mortal wound.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Fist of the God-Emperor",
+   "stratagems": [
+    {
+     "id": "000011177003",
+     "name": "ANGELS DEFIANT",
+     "flavor": "All too aware of their vital role in holding the foe at bay, these battle-brothers refuse to yield to even the most grievous of wounds.",
+     "cp": 1,
+     "type": "Fist of the God-Emperor Stratagem",
+     "group": "SPACE MARINES - Fist of the God-Emperor",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly CRUSADER SQUAD unit.",
+     "target": "That <b>CRUSADER SQUAD</b> unit.",
+     "effect": "Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011177004",
+     "name": "AVOWED DESTRUCTION",
+     "flavor": "The Black Templars will see their oaths upheld at any cost. Any foe with the temerity to impede them in this goal must be put mercilessly to the sword.",
+     "cp": 1,
+     "type": "Fist of the God-Emperor Stratagem",
+     "group": "SPACE MARINES - Fist of the God-Emperor",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "The Fight phase, when a friendly CRUSADER SQUAD unit is selected to fight.",
+     "target": "That <b>CRUSADER SQUAD</b> unit.",
+     "effect": "Your unit’s melee attacks:<ul><li>Have [LETHAL HITS].</li><li><u>Or:</u> Have [SUSTAINED HITS 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011177002",
+     "name": "DOCTRINAL FLEXIBILITY",
+     "flavor": "For all their zealous fury, the Black Templars are Space Marines still, capable of adapting their strategies in the midst of battle to ensure the foe’s destruction.",
+     "cp": 1,
+     "type": "Fist of the God-Emperor Stratagem",
+     "group": "SPACE MARINES - Fist of the God-Emperor",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Crusader Squad unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Forgefather’s Seekers",
+   "stratagems": [
+    {
+     "id": "000010369002",
+     "name": "BLAZING EARTH",
+     "flavor": "When faced with an onrushing horde, the Forgefather’s warriors set fire to the earth beneath their feet, impeding their advance and throwing them into confusion.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One friendly unengaged <b>ADEPTUS ASTARTES</b> unit equipped with one or more Torrent/Melta weapons.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has -1 to charge rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010369007",
+     "name": "BURNING VENGEANCE",
+     "flavor": "To open fire on warriors of the Salamanders is merely to invite one’s own swift destruction.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit has shot a friendly Adeptus Astartes Transport unit.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit embarked within that <b>ADEPTUS ASTARTES TRANSPORT</b> unit.",
+     "effect": "Your <b>ADEPTUS ASTARTES</b> unit can:<ul><li>Make a disembark move.</li><li>Shoot using normal shooting, but when doing so your unit can only target that enemy unit.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010369006",
+     "name": "CRUCIBLE OF BATTLE",
+     "flavor": "Only where the enemy can be faced eye to eye can a Space Marine be truly tested.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes infantry unit is selected to attack an enemy unit within 6\".",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit’s attacks can:<ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010369004",
+     "name": "FORGED IN FIRE",
+     "flavor": "The Salamanders are masters of the flamer, wielding such weapons with supreme precision and utilising them even in the press of melee combat.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly engaged <b>ADEPTUS ASTARTES</b> unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s Torrent weapons:<ul><li>Do not have [Blast].</li><li>Have [Close-Quarters].</li><li>Have +1 <b>A</b>.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010369005",
+     "name": "IMMOLATION PROTOCOLS",
+     "flavor": "Salvo after salvo of burning promethium unleashed in synchronised waves will leave almost any foe as smouldering ash.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>.",
+     "effect": "Your unit’s ranged [TORRENT] attacks have +1 <b>AP</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010369003",
+     "name": "WRATH AND RUIN",
+     "flavor": "Having drawn their enemies in, Space Marine battle-brothers fall back and open fire at point-blank range before thundering forward to put any survivors to death.",
+     "cp": 1,
+     "type": "Forgefather's Seekers Stratagem",
+     "group": "SPACE MARINES - Forgefather’s Seekers",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Adeptus Astartes Infantry unit.",
+     "effect": "The assault doctrine <u>or</u> tactical doctrine is active for your unit, until the start of your next Command phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Gauntlet Task Force",
+   "stratagems": [
+    {
+     "id": "000011185002",
+     "name": "AGGRESSIVE DISEMBARKATION",
+     "flavor": "Bursting out of their transport, the Space Marines are already on the move before their foes can react.",
+     "cp": 1,
+     "type": "Gauntlet Task Force Stratagem",
+     "group": "SPACE MARINES - Gauntlet Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly <b>ADEPTUS ASTARTES</b> unit embarked within a Transport is selected to move.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "While making that move, each model in your unit can be set up within the <b>set-up distance</b> of that <b>TRANSPORT</b>.<br><br><i>This allows you to set up your unit <u>within</u> the <b>set-up distance</b> of your <b>TRANSPORT</b>, instead of <u>wholly within</u> that distance.</i>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011185003",
+     "name": "DUTY IS NEVER DONE",
+     "flavor": "There is no time to rest upon laurels while any portion of the Emperor’s realm remains in enemy hands.",
+     "cp": 1,
+     "type": "Gauntlet Task Force Stratagem",
+     "group": "SPACE MARINES - Gauntlet Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that <b>TRANSPORT</b> unit.",
+     "effect": "Your unit embarks within that <b>TRANSPORT</b> unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011185004",
+     "name": "STORM AND SECURE",
+     "flavor": "The advanced mechanised assault tactics employed by this force allow ground to be seized rapidly while on the move.",
+     "cp": 1,
+     "type": "Gauntlet Task Force Stratagem",
+     "group": "SPACE MARINES - Gauntlet Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly Adeptus Astartes Transport unit that has an Adeptus Astartes Battleline unit embarked within it.",
+     "effect": "Select one objective your unit is controlling. That <b>objective</b> is secured.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Gladius Task Force",
+   "stratagems": [
+    {
+     "id": "000008352003",
+     "name": "A WORTHY DEATH",
+     "flavor": "Those Space Marines who specialise in close assault are ready to fight to their last breath and beyond to cut down more foes.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:<ul><li>On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000008352005",
+     "name": "ADAPTIVE STRATEGY",
+     "flavor": "The tenets of the Codex Astartes allow for unorthodox use of combat tactics and the employment of divergent doctrines if doing so will lead to victory.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008352002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008352004",
+     "name": "MIGHT OF ANGELS",
+     "flavor": "Relentless assault training allows these warriors to focus their already impressive might into a truly devastating close-quarters onslaught.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s melee attacks have [Lance].",
+     "restrictions": ""
+    },
+    {
+     "id": "000008352007",
+     "name": "RESPONSIVE TACTICS",
+     "flavor": "Space Marines know precisely when to give ground to leave enemies floundering, before surging back and driving them from the field in disarray.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit can make a normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008352006",
+     "name": "STORM OF DEVASTATION",
+     "flavor": "Masters of the art of long-ranged warfare, these warriors unleash utter devastation upon their enemies.",
+     "cp": 1,
+     "type": "Gladius Task Force Stratagem",
+     "group": "SPACE MARINES - Gladius Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s ranged attacks have [IGNORES COVER].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Gravis Linebreaker Force",
+   "stratagems": [
+    {
+     "id": "000011209002",
+     "name": "ANNIHILATING FORCE",
+     "flavor": "Knowing well their duty to shatter the foe’s lines, these warriors strike with devastating strength.",
+     "cp": 1,
+     "type": "Gravis Linebreaker Force Stratagem",
+     "group": "SPACE MARINES - Gravis Linebreaker Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Gravis unit is selected to attack.",
+     "target": "That <b>GRAVIS</b> unit.",
+     "effect": "Your unit’s attacks have [Lethal Hits].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011209004",
+     "name": "ARMOURED IMPACT",
+     "flavor": "Throwing their armoured mass into an assault, a Space Marine in Gravis armour can crush and trample their foe.",
+     "cp": 1,
+     "type": "Gravis Linebreaker Force Stratagem",
+     "group": "SPACE MARINES - Gravis Linebreaker Force",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly Gravis unit ends a charge move.",
+     "target": "That <b>GRAVIS</b> unit.",
+     "effect": "When your unit ends a <b>charge move</b>, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit <b>engaged</b> with that enemy unit:<ul><li>For each 3+, that enemy unit suffers 1 mortal wound.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011209003",
+     "name": "PURGATION PUSH",
+     "flavor": "Gravis assault tactics stipulate a relentless advance coupled with unfaltering firepower.",
+     "cp": 1,
+     "type": "Gravis Linebreaker Force Stratagem",
+     "group": "SPACE MARINES - Gravis Linebreaker Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Gravis unit has shot.",
+     "target": "That <b>GRAVIS</b> unit.",
+     "effect": "<ul><li>If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.</li><li>Your unit is <u>not</u> eligible to declare a charge or embark within a Transport until the end of the turn.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Gravis Siege Force",
+   "stratagems": [
+    {
+     "id": "000011217002",
+     "name": "ANNIHILATING FORCE",
+     "flavor": "Knowing well their duty to shatter the foe’s lines, these warriors strike with devastating strength.",
+     "cp": 1,
+     "type": "Gravis Siege Force Stratagem",
+     "group": "SPACE MARINES - Gravis Siege Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Gravis unit is selected to attack.",
+     "target": "That <b>GRAVIS</b> unit.",
+     "effect": "Your unit’s attacks have [Lethal Hits].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011217003",
+     "name": "STAND UNYIELDING",
+     "flavor": "Ground claimed by Gravis-clad Adeptus Astartes cannot be taken back with ease.",
+     "cp": 1,
+     "type": "Gravis Siege Force Stratagem",
+     "group": "SPACE MARINES - Gravis Siege Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly Gravis unit.",
+     "effect": "Select one objective your unit is controlling. That <b>objective</b> is secured.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011217004",
+     "name": "SUPPRESSION VOLLEYS",
+     "flavor": "Laying down hails of heavy fire, these warriors pin or drive back the foe.",
+     "cp": 1,
+     "type": "Gravis Siege Force Stratagem",
+     "group": "SPACE MARINES - Gravis Siege Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Gravis unit has shot.",
+     "target": "That <b>GRAVIS</b> unit.",
+     "effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Inner Circle Task Force",
+   "stratagems": [
+    {
+     "id": "000008775002",
+     "name": "DUTY UNTO DEATH",
+     "flavor": "So driven by duty are the veterans of the Unforgiven that even death cannot keep them from it.",
+     "cp": 1,
+     "type": "Inner Circle Task Force Stratagem",
+     "group": "SPACE MARINES - Inner Circle Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly Deathwing unit.",
+     "target": "That <b>DEATHWING</b> unit.",
+     "effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is engaged with an enemy unit within range of your vowed objective:<ul><li>On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000008775003",
+     "name": "RELIC TELEPORTARIUM",
+     "flavor": "The Deathwing employ ancient and incredibly powerful teleportariums, some older than the Great Crusade, to strike at their foes with unparalleled safety and accuracy.",
+     "cp": 1,
+     "type": "Inner Circle Task Force Stratagem",
+     "group": "SPACE MARINES - Inner Circle Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly Deathwing unit with the Deep Strike ability is selected to make an ingress move.",
+     "target": "That <b>DEATHWING</b> unit.",
+     "effect": "<ul><li>Your unit can be set up more than 6\" horizontally from all enemy units (instead of more than 8\").</li><li>Your unit is <u>not</u> eligible to declare a charge until the end of this turn.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000008775004",
+     "name": "WRATH OF THE LION",
+     "flavor": "Channelling the strategic puissance and measured ferocity of their gene-sire, the veterans of the Unforgiven unleash a perfectly timed and utterly lethal storm of tightly controlled violence.",
+     "cp": 1,
+     "type": "Inner Circle Task Force Stratagem",
+     "group": "SPACE MARINES - Inner Circle Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly Deathwing unit ends a charge move.",
+     "target": "That <b>DEATHWING</b> unit.",
+     "effect": "Select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit <b>engaged</b> with that enemy unit:<ul><li>For each 3+, that enemy unit suffers 1 mortal wound (to a maximum of 6 <b>mortal wounds</b>).</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ironclad Champions",
+   "stratagems": [
+    {
+     "id": "000011225002",
+     "name": "ADAMANTINE TERROR",
+     "flavor": "Booming war cries through his vox-amplifiers, this Dreadnought rampages through the terrified foe.",
+     "cp": 1,
+     "type": "Ironclad Champions Stratagem",
+     "group": "SPACE MARINES - Ironclad Champions",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "One friendly Dreadnought unit.",
+     "effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011225003",
+     "name": "MERCY IS WEAKNESS",
+     "flavor": "Once a foe is marked for destruction, the Angels of Death must not relent until the target is annihilated.",
+     "cp": 1,
+     "type": "Ironclad Champions Stratagem",
+     "group": "SPACE MARINES - Ironclad Champions",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Dreadnought unit is selected to attack.",
+     "target": "That <b>DREADNOUGHT</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>[lethal hits].</li><li><u>Or:</u> [Sustained Hits 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011225004",
+     "name": "UPSTOPPABLE ADVANCE",
+     "flavor": "Ruins, barricades, bunkers; few such structures can impede the relentless advance of an Adeptus Astartes Dreadnought.",
+     "cp": 1,
+     "type": "Ironclad Champions Stratagem",
+     "group": "SPACE MARINES - Ironclad Champions",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement/Charge phase, when a friendly Dreadnought unit is selected to move or declares a charge.",
+     "target": "That <b>DREADNOUGHT</b> unit.",
+     "effect": "Your unit has Mobile.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ironstorm Spearhead",
+   "stratagems": [
+    {
+     "id": "000008479004",
+     "name": "HEADHUNTER DOCTRINE",
+     "flavor": "Exhaustive tactical training aids Space Marine gunners in exploiting any weakness in their targets’ armour.",
+     "cp": 1,
+     "type": "Ironstorm Spearhead Stratagem",
+     "group": "SPACE MARINES - Ironstorm Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES VEHICLE</b> unit.",
+     "effect": "Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle].",
+     "restrictions": ""
+    },
+    {
+     "id": "000008479002",
+     "name": "LAYERED CERAMITE",
+     "flavor": "The labours of artisans in the Chapter armoury now bear fruit.",
+     "cp": 1,
+     "type": "Ironstorm Spearhead Stratagem",
+     "group": "SPACE MARINES - Ironstorm Spearhead",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly Adeptus Astartes Vehicle unit suffers a mortal wound.",
+     "target": "That <b>ADEPTUS ASTARTES VEHICLE</b> unit.",
+     "effect": "Your unit has Feel No Pain 5+ against <b>mortal wounds</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008479003",
+     "name": "MIGHT OF THE MACHINE SPIRIT",
+     "flavor": "There are many tales of machine spirits wreaking havoc on the foe, even after the crews of their vehicles are slain.",
+     "cp": 1,
+     "type": "Ironstorm Spearhead Stratagem",
+     "group": "SPACE MARINES - Ironstorm Spearhead",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units).",
+     "effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:<ul><li><b>M</b>.</li><li><b>BS</b>.</li><li>Hit rolls and wound rolls.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Marshal’s Household",
+   "stratagems": [
+    {
+     "id": "000011076004",
+     "name": "BLADE OF DETESTATION",
+     "flavor": "With roared litanies and incendiary hatred, the Sword Brethren plunge into their foe like a white-hot blade, their armoured momentum cracking armour, crushing bones, and trampling the foe underfoot.",
+     "cp": 1,
+     "type": "Marshal's Household Stratagem",
+     "group": "SPACE MARINES - Marshal’s Household",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly Sword Brethren Squad unit ends a charge move.",
+     "target": "That <b>SWORD BRETHREN SQUAD</b>.",
+     "effect": "Select one enemy unit engaged with your unit. Roll one D6 for each model in your unit <b>engaged</b> with that enemy unit:<ul><li>For each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 <b>mortal wounds</b>).</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011076002",
+     "name": "SLAYERS OF ABOMINATIONS",
+     "flavor": "The largest manifestations of the foe's sin are branded unholy abominations, challenges which a crusade's champions gladly meet to drive their sanctified weapons deeply beneath their hides.",
+     "cp": 1,
+     "type": "Marshal's Household Stratagem",
+     "group": "SPACE MARINES - Marshal’s Household",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Sword Brethren Squad unit is selected to fight.",
+     "target": "That <b>SWORD BRETHREN SQUAD</b> unit.",
+     "effect": "Your unit’s melee attacks that target a <b>MONSTER</b>/<b>VEHICLE</b> unit have +2 <b>S</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011076003",
+     "name": "UNSPARING EXECUTION",
+     "flavor": "Those who attempt to flee their rightful death only stroke their executioners' hatred all the hotter. None can be spared the God-Emperor's wrath.",
+     "cp": 1,
+     "type": "Marshal's Household Stratagem",
+     "group": "SPACE MARINES - Marshal’s Household",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly Sword Brethren Squad unit.",
+     "target": "That <b>SWORD BRETHREN SQUAD</b> unit.",
+     "effect": "When an enemy unit <b>engaged</b> with your unit is selected to make a <b>fall-back move</b> , that enemy unit must use the desperate escape mode, with -1 to those hazard rolls if that enemy unit is battle-shocked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Medusa's Wrath",
+   "stratagems": [
+    {
+     "id": "000011181005",
+     "name": "ANCIENT FURY",
+     "flavor": "The heroes entombed within Dreadnoughts have fought across countless war zones throughout their extended existences, perfecting their martial prowess beyond mortal limits.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly ADEPTUS ASTARTES DREADNOUGHT unit.",
+     "effect": "Until the start of your next Command phase, your unit has:<ul><li>+1\" <b>M</b>.</li><li>+1 <b>T</b>.</li><li>+1 <b>Ld</b>.</li><li>+1 <b>OC</b>.</li><li>+1 to hit rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011181002",
+     "name": "METHODICAL BRUTALITY",
+     "flavor": "Once a foe is marked for destruction, the Angels of Death must not relent until the target is annihilated.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s attacks have [SUSTAINED HITS 1].<br><br><b>SECONDARY EFFECT:</b><ul><li>If your unit is a <b>VEHICLE</b> unit, have +1 to wound rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011181007",
+     "name": "POWER OF THE MACHINE SPIRIT",
+     "flavor": "There are many tales of machine spirits wreaking havoc on the foe, even after the crew of their vehicle are slain and critical systems are failing.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Vehicle unit has shot.",
+     "target": "That <b>ADEPTUS ASTARTES VEHICLE</b> unit.",
+     "effect": "Your unit shoots using:<ul><li>Snap shooting.</li><li><u>Or:</u> If your unit is at half-strength/below half-strength, normal shooting.</li></ul>While doing so your unit can only target that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011181003",
+     "name": "SPIRITS OF IRON",
+     "flavor": "These warriors emulate the mechanical monstrosities at whose side they fight, shrugging off wounds both physical and spiritual.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly <b>ADEPTUS ASTARTES</b> unit suffers a mortal wound.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit has Feel no pain 5+ against <b>mortal wounds</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011181006",
+     "name": "UNBOWED CONVICTION",
+     "flavor": "Space Marines exemplify obdurate tenacity. Even severely injured, they will never abandon their oaths.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit that is below starting strength.",
+     "effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:<ul><li><b>BS</b> and <b>WS</b>.</li><li>Hit rolls and Wound rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011181004",
+     "name": "VENGEFUL ANIMUS",
+     "flavor": "Carefully cogitated binharic prayers can focus a machine spirit’s ire into near-obsessive hatred of its slayers, ensuring that vengeance is meted out even in death.",
+     "cp": 1,
+     "type": "Medusa's Wrath Stratagem",
+     "group": "SPACE MARINES - Medusa's Wrath",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.",
+     "target": "That friendly <b>ADEPTUS ASTARTES VEHICLE</b> unit.",
+     "effect": "Change any <b>deadly demise rolls</b> made for this unit to an unmodified 6.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Phobos Shadow Force",
+   "stratagems": [
+    {
+     "id": "000011189003",
+     "name": "MORTIS SNARES",
+     "flavor": "These stealth operatives lace the battlefield with explosive devices that trigger by mico-auspex and las-wire when foes blunder into them.",
+     "cp": 1,
+     "type": "Phobos Shadow Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shadow Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One friendly unengaged Phobos/Scout Squad unit.",
+     "effect": "If your unit is controlling an objective, that <b>objective</b> is <b>snared</b>. While an <b>objective</b> is <b>snared</b>, when an enemy unit ends a move within range of that <b>objective</b>, roll one D6:<ul><li>On a 2+, that enemy unit suffers D6 mortal wounds. </li><li>That <b>objective</b> is no longer <b>snared</b>.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011189002",
+     "name": "STRIKE FROM THE SHADOWS",
+     "flavor": "To evade one’s enemies and sow confusion can be a deadly weapon in itself.",
+     "cp": 1,
+     "type": "Phobos Shadow Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shadow Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.",
+     "target": "That <b>PHOBOS</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>+1 <b>S</b>.</li><li>[Lethal Hits].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011189004",
+     "name": "TACTICAL WITHDRAWAL",
+     "flavor": "At an opportune moment, Space Marine infiltration units slip away from battle, only to relocate ready to strike the foe again.",
+     "cp": 1,
+     "type": "Phobos Shadow Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shadow Force",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged Phobos/Scout SQUAD unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Phobos Shock Force",
+   "stratagems": [
+    {
+     "id": "000011197002",
+     "name": "STRIKE FROM THE SHADOWS",
+     "flavor": "To evade one’s enemies and sow confusion can be a deadly weapon in itself.",
+     "cp": 1,
+     "type": "Phobos Shock Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shock Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.",
+     "target": "That <b>PHOBOS</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>+1 <b>S</b>.</li><li>[Lethal Hits].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011197003",
+     "name": "TRANSHUMAN REACTIONS",
+     "flavor": "Seemingly with the speed of instinct, these warriors reposition in response to the enemy’s movements.",
+     "cp": 1,
+     "type": "Phobos Shock Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shock Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Phobos unit.",
+     "target": "That <b>PHOBOS</b> unit.",
+     "effect": "Your unit can make a normal move of:<ul><li>Up to D6\".</li><li><u>Or:</u> If the tactical doctrine is active for your unit, up to 6\".</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011197004",
+     "name": "UMBRAL EVASION",
+     "flavor": "A combination of technological arcana and expert training help these warriors to evade the eyes of the foe.",
+     "cp": 1,
+     "type": "Phobos Shock Force Stratagem",
+     "group": "SPACE MARINES - Phobos Shock Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Phobos unit.",
+     "target": "That <b>PHOBOS</b> unit.",
+     "effect": "Ranged attacks that target your unit have -1 to hit rolls.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Pilum Strike Team",
+   "stratagems": [
+    {
+     "id": "000009249003",
+     "name": "ENHANCED EFFICIENCY",
+     "flavor": "Moving with alacrity, clearing each new space with exceptional speed and skill, the warriors of the strike team advance on their main objective.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Pilum Strike Team",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time your unit is selected to make a Normal or Advance move, it can attempt to operate one Hatchway it is within 1” of either at the start or end of that move. If it does, it cannot attempt to operate a Hatchway again this turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009249004",
+     "name": "FIGHTING RETREAT",
+     "flavor": "These warriors employ cover fire and frag charges to batter the foe as they fall back to new positions.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Pilum Strike Team",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an <b>ADEPTUS ASTARTES</b> unit from your army is selected to Fall Back.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Select one enemy unit within Engagement Range of your unit and roll one D6: on a 2-4, that enemy unit suffers 1 mortal wound; on a 5+, that enemy unit suffers 2 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009249002",
+     "name": "KNIFE WORK",
+     "flavor": "These warriors strike at their enemies'weak spots, aiming to silence the foe without raising the alarm.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Pilum Strike Team",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Strength and Armour Penetration characteristics of melee weapons equipped by models in your unit by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009249005",
+     "name": "MASTER MARKSMEN",
+     "flavor": "Every shot these warriors fire is placed for maximum impact and swift, decisive kills.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Pilum Strike Team",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Saga of the Beastslayer",
+   "stratagems": [
+    {
+     "id": "000010270003",
+     "name": "CO-ORDINATED STRIKE",
+     "flavor": "Space Wolves officers rein in their warriors’ impulsive fury, repositioning them to strike exposed flanks.",
+     "cp": 1,
+     "type": "Saga of the Beastslayer Stratagem",
+     "group": "SPACE MARINES - Saga of the Beastslayer",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit that is within 9\" of one or more battlefield edges.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010270004",
+     "name": "IMPETUOSITY",
+     "flavor": "Severe losses only drive Blood Claws and Wulfen forward into the midst of the foe.",
+     "cp": 1,
+     "type": "Saga of the Beastslayer Stratagem",
+     "group": "SPACE MARINES - Saga of the Beastslayer",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit has shot.",
+     "target": "That <b>BLOOD CLAWS</b>/<b>THUNDERWOLF CAVALRY</b>/<b>WULFEN</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010270002",
+     "name": "UNBRIDLED FEROICITY",
+     "flavor": "The Space Wolves fight with a savage fury that enables them to overcome even the most resilient targets.",
+     "cp": 1,
+     "type": "Saga of the Beastslayer Stratagem",
+     "group": "SPACE MARINES - Saga of the Beastslayer",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Blood Claws/Thunderwolf Cavalry/Wulfen unit is selected to fight.",
+     "target": "That <b>BLOOD CLAWS</b>/<b>THUNDERWOLF CAVALRY</b>/<b>WULFEN</b> unit.",
+     "effect": "Your unit’s melee attacks have [LANCE].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Saga of the Great Wolf",
+   "stratagems": [
+    {
+     "id": "000010661007",
+     "name": "BATTLE INSTINCTS",
+     "flavor": "These champions of Fenris respond to enemy fire with instinctive swiftness, rarely giving their foes a second chance to shoot at them.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Infantry/Mounted unit has shot.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010661002",
+     "name": "EYE OF THE PACK",
+     "flavor": "Once a pack of Fenrisian warriors has perceived some slight weakness in the defences of a foe, they all strike at once, like encircling predators dragging down their prey.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase, or the Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit’s attacks can re-roll wound rolls of 1 and 2.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010661004",
+     "name": "FANGS OF THE PACK",
+     "flavor": "Fighting as one, these champions of Fenris fall upon an enemy champion and drag them down with single-minded savagery.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit’s melee attacks have [Precision].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010661005",
+     "name": "FENRISIAN FEROCITY",
+     "flavor": "Even the most challenging terrain or formidable fortifications cannot stop the Great Wolf’s chief hunters once they are in motion.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement/Charge phase, when a friendly Adeptus Astartes Mounted/Walker unit is selected to move or declares a charge.",
+     "target": "That <b>ADEPTUS ASTARTES MOUNTED</b>/<b>WALKER</b> unit.",
+     "effect": "Your unit has Mobile.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010661006",
+     "name": "GRIMNAR'S COMMAND",
+     "flavor": "Pivotal as they are to the Great Wolf’s plans, this pack have their own orders to fulfil in this moment that come directly from Grimnar himself.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit (excluding Monster/Vehicle units).",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010661003",
+     "name": "WOLF TOTEMS",
+     "flavor": "Be it the power of belief or something a little more eldritch, the Space Wolves’ trust in their various protective amulets and totems is often borne out.",
+     "cp": 1,
+     "type": "Saga of the Great Wolf Stratagem",
+     "group": "SPACE MARINES - Saga of the Great Wolf",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly Adeptus Astartes Infantry/Mounted unit suffers a mortal wound.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit has Feel No Pain 5+ against <b>mortal wounds</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Shadowmark Talon",
+   "stratagems": [
+    {
+     "id": "000010467006",
+     "name": "FEINT AND THRUST",
+     "flavor": "Retreating from the fight, these warriors lure their enemies on before swiftly turning the tables and hurling themselves into their now overextended foe.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Adeptus Astartes Infantry unit.",
+     "effect": "The tactical doctrine is active for your unit in addition to any other combat doctrine, until the start of your next Command phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010467002",
+     "name": "INTO DARKNESS",
+     "flavor": "At the opportune moment, Raven Guard infiltration units slip away from battle, only to relocate ready to strike the foe again.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One unengaged Adeptus Astartes Infantry unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010467007",
+     "name": "LAY LOW THE TYRANTS",
+     "flavor": "In a storm of blade thrusts and bludgeoning strikes, enemy champions and commanders are laid low, leaving their troops in leaderless disarray.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>.",
+     "effect": "Your unit’s melee attacks have [Precision].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010467004",
+     "name": "MURDEROUS FUSILLADE",
+     "flavor": "From darkness and obscuring cover, Raven Guard battle-brothers open fire as one, striking their unaware targets with precision fire.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Adeptus Astartes Infantry unit that made an ingress move this turn is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit’s ranged attacks have:<ul><li>+1 <b>BS</b>.</li><li>+1 <b>AP</b>.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010467003",
+     "name": "RAPTORIAL VIGILANCE",
+     "flavor": "The Raven Guard are swift to exploit the movements of their foes, whether to pursue their prey and complete the kill or to make use of an opportunity to fade once more from sight.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit can make a normal move of:<ul><li>Up to D6\".</li><li><u>Or:</u> If your unit is a Phobos/Scout Squad unit, up to 6\".</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010467005",
+     "name": "SUPPRESSED WEAPONS",
+     "flavor": "The Raven Guard commonly utilise integral suppressors, flash-hiders and other technology to dampen weapon reports and conceal muzzle flare, enabling battle-brothers to fire on unsuspecting foes without giving away their positions.",
+     "cp": 1,
+     "type": "Shadowmark Talon Stratagem",
+     "group": "SPACE MARINES - Shadowmark Talon",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Adeptus Astartes Infantry unit has shot.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Those attacks do not prevent your unit from being hidden.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Shield of the Void",
+   "stratagems": [
+    {
+     "id": "000010728004",
+     "name": "ADAPTIVE PURGE",
+     "flavor": "Whatever hidden horrors lurk in the vessels the Shield Chapters must conquer, the warriors are able to adapt their firing tactics to ensure their destruction.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Shield of the Void",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Select one of the following abilities: [LETHAL HITS], [IGNORES COVER] or [SUSTAINED HITS 1]. Until the end of the phase, ranged weapons equipped by models in your unit have that ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010728002",
+     "name": "CODEX WARFARE",
+     "flavor": "The Codex Astartes is held as a hallowed work of martial genius by the Shield Chapters. Its tenets prescribe tactical adaptability and fighting on the move, advancing from one adversary to the next in a series of deadly redeployments.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Shield of the Void",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010728003",
+     "name": "OVERCHARGED BREACH",
+     "flavor": "With a well-placed volley of high-powered ammunition or a dedicated melta charge, specially equipped Space Marines can effect a permanent access route.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Shield of the Void",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one closed Hatchway within 9\" of and visible to your unit. Open that Hatchway and, until the end of the battle, that Hatchway cannot be closed.",
+     "restrictions": "You cannot use this Stratagem more than once."
+    },
+    {
+     "id": "000010728005",
+     "name": "RAPID TAKEOVER",
+     "flavor": "With one foe reeling in disarray, the battle-brothers instantly refocus on their next target, their rapid yet methodical progress capitalising on the enemy's every move.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Shield of the Void",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit Falls Back.",
+     "target": "One <b>ADEPTUS ASTARTES</b> unit from your army that was within Engagement Range of that enemy unit at the start of the phase.",
+     "effect": "Your unit can make a Normal move of up to D3+1\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Spearpoint Task Force",
+   "stratagems": [
+    {
+     "id": "000010630002",
+     "name": "EVASIVE MANOEUVERS",
+     "flavor": "Battle-brothers of the White Scars Chapter are born and raised in the saddle. Expert pilots and riders all, they weave through incoming fire with instinctive skill.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.",
+     "target": "That <b>ADEPTUS ASTARTES MOUNTED</b>/<b>SPEEDER</b> unit.",
+     "effect": "Ranged attacks that target your unit have -1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010630004",
+     "name": "FLAWLESS RIDERS",
+     "flavor": "Skilled Space Marine riders can guide their steeds through even the densest and most treacherous terrain to strike their foes from the position they least expect.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement/Charge phase, when a friendly Adeptus Astartes mounted unit is selected to move or declares a charge.",
+     "target": "That <b>ADEPTUS ASTARTES MOUNTED</b> unit.",
+     "effect": "Your unit has Mobile.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010630007",
+     "name": "HUNTER'S INSTINCTS",
+     "flavor": "The White Scars read the ebb and flow of battle with the hungry cunning of raptorial predators, reacting to the enemy’s movements with exceptional rapidity.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted/Speeder unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b>/<b>SPEEDER</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010630003",
+     "name": "MOBILE LETHALITY",
+     "flavor": "The White Scars fight their wars at a furious tempo, and their warriors are adept at fire-and-manoeuvre strategies.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to make an advance/fall-back move.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "<ul><li>That <b>fall-back move</b> does not prevent your unit from being eligible to shoot.</li><li>Your unit’s ranged attacks have [ASSAULT].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010630005",
+     "name": "SPEAR THRUST AND SABRE SWING",
+     "flavor": "Some foes can be ended with a single charge. Others require sustained savagery to fell. The White Scars are adept at both methods of fighting.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit’s melee attacks:<ul><li>Have [LETHAL HITS].</li><li><u>Or:</u> Have [LANCE].</li><li><u>Or:</u> If your unit has Mounted, have [LETHAL HITS] and [LANCE].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010630006",
+     "name": "WITHDRAW AND REGROUP",
+     "flavor": "The riders and pilots sweep away as swiftly as they arrive, regrouping in preparation for their next assault.",
+     "cp": 1,
+     "type": "Spearpoint Task Force Stratagem",
+     "group": "SPACE MARINES - Spearpoint Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged Adeptus Astartes Mounted/Speeder unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Stormlance Task Force",
+   "stratagems": [
+    {
+     "id": "000008487004",
+     "name": "HURTLING TARGETS",
+     "flavor": "With nerves of steel and transhuman reactions, the Space Marines jink and weave cooly through incoming fire.",
+     "cp": 1,
+     "type": "Stormlance Task Force Stratagem",
+     "group": "SPACE MARINES - Stormlance Task Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.",
+     "target": "That <b>ADEPTUS ASTARTES MOUNTED</b>/<b>SPEEDER</b> unit.",
+     "effect": "Ranged attacks that target your unit have -1 to hit rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008487003",
+     "name": "SUDDEN ONSLAUGHT",
+     "flavor": "Speed and shock are key to the Space Marine way of war: never more so than on rapid-strike missions.",
+     "cp": 1,
+     "type": "Stormlance Task Force Stratagem",
+     "group": "SPACE MARINES - Stormlance Task Force",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly Adeptus Astartes Mounted/Speeder unit is selected to make an advance move.",
+     "target": "That <b>ADEPTUS ASTARTES MOUNTED</b>/<b>SPEEDER</b> unit.",
+     "effect": "Your unit can change its advance rolls to a 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008487002",
+     "name": "WIND-SWIFT EVASION",
+     "flavor": "Employing their steeds’ pace to utmost effect, these warriors stay ever on the move.",
+     "cp": 1,
+     "type": "Stormlance Task Force Stratagem",
+     "group": "SPACE MARINES - Stormlance Task Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.",
+     "effect": "<ul><li>If your unit is unengaged, your unit can make a normal move.</li><li><u>Or:</u> If your unit is engaged, your unit can make a fall-back move.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tactical Brethren",
+   "stratagems": [
+    {
+     "id": "000011221002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence of the Adeptus Astartes combined with their post-human physiology makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Tactical Brethren Stratagem",
+     "group": "SPACE MARINES - Tactical Brethren",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <b>ADEPTUS ASTARTES</b> unit.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011221003",
+     "name": "DOMINATION FIRE",
+     "flavor": "The Codex Astartes dictates when firepower is best used to dismay, disrupt and debilitate the enemy.",
+     "cp": 1,
+     "type": "Tactical Brethren Stratagem",
+     "group": "SPACE MARINES - Tactical Brethren",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly <b>ADEPTUS ASTARTES</b> unit has shot.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Select one enemy unit hit by those attacks. That enemy unit is <b>suppressed</b> until the start of your next turn:<ul><li>While a unit is <b>suppressed</b>, that unit’s attacks have -1 to hit rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011221004",
+     "name": "MASTERFUL TACTICS",
+     "flavor": "Such is the Space Marines’ grasp of adaptive tactics that even the most canny enemies soon find themselves out of position.",
+     "cp": 1,
+     "type": "Tactical Brethren Stratagem",
+     "group": "SPACE MARINES - Tactical Brethren",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit can make a normal move of:<ul><li>Up to D6\".</li><li><u>Or:</u> If the tactical doctrine is active for your unit, up to 6\".</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tacticus Attack Force",
+   "stratagems": [
+    {
+     "id": "000011193002",
+     "name": "RELENTLESS ASSAULT",
+     "flavor": "Pressing mercilessly forward, these warriors place shots and blows perfectly, no matter their targets.",
+     "cp": 1,
+     "type": "Tacticus Attack Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Attack Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.",
+     "target": "That <b>TACTICUS</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>[Sustained Hits 1: non-Monster/Vehicle].</li><li><u>Or:</u> [Lethal Hits: Monster/Vehicle].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011193004",
+     "name": "TACTICAL FOCUS",
+     "flavor": "Even amidst the fiercest fighting, this squad retains sight of their assigned mission.",
+     "cp": 1,
+     "type": "Tacticus Attack Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Attack Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Tacticus unit is selected to make a consolidation move.",
+     "target": "That <b>TACTICUS</b> unit.",
+     "effect": "When making that <b>consolidation move</b>, your unit can move up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011193003",
+     "name": "TRANSHUMAN SWIFTNESS",
+     "flavor": "Poised and aware of their foes’ every move, these warriors strike at the most tactically advantageous moment.",
+     "cp": 1,
+     "type": "Tacticus Attack Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Attack Force",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit has fought.",
+     "target": "One friendly Tacticus unit that is within range of an objective and is eligible to fight.",
+     "effect": "Your unit has Fights First and <u>must</u> be the next unit you select to fight.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tacticus Firestorm Force",
+   "stratagems": [
+    {
+     "id": "000011229002",
+     "name": "FOR THE EMPEROR!",
+     "flavor": "Unflinching in their loyalty to Chapter and Primarch, battle-brothers seize and hold their objectives with unrelenting determination and zealous fury.",
+     "cp": 1,
+     "type": "Tacticus Firestorm Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Firestorm Force",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One friendly Tacticus unit that is within range of an objective.",
+     "effect": "Your unit has +1 <b>OC</b> until the end of the turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011229004",
+     "name": "POINT-BLANK BRUTALITY",
+     "flavor": "Transhuman skill and reaction times render these Space Marines’ firearms as deadly up close as any blade.",
+     "cp": 1,
+     "type": "Tacticus Firestorm Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Firestorm Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly engaged Tacticus unit is selected to shoot.",
+     "target": "That <b>TACTICUS</b> unit.",
+     "effect": "Your unit’s ranged attacks (excluding [Blast] attacks) have:<ul><li>[Close-Quarters].</li><li>[Ignores Cover].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011229003",
+     "name": "RELENTLESS ASSAULT",
+     "flavor": "Pressing mercilessly forward, these warriors place shots and blows perfectly, no matter their targets.",
+     "cp": 1,
+     "type": "Tacticus Firestorm Force Stratagem",
+     "group": "SPACE MARINES - Tacticus Firestorm Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.",
+     "target": "That <b>TACTICUS</b> unit.",
+     "effect": "Your unit’s attacks have:<ul><li>[Sustained Hits 1: non-Monster/Vehicle].</li><li><u>Or:</u> [Lethal Hits: Monster/Vehicle].</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Terminator Assault",
+   "stratagems": [
+    {
+     "id": "000009256004",
+     "name": "CARVE A PATH",
+     "flavor": "Power fists, chainfists, and sheer servo-actuated armoured mass ensure that Terminators’ paths are never barred for long.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Terminator Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One Terminator Assault Squad unit from your army that has not been selected to move this phase and has not declared a charge this phase.",
+     "effect": "Until the end of the phase, when making a Normal, Advance or Charge move, your unit can move through a single closed Hatchway as if it was open. When doing so, that Hatchway is opened and cannot be closed for the rest of the battle. This can allow that unit to declare a charge against enemy units that are not visible to it, but to do so those enemy units must be within 1\" of that Hatchway and wholly on the opposite side of it from your unit.",
+     "restrictions": "You cannot use this Stratagem more than once per turn."
+    },
+    {
+     "id": "000009256005",
+     "name": "CLEANSING SWEEP",
+     "flavor": "Refined during the clearance of infested space hulks, these methodical tactics ensure no angle of approach goes undefended.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "SPACE MARINES - Terminator Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent's Movement or Charge phase.",
+     "target": "One Terminator Squad unit from your army that has not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009256003",
+     "name": "FOCUSING SHRINE",
+     "flavor": "An ancient device built into the structure of the teleportarium, this relic allows for incredibly accurate teleport assaults.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Terminator Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, at the start of the Reinforcements step.",
+     "target": "One Adeptus Astartes Terminator unit from your army that is in Reserves.",
+     "effect": "Until the end of the phase, when setting up your unit on the battlefield using its Deep Strike ability, you can set it up unit anywhere on the battlefield that is more than 6\" horizontally away from all enemy models (measure this distance as you would normally for the Deep Strike ability, ignoring Walls and closed Hatchways).",
+     "restrictions": "Until the end of the turn, your unit is not eligible to declare a charge."
+    },
+    {
+     "id": "000009256002",
+     "name": "TOWER OF STRENGTH",
+     "flavor": "Each individual Terminator is a walking fortress. When they stand together they are truly indomitable.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "SPACE MARINES - Terminator Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start or end of any phase.",
+     "target": "One Adeptus Astartes Terminator unit from your army.",
+     "effect": "Until the end of your next Command phase, add 1 to the Objective Control characteristic of models in your unit.",
+     "restrictions": "Each time you use this Stratagem, you cannot use it again until after your next Command phase."
+    }
+   ]
+  },
+  {
+   "name": "Terminator Storm Force",
+   "stratagems": [
+    {
+     "id": "000011201004",
+     "name": "GUNSHIP EXTRACTION",
+     "flavor": "Armoured gunships are often assigned to swoop in and relocate Terminator Squads in the midst of battle.",
+     "cp": 1,
+     "type": "Terminator Storm Force Stratagem",
+     "group": "SPACE MARINES - Terminator Storm Force",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged adeptus astartes terminator unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011201003",
+     "name": "MERCILESS VETERANS",
+     "flavor": "Cumulative centuries of military experience help these veterans’ firepower hit home with murderous precision.",
+     "cp": 1,
+     "type": "Terminator Storm Force Stratagem",
+     "group": "SPACE MARINES - Terminator Storm Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly adeptus astartes Terminator unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES TERMINATOR</b> unit.",
+     "effect": "Your unit’s ranged attacks have:<ul><li>[Lethal Hits].</li><li>[Sustained Hits 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011201002",
+     "name": "TACTICAL DREADNOUGHT FORTITUDE",
+     "flavor": "The combination of Tactical Dreadnought armour and transhuman physiology is redoubtable indeed.",
+     "cp": 2,
+     "type": "Terminator Storm Force Stratagem",
+     "group": "SPACE MARINES - Terminator Storm Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly adeptus astartes Terminator unit.",
+     "target": "That <b>ADEPTUS ASTARTES TERMINATOR</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>D</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Vow-sworn Crusaders",
+   "stratagems": [
+    {
+     "id": "000011173007",
+     "name": "DEVOUT PUSH",
+     "flavor": "With a zealous cry, the Black Templars press forward, using their ceramite-armoured bulk to smash into the foe and overwhelm the enemy’s lines.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to make a pile-in/consolidation move.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "When making that <b>pile-in</b>/<b>consolidation move</b>, your unit can move up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011173002",
+     "name": "DREAD CRUSADERS",
+     "flavor": "To face the Emperor’s transhuman crusaders as they chant their litanies of detestation can chill the soul.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, when an enemy unit selects charge targets.",
+     "target": "One Adeptus Astartes Infantry unit that was selected as a charge target by that enemy unit this phase.",
+     "effect": "That enemy unit must make a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011173003",
+     "name": "FOR THE EMPEROR'S HONOUR!",
+     "flavor": "Filled with the spirit of Sigismund, his heirs seek out the foe’s dark and unclean champions so that they may be crushed in the sight of their thralls.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "The Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit’s melee attacks have [PRECISION].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011173004",
+     "name": "HERESY BEGETS RETRIBUTION",
+     "flavor": "Where enemies dare threaten the warriors of the God-Emperor or seek to escape their deserved death, there must be swift retribution.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly Adeptus Astartes Infantry unit.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000011173006",
+     "name": "PIOUS ENMITY",
+     "flavor": "The warrior priests of a crusade drive Sigismund’s heirs into the heart of battle, daring the greatest abominations to face their spiritual strength.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly Chaplain/Judiciar unit is selected to fight.",
+     "target": "That <b>CHAPLIN</b>/<b>JUDICIAR</b> unit.",
+     "effect": "<ul><li>Your unit’s melee attacks can re-roll hit rolls of 1.</li><li><u>Or:</u> Your unit’s melee attacks that target a <b>MONSTER</b>/<b>VEHICLE</b> unit can re-roll <b>hit rolls</b> of 1 and wound rolls of 1.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011173005",
+     "name": "SPOOR OF THE UNHOLY",
+     "flavor": "Perhaps guided by visions from the Emperor, Black Templars can pick out heresy wherever it lurks.",
+     "cp": 1,
+     "type": "Vow-sworn Crusaders Stratagem",
+     "group": "SPACE MARINES - Vow-sworn Crusaders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly <b>ADEPTUS ASTARTES</b> unit is selected to attack.",
+     "target": "That <b>ADEPTUS ASTARTES</b> unit.",
+     "effect": "Your unit can ignore modifiers to your unit’s:<ul><li><b>BS</b> and <b>WS</b>.</li><li>Hit rolls.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Wrath of the Doomed",
+   "stratagems": [
+    {
+     "id": "000011088002",
+     "name": "DEATH BEGETS VENGEANCE",
+     "flavor": "With their perceptions twisted, the battle-brothers of the Death Company transmute loss into the worst of ancient betrayals and seek only to sever such treachery from existence.",
+     "cp": 1,
+     "type": "Wrath of the Doomed Stratagem",
+     "group": "SPACE MARINES - Wrath of the Doomed",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly Death Company unit is destroyed by an enemy unit.",
+     "target": "That enemy unit.",
+     "effect": "That enemy unit is hated until the end of the battle:<ul><li>While a unit is hated, friendly <b>DEATH COMPANY</b> units’ attacks that target that unit have +1 to wound rolls.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011088003",
+     "name": "NO BARRIER TO RETRIBUTION",
+     "flavor": "Knowing in what remains of his mind that his is a sorrow-filled mission of galactic consequence, this ancient interred warrior permits nothing to stand in his way.",
+     "cp": 1,
+     "type": "Wrath of the Doomed Stratagem",
+     "group": "SPACE MARINES - Wrath of the Doomed",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement or your Charge phase, when a friendly Death Company Dreadnought unit is selected to make a normal/advance/charge move.",
+     "target": "That <b>DEATH COMPANY DREADNOUGHT</b> unit.",
+     "effect": "Your unit has Mobile.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011088004",
+     "name": "RAGE-FUELLED RESPONSE",
+     "flavor": "They may no longer recognise the foe before them, but the Lost Brethren are sane enough to identify an attack and capable of responding with a violent surge and a howl of wrath.",
+     "cp": 1,
+     "type": "Wrath of the Doomed Stratagem",
+     "group": "SPACE MARINES - Wrath of the Doomed",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Death Company unit has shot.",
+     "target": "That <b>DEATH COMPANY</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Wrath of the Rock",
+   "stratagems": [
+    {
+     "id": "000010161002",
+     "name": "IN SACRIFICE, VICTORY",
+     "flavor": "Those inducted into the Dark Angels’ Inner Circle will gladly give their lives in pursuit of victory, and to see the Fallen brought to justice.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly Deathwing/Ravenwing unit within range of an objective is destroyed.",
+     "target": "That <b>DEATHWING</b>/<b>RAVENWING</b> unit. You can target that unit with this stratagem even though it is destroyed.",
+     "effect": "Select one <b>objective</b>:<ul><li>That no enemy units (excluding <b>AIRCRAFT</b> units) are within range of.</li><li>That your unit was controlling at the end of the previous phase.</li></ul>That <b>objective</b> is secured.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010161004",
+     "name": "INESCAPABLE JUSTICE",
+     "flavor": "The Dark Angels are relentless in the pursuit of their foes, striking with ruthless ferocity and precision to take the heads of those who have crossed the Chapter.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "The Fight phase, when a friendly Adeptus Astartes unit is selected to fight.",
+     "target": "That Adeptus Astartes unit.",
+     "effect": "Your unit's melee attacks have [Precision].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010161006",
+     "name": "KNIGHTS OF IRON",
+     "flavor": "Atop their snarling mechanical steeds, the warriors of the Ravenwing surge through seemingly impassable terrain, smashing through rubble and ruin to unleash the wrath of the Unforgiven upon unsuspecting targets.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement/Charge phase, when a friendly Ravenwing unit is selected to move or declares a charge.",
+     "target": "That <b>RAVENWING</b> unit.",
+     "effect": "Your unit has Mobile.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010161003",
+     "name": "LION'S WILL",
+     "flavor": "Unflinching in their loyalty to Chapter and Primarch, Dark Angels battle-brothers seize and hold their objectives with unrelenting determination and zealous fury.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One friendly <b>ADEPTUS ASTARTES</b> unit that is within range of an objective.",
+     "effect": "Your unit has +1 <b>OC</b> until the end of the turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010161007",
+     "name": "RELICS OF THE DARK AGE",
+     "flavor": "Amongst the many secrets hoarded by the Dark Angels are those technological in nature. The armouries of the Rock contain potent weapons unseen in the armouries of other Chapters.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to shoot.",
+     "target": "That <b>ADEPTUS ASTARTES INFANTRY</b>/<b>MOUNTED</b> unit.",
+     "effect": "Your unit’s ranged attacks have +2 <b>S</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010161005",
+     "name": "TACTICAL MASTERY",
+     "flavor": "When the constituent elements of the Dark Angels fight as one, the enemy is often overwhelmed and torn apart by the Chapter’s tactical flexibility and mastery of rapid warfare.",
+     "cp": 1,
+     "type": "Wrath of the Rock Stratagem",
+     "group": "SPACE MARINES - Wrath of the Rock",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly Deathwing/Ravenwing unit.",
+     "effect": "Select one combat doctrine. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

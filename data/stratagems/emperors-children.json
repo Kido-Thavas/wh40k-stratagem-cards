@@ -1,0 +1,952 @@
+{
+ "faction": "Emperor’s Children",
+ "slug": "emperors-children",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Carnival of Excess",
+   "stratagems": [
+    {
+     "id": "000010011007",
+     "name": "DARK APPARITIONS",
+     "flavor": "The daemons of Slaanesh are not bound by the laws of reality, fading in and out of existence at will.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly Emperor’s Children units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010011003",
+     "name": "ECSTATIC SLAUGHTER",
+     "flavor": "As the violence intensifies, so does the ecstasy of battle empower daemon and mortal alike.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a <b>LEGIONS OF EXCESS</b> unit from your army destroys an enemy unit.",
+     "target": "That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.",
+     "effect": "Your <b>EMPEROR’S CHILDREN</b> unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010011002",
+     "name": "SUSTAINED BY AGONY",
+     "flavor": "Slaaneshi daemons feed upon the emotions of others, with agony a particular delicacy.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Select one friendly Legions of Excess unit within 6\" of your unit. One model in that <b>LEGIONS OF EXCESS</b> unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010011005",
+     "name": "SYCOPHANTIC SURGE",
+     "flavor": "The daemons of Slaanesh care naught for mortals but strive to earn the approval of their Dark Prince.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One LEGIONS OF EXCESS unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor’s Children units from your army.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010011006",
+     "name": "UNCANNY REACTIONS",
+     "flavor": "Those who have earned the favour of their Dark Prince may be granted a sliver of his grace.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010011004",
+     "name": "VIOLENT CRESCENDO",
+     "flavor": "In the final act of the battle, the followers of Slaanesh descend to slaughter the remaining foes.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Carnival of Excess",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Slaanesh Beasts, Slaanesh Infantry or SLAANESH Mounted unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Coterie of the Conceited",
+   "stratagems": [
+    {
+     "id": "000010015007",
+     "name": "ARMOUR OF ABHORRENCE",
+     "flavor": "The abhorrent contempt that the Emperor’s Children possess, combined with their combat-stimmed physiologies, makes them unyielding foes to face.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets a model in your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010015004",
+     "name": "EMBRACE THE PAIN",
+     "flavor": "The Emperor’s Children revel in every sensation - even ones that would slay lesser mortals outright.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "One Emperor’s Children Infantry unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010015005",
+     "name": "MARTIAL PERFECTION",
+     "flavor": "The Emperor’s Children find stimulation in excess, be it brutally shocking acts of violence or gratuitous displays of martial prowess.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Emperor’s Children unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010015002",
+     "name": "PROTECTION OF THE DARK PRINCE",
+     "flavor": "On occasion, the Dark Prince may grant a boon of protection to his favoured followers in the heat of battle. Such a boon incurs a debt, one that will be paid in the fullness of time.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after a mortal wound or attack is allocated to a model in an Emperor’s Children unit from your army.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010015006",
+     "name": "UNBOUND ARROGANCE",
+     "flavor": "The hubris of the Emperor’s Children is both their greatest strength and their biggest weakness.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Increase your pledge to Slaanesh by 1.",
+     "restrictions": "You can only use this Stratagem once per battle round."
+    },
+    {
+     "id": "000010015003",
+     "name": "UNSHAKEABLE OPPONENTS",
+     "flavor": "Inured to ordinary sensations by several lifetimes of indulgence, there is little that can deter or faze the warriors of the Emperor's Children.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "EMPEROR’S CHILDREN - Coterie of the Conceited",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One Emperor’s Children unit from your army.",
+     "effect": "Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Court of the Phoenician",
+   "stratagems": [
+    {
+     "id": "000010655007",
+     "name": "CATALYTIC STIMULUS",
+     "flavor": "Invigorated by pain, the Emperor’s Children will embrace an enemy’s attack as a catalyst for masterful vengeance.",
+     "cp": 1,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010655005",
+     "name": "CLOSE-QUARTERS EXCRUCIATION",
+     "flavor": "At short range, the Emperor’s Children eagerly target weak points in their enemies, exulting over every cry of pain they elicit.",
+     "cp": 1,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Emperor’s Children unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time an <b>EMPEROR’S CHILDREN</b> model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010655002",
+     "name": "CONTEMPTUOUS DISREGARD",
+     "flavor": "With cocktails of resilience-enhancing stimms or armour inlaid with forbidden runes of warding, the Emperor’s Children sneeringly disregard even powerful blows.",
+     "cp": 1,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase.",
+     "target": "One Emperor’s Children unit from your army.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010655006",
+     "name": "EUPHORIC INSPIRATION",
+     "flavor": "Those with the Dark Prince’s blessings inspire euphoric floods of battle-lust in the Emperor’s Children, who power towards the foe with screams of murderous ecstasy.",
+     "cp": 1,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Emperor’s Children Daemon unit from your army.",
+     "effect": "Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010655003",
+     "name": "PRIDEFUL SUPERIORITY",
+     "flavor": "The chance to ostentatiously humble the foe’s champions and prove them worthless rivals is a lure few Emperor’s Children can resist.",
+     "cp": 2,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Emperor’s Children unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a <b>CHARACTER</b> unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010655004",
+     "name": "SINUOUS BREACH",
+     "flavor": "The power of Slaanesh is an undulating and writhing thing, and his daemonic servants can mould their forms to slither over and through any obstacle.",
+     "cp": 1,
+     "type": "Court of the Phoenician Stratagem",
+     "group": "EMPEROR’S CHILDREN - Court of the Phoenician",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase.",
+     "target": "One Emperor’s Children Daemon unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Elegant Brutes",
+   "stratagems": [
+    {
+     "id": "000010953002",
+     "name": "DELIGHT IN AGONY",
+     "flavor": "So well shielded by their armour are Emperor’s Children Terminators that, when the foe’s attacks actually punch through to wound them, the rarity of the sensation is an invigorating tonic.",
+     "cp": 1,
+     "type": "Elegant Brutes Stratagem",
+     "group": "EMPEROR’S CHILDREN - Elegant Brutes",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.",
+     "target": "That <b>EMPEROR’S CHILDREN TERMINATOR</b> unit.",
+     "effect": "Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010953003",
+     "name": "PSYCHEDELIC SOULFLAME",
+     "flavor": "The Terminators’ fervid need to annihilate ever more enemies manifests as a lurid empyric firestorm which wreathes their blows and the projectiles spat from their guns.",
+     "cp": 1,
+     "type": "Elegant Brutes Stratagem",
+     "group": "EMPEROR’S CHILDREN - Elegant Brutes",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.",
+     "target": "That <b>EMPEROR’S CHILDREN TERMINATOR</b> unit",
+     "effect": "Your unit’s attacks have +2 <b>S</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010953004",
+     "name": "WARP PLUNGE",
+     "flavor": "Addicted to the supreme danger of teleportation, these Terminators employ twisted warp sorcery to plunge into the immaterium time and again.",
+     "cp": 1,
+     "type": "Elegant Brutes Stratagem",
+     "group": "EMPEROR’S CHILDREN - Elegant Brutes",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit.",
+     "effect": "Place your unit in strategic reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Frenzied Host",
+   "stratagems": [
+    {
+     "id": "000010957004",
+     "name": "ABSOLUTE SENSORY OVERLOAD",
+     "flavor": "Far from hiding from the foe, these warriors unleash such an unbearable barrage of blinding light and deafening sound that those who try to take aim at them are temporarily deafened and blinded.",
+     "cp": 1,
+     "type": "Frenzied Host Stratagem",
+     "group": "EMPEROR’S CHILDREN - Frenzied Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot.",
+     "target": "That <b>EMPEROR’S CHILDREN BATTLELINE</b> unit.",
+     "effect": "Those ranged attacks do not prevent your unit from being hidden.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010957003",
+     "name": "AGONISED CACOPHONY",
+     "flavor": "Hurling vile semiorganic screamer grenades into the midst of the foe, these warriors mark their presence not only by the wails of their ordnance, but also by the agonised screams of their victims.",
+     "cp": 1,
+     "type": "Frenzied Host Stratagem",
+     "group": "EMPEROR’S CHILDREN - Frenzied Host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly EMPEROR’S CHILDREN BATTLELINE unit.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010957002",
+     "name": "POSSESSIVE MANIA",
+     "flavor": "Having seized some vital location or enthralling prize, these Slaaneshi warriors experience a frenzied need to claim it that renders them inured to the most grievous hurts.",
+     "cp": 1,
+     "type": "Frenzied Host Stratagem",
+     "group": "EMPEROR’S CHILDREN - Frenzied Host",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective.",
+     "target": "That <b>EMPEROR’S CHILDREN BATTLELINE</b> unit.",
+     "effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Mercurial Host",
+   "stratagems": [
+    {
+     "id": "000009999006",
+     "name": "CAPRICIOUS REACTIONS",
+     "flavor": "Their superhuman reflexes enhanced by endless streams of addictive combat stimms, the Emperor's Children react to incoming fire with haste, weaving between shots and taking cover in the blink of an eye.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009999003",
+     "name": "COMBAT STIMMS",
+     "flavor": "Hideously euphoric concoctions empower the minds and constitutions of the Legion’s sybaritic warriors.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children iNFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009999007",
+     "name": "CRUEL RAIDERS",
+     "flavor": "The Emperor's Children delight in the shattering of false hope, often disengaging from their foes only to strike again at an exposed flank.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Emperor’s Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009999005",
+     "name": "DARK VIGOUR",
+     "flavor": "The Emperor’s Children possess inhuman vigour- their warriors move with monstrous speed to counter any advance and meet any challenge.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Emperor’s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009999004",
+     "name": "HONOUR THE PRINCE",
+     "flavor": "Warriors who venerate Slaanesh through the most graceful fighting forms are rewarded for their efforts.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Emperor’s Children Infantry unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009999002",
+     "name": "VIOLENT EXCESS",
+     "flavor": "The visceral thrill of killing causes the warriors of the Emperor’s Children to enter an ecstatic frenzy of butchery and dismemberment.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Mercurial Host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Emperor’s Children unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Peerless Bladesmen",
+   "stratagems": [
+    {
+     "id": "000010003005",
+     "name": "CRUEL BLADESMAN",
+     "flavor": "Fulgrim’s scions are renowned for their bladecraft, toying with their inferiors while preparing an exquisite, penetrating thrust.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Emperor’s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010003007",
+     "name": "CUT DOWN THE WEAK",
+     "flavor": "Contempt for lesser warriors drives the Emperor's Children in their punishing reprisals.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit Falls Back.",
+     "target": "One Emperor’s Children unit from your army (you can only select a Vehicle if it is a Walker) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.",
+     "effect": "Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010003003",
+     "name": "DEATH ECSTASY",
+     "flavor": "Death is but another thrilling experience and the Emperor's Children are loath to deny the enemy such ecstatic sensation.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010003002",
+     "name": "DEFT PARRY",
+     "flavor": "Bedazzled by these warriors’ weaving swordsmanship and hypnotic aura, foes cannot land a telling blow upon them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010003004",
+     "name": "INCESSANT VIOLENCE",
+     "flavor": "Caught up in the joyful exhilaration of violent excess, the momentum of the Emperor's Children is almost impossible to halt.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just before an Emperor’s Children unit from your army Consolidates.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010003006",
+     "name": "TERRIFYING SPECTACLE",
+     "flavor": "Flensing strikes, dismemberments and eviscerations strike fear into the hearts of the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Peerless Bladesmen",
+     "timing": "oppTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your opponent’s Command phase.",
+     "target": "One Emperor’s Children unit from your army that made a Charge move in the previous turn and destroyed one or more enemy units in the previous Fight phase.",
+     "effect": "Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Rapid Evisceration",
+   "stratagems": [
+    {
+     "id": "000010007003",
+     "name": "ADVANCE AND CLAIM",
+     "flavor": "The Emperor's Children send forth their front-line troops in swift vehicles to seize ground rapidly.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).",
+     "effect": "Select one objective marker you control that your <b>TRANSPORT</b> is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010007005",
+     "name": "CEASELESS ONSLAUGHT",
+     "flavor": "Cocktails of combat stimms and a blazing murderlust drive the warriors of the Emperor’s Children forward at breakneck speed.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.",
+     "effect": "Your <b>EMPEROR’S CHILDREN</b> unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010007004",
+     "name": "DYNAMIC BREAKTHROUGH",
+     "flavor": "Relying upon shock, awe and daemonically enhanced vehicles, the Emperor's Children drive through the enemy lines to outflank the enemy.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Emperor’s Children Vehicle unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding <b>MONSTERS</b> and <b>VEHICLES</b>). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010007002",
+     "name": "ONTO THE NEXT",
+     "flavor": "The fleeting obsessions of the Emperor's Children cause them always to seek fresh targets.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.",
+     "effect": "If your <b>EMPEROR’S CHILDREN</b> unit is wholly within 6\" of that <b>TRANSPORT</b>, it can embark within it. Your unit can embark within that <b>TRANSPORT</b> in a turn it disembarked from a <b>TRANSPORT</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010007007",
+     "name": "OUTFLANKING STRIKE",
+     "flavor": "The Emperor’s Children utilise their infantry to pin the enemy down whilst further transports seek to outflank the foe and deploy troops behind.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.",
+     "effect": "For each of those <b>TRANSPORTS</b> wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010007006",
+     "name": "REACTIVE DISEMBARKATION",
+     "flavor": "As their transports come underfire, the Emperor’s Children disembark and take the fight to the foe with boltgun and sword.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Rapid Evisceration",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "One Emperor’s Children unit embarked within your <b>TRANSPORT</b> can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that <b>TRANSPORT</b> and not within Engagement Range of one or more enemy units.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Slaanesh’s Chosen",
+   "stratagems": [
+    {
+     "id": "000010019003",
+     "name": "BEAUTIFUL DEATH",
+     "flavor": "The more extravagant and luridly violent the kill, the greater the Dark Prince's appreciation.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Emperor’s Children Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010019002",
+     "name": "DEVOTED DUELLISTS",
+     "flavor": "By slaying theirfoes in close combat, the champions of Slaanesh seek to elevate themselves in his favour.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One or more Emperor’s Children Character units from your army that have not been selected to fight this phase.",
+     "effect": "Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those <b>CHARACTER</b> units have the [SUSTAINED HITS 1] ability while targeting that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010019005",
+     "name": "DIABOLIC MAJESTY",
+     "flavor": "Those who gaze upon one of Slaanesh’s chosen are stricken by their diabolic majesty.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result.",
+     "restrictions": "You can only use this Stratagem once per battle round."
+    },
+    {
+     "id": "000010019004",
+     "name": "HEIGHTENED JEALOUSY",
+     "flavor": "Rivalries are commonplace amongst the champions of the Emperor's Children as all vie for Slaanesh’s boons.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.",
+     "target": "Your army’s Favoured Champions unit.",
+     "effect": "Until the end of the phase, each time a model in an <b>EMPEROR’S CHILDREN CHARACTER</b> unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010019006",
+     "name": "REFUSAL TO BE OUTDONE",
+     "flavor": "Rivals for the Dark Prince's favour will stop at nothing to outdo their foes and claim a greater tally of souls.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.",
+     "target": "That <b>EMPEROR’S CHILDREN CHARACTER</b> unit.",
+     "effect": "Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010019007",
+     "name": "VENGEFUL SURGE",
+     "flavor": "Consumed by their obsessive desire for revenge, the Emperor's Children surge into oncoming fusillades.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Slaanesh’s Chosen",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.",
+     "target": "That <b>EMPEROR’S CHILDREN CHARACTER</b> unit.",
+     "effect": "Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that <b>surge move</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Spectacle of Slaughter",
+   "stratagems": [
+    {
+     "id": "000010961002",
+     "name": "HONOUR IS FOR FOOLS",
+     "flavor": "Far from facing enemy champions in fair duels one‑on‑one, the Flawless Blades fall upon them like a pack of jackals competing viciously to claim the glory of the kill.",
+     "cp": 1,
+     "type": "Spectacle of Slaughter Stratagem",
+     "group": "EMPEROR’S CHILDREN - Spectacle of Slaughter",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.",
+     "target": "That <b>FLAWLESS BLADES</b> unit.",
+     "effect": "Your unit’s melee attacks have [PRECISION].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010961004",
+     "name": "INTOXICATED BY TRIUMPH",
+     "flavor": "Seeing their foes fleeing in terror before them only fires the chem‑laced blood of the Flawless Blades, urging them on toward their next challenge all the quicker.",
+     "cp": 1,
+     "type": "Spectacle of Slaughter Stratagem",
+     "group": "EMPEROR’S CHILDREN - Spectacle of Slaughter",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that <b>FLAWLESS BLADES</b> unit is unengaged.",
+     "target": "That <b>FLAWLESS BLADES</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010961003",
+     "name": "SINGLE-MINDED STRIKE",
+     "flavor": "Scornfully dismissing the chaff that blocks their path, the Flawless Blades swat them aside and sweep regally on toward their true quarry.",
+     "cp": 1,
+     "type": "Spectacle of Slaughter Stratagem",
+     "group": "EMPEROR’S CHILDREN - Spectacle of Slaughter",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.",
+     "target": "That <b>FLAWLESS BLADES</b> unit.",
+     "effect": "Your unit can move through models (excluding <b>MONSTER/VEHICLE</b> models).",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Sublime Strike",
+   "stratagems": [
+    {
+     "id": "000010809002",
+     "name": "ALLURING GROTESQUERIE",
+     "flavor": "Physically and spiritually distorted by the blessings of Slaanesh, these warriors can project an aura that fascinates and revolts their enemies on a level so instinctual that it drives some to madness.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Sublime Strike",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "One <b>EMPEROR’S CHILDREN</b> unit from your army.",
+     "effect": "Each enemy unit within Engagement Range of your unit must take a Battle-shock test. Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010809003",
+     "name": "CLOYING CORRUPTION",
+     "flavor": "The mere presence of these Slaaneshi chosen is enough to taint the fabric of reality, saturating it with lingering spiritual corruption.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "EMPEROR’S CHILDREN - Sublime Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your Movement phase.",
+     "target": "One FLAWLESS BLADES unit from your army.",
+     "effect": "Select one objective marker you control that your unit is within range of. That objective marker is Secured by your army.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010809004",
+     "name": "EAGER FOR MORE",
+     "flavor": "Never sated, no matter the ferocity of the fight, the Emperor's Children maintain a manic momentum as they drive toward their primary target at a breakneck pace.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Sublime Strike",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an <b>EMPEROR’S CHILDREN</b> unit from your army opens a Hatchway.",
+     "target": "That <b>EMPEROR’S CHILDREN</b> unit.",
+     "effect": "Your unit can make a Normal move of up to 3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010809005",
+     "name": "VYING FOR VICTORY",
+     "flavor": "Sweeping their enemies aside almost as an afterthought, these warriors press on with all haste, obsessed with staying ahead of their rivals within the boarding party.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "EMPEROR’S CHILDREN - Sublime Strike",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.",
+     "target": "One <b>EMPEROR’S CHILDREN</b> unit from your army that was within Engagement Range of that enemy unit at the start of the phase.",
+     "effect": "Your unit can make a Normal move of up to 3\".",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

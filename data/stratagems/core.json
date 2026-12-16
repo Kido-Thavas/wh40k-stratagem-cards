@@ -1,0 +1,1287 @@
+{
+ "faction": "Core",
+ "slug": "core",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Core",
+   "stratagems": [
+    {
+     "id": "000010810002",
+     "name": "COMMAND RE-ROLL",
+     "flavor": "A great commander can bend even the vagaries of fate and fortune to their will, the better to ensure victory.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after you make one of the following rolls for a friendly unit or model:<ul><li><b>Advance roll</b></li><li><b>Charge roll</b></li><li><b>Damage roll</b></li><li><b>Hazard roll</b></li><li><b>Hit roll</b></li><li><b>Save roll</b></li><li><b>Wound roll</b></li><li>A roll to determine the number of attacks generated with a weapon.</li></ul>",
+     "target": "That unit or model.",
+     "effect": "You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding <b>charge rolls</b>, which you must re-roll in full).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810012",
+     "name": "COUNTEROFFENSIVE",
+     "flavor": "In close-quarters combat, the slightest hesitation can leave an opening for a swift foe to exploit.",
+     "cp": 2,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.",
+     "target": "One friendly unit that is <b>eligible to fight</b>.",
+     "effect": "Until the end of the phase, your unit has the <b>Fights First</b> ability and it must be the next unit you <b>select to fight</b> (12.04).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810006",
+     "name": "CRUSHING IMPACT",
+     "flavor": "In extremis, armoured vehicles and rampaging monsters can use their sheer size as a weapon, ramming and crushing enemies beneath their colossal bulk, though doing so risks sustaining damage in return.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, just after a friendly <b>MONSTER</b>/<b>VEHICLE</b> unit ends a <b>charge move</b>.",
+     "target": "That <b>MONSTER</b>/<b>VEHICLE</b> unit.",
+     "effect": "Resolve the following sequence:<ol><li>Select one enemy unit <b>engaged</b> with your unit.</li><li>Select one model in your unit <b>engaged</b> with that enemy unit.</li><li>Roll a number of D6 equal to the <b>T</b> characteristic of that model: for each 1, your unit suffers 1 <b>mortal wound</b>; for each 5+, that enemy unit suffers 1 <b>mortal wound</b> (to a maximum of 6 <b>mortal wounds</b> per unit).</li></ol>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810003",
+     "name": "EPIC CHALLENGE",
+     "flavor": "The legends of the 41st millennium are replete with deadly duels between mighty champions.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a friendly <b>CHARACTER</b> unit is <b>selected to fight</b>.",
+     "target": "That <b>CHARACTER</b> unit.",
+     "effect": "Select one <b>CHARACTER</b> model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810005",
+     "name": "EXPLOSIVES",
+     "flavor": "Priming grenades or other explosives, these warriors draw back and hurl death into the enemy’s midst.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One friendly <b>unengaged EXPLOSIVES</b>/<b>GRENADES</b> unit that is <b>eligible to shoot</b> and did not make an <b>advance move</b> this turn.",
+     "effect": "Resolve the following sequence:<ol><li>Select one <b>EXPLOSIVES</b>/<b>GRENADES</b> model in your unit.</li><li>Select one <b>unengaged</b> enemy unit within 8\" of and <b>visible</b> to that model.</li><li>Roll six D6: for each 4+, that enemy unit suffers 1 <b>mortal wound</b> (06.02).</li></ol>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810008",
+     "name": "FIRE OVERWATCH",
+     "flavor": "A hail of fire can drive back advancing foes.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your opponent’s Movement phase.",
+     "target": "One friendly <b>unengaged</b> unit (excluding <b>TITANIC</b> units).",
+     "effect": "Your unit shoots using <b>snap shooting</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010810011",
+     "name": "HEROIC INTERVENTION",
+     "flavor": "Voices raised in furious war cries, your warriors surge forth to meet the enemy’s onslaught head-on.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "End of your opponent’s Charge phase.",
+     "target": "One friendly <b>unengaged</b> unit within 12\" of one or more enemy units. You can only select a <b>VEHICLE</b> unit if it is a <b>CHARACTER</b>/<b>WALKER</b> unit.",
+     "effect": "<b>Resolve a charge</b> with your unit (11.02). While doing so, before making the <b>charge roll</b>, you must select <u>one</u> of the following modes:",
+     "restrictions": "",
+     "modes": [
+      {
+       "name": "Leap to Defend",
+       "effect": "When selecting <b>charge targets</b>, you can only select enemy units that made a <b>charge move</b> this phase and are within the <b>maximum distance</b>."
+      },
+      {
+       "name": "Into the Fray",
+       "cpModifier": 1,
+       "effect": "<ul><li>When making the <b>charge roll</b>, if the result is greater than 6 (after modifiers), change it to 6.</li><li>When selecting <b>charge targets</b>, you can select any enemy units that are within 6\" of your unit and within the <b>maximum distance</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010810004",
+     "name": "INSANE BRAVERY",
+     "flavor": "Indifferent to their own survival, these warriors hold their ground against seemingly impossible odds.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Battle-shock step of your Command phase, just before you make a <b>battle-shock roll</b> for a friendly unit.",
+     "target": "That unit.",
+     "effect": "That <b>battle-shock roll</b> is automatically successful.",
+     "restrictions": "You cannot use this <b>stratagem</b> more than once per battle."
+    },
+    {
+     "id": "000010810007",
+     "name": "RAPID INGRESS",
+     "flavor": "Be it cunning strategy, potent technology or supernatural ritual, there are many means by which a commander may hasten their warriors’ onset.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your opponent’s Movement phase.",
+     "target": "One friendly unit that is in <b>strategic reserves</b> (excluding <b>AIRCRAFT</b>).",
+     "effect": "Your unit makes an <b>ingress move</b> (20.04).",
+     "restrictions": "You cannot use this <b>stratagem</b> during the first battle round."
+    },
+    {
+     "id": "000010810010",
+     "name": "SMOKESCREEN",
+     "flavor": "Even the most skilled marksmen struggle to hit targets veiled by billowing screens of smoke.",
+     "cp": 1,
+     "type": "Core Stratagem",
+     "group": "CORE",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your opponent’s Shooting phase.",
+     "target": "One friendly <b>SMOKE</b> unit.",
+     "effect": "Until the end of the phase, each time an attack targets either your <b>SMOKE</b> unit, or a unit that is not <b>fully visible</b> to the attacking model because of one or more models in your <b>SMOKE</b> unit, the target has the <b>benefit of cover</b> against that attack (13.08).",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Boarding Actions",
+   "stratagems": [
+    {
+     "id": "000009218003",
+     "name": "BATTLEFIELD COMMAND",
+     "flavor": "The commander's authoritative tone cuts through the din of battle, guiding the actions of nearby troops.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Boarding Actions",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start or end of any phase.",
+     "target": "One Leader unit from your army and one friendly Bodyguard unit within 6\" of it that it could normally be attached to.",
+     "effect": "Select one of your Leader unit’s Leader abilities. Until the start of your next Command phase, that Bodyguard unit is treated as being led by that Leader unit for the purposes of that Leader ability.",
+     "restrictions": "Once you target a unit with this Stratagem, that unit cannot be targeted with it again until your next Command phase."
+    },
+    {
+     "id": "000009218002",
+     "name": "COMMAND RE-ROLL",
+     "flavor": "A great commander can bend even the vagaries of fate and fortune to their will, the better to ensure victory.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CORE - Boarding Actions",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after you have made a Hit roll, a Wound roll, a Damage roll, a saving throw, an Advance roll, a Charge roll, a Desperate Escape test, a Hazardous test, or just after you have rolled the dice to determine the number of attacks made with a weapon, for an attack, model or unit from your army.",
+     "target": "That unit or model from your army.",
+     "effect": "You re-roll that roll, test or saving throw.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009218004",
+     "name": "COUNTER-OFFENSIVE",
+     "flavor": "In close-quarters combat, the slightest hesitation can leave an opening for a swift foe to exploit.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Boarding Actions",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has fought.",
+     "target": "One unit from your army that is within Engagement Range of one or more enemy units and that has not already been selected to fight this phase.",
+     "effect": "Your unit fights next.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009218006",
+     "name": "EXPLOSIVE CLEARANCE",
+     "flavor": "A well-placed explosive munition in confined shipboard spaces can cause bloody carnage.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CORE - Boarding Actions",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One unit from your army that has not been selected to shoot this phase.",
+     "effect": "Select one model in your unit that is equipped with a weapon with the [BLAST] ability. Until the end of the phase, when determining how many models are in the target unit for the purpose of that ability, include models that are not visible to the attacking model. In addition, attacks made with that weapon can be allocated to models that are not visible to the attacking model.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009218005",
+     "name": "INSANE BRAVERY",
+     "flavor": "Indifferent to their own survival, these warriors hold their ground against seemingly impossible odds.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CORE - Boarding Actions",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Battle-shock step of your Command phase, just after you have failed a Battle-shock test taken for a unit from your army.",
+     "target": "The unit from your army that Battle-shock test was just taken for (even though your Battle-shocked units cannot normally be affected by your Stratagems).",
+     "effect": "Your unit is treated as having passed that test instead, and is not Battle-shocked as a result.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Challenger",
+   "stratagems": [
+    {
+     "id": "000010254002",
+     "name": "ALL IN",
+     "flavor": "The time has come to commit your forces. Order your soldiers forward, pursue the foe and cut them down without mercy. Victory or death!",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Your Fight phase.",
+     "target": "One unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends it as close as possible to the closest enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010247002",
+     "name": "BURST OF SPEED",
+     "flavor": "Having unleashed hell upon their target, this unit presses forward, lent fresh speed and impetus by the invigorating thrill of battle.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "End of your Shooting phase.",
+     "target": "One unit from your army (excluding units that made a move this phase).",
+     "effect": "Your unit can make a Normal move of up to D6\", and then cannot move again this phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010249002",
+     "name": "FORCE A BREACH",
+     "flavor": "Break through their defences, smash down their walls and barricades and breach their lines. Let no obstacle halt your progress.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal or Advance move, it can move horizontally through models and terrain features.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010250002",
+     "name": "GREAT HASTE",
+     "flavor": "Speed is often the key to victory, and this unit is blessed with exceptional celerity.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, add D6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010253002",
+     "name": "HARBOURED POWER",
+     "flavor": "Overcharged power packs, experimental ammunition, potent combat stimms or sorcerous might: these assets may be expended in the pursuit of victory.",
+     "cp": 0,
+     "type": "Wargear Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or your Fight phase.",
+     "target": "One unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, weapons equipped by models in your unit have the [HAZARDOUS] ability and your choice of the [LETHAL HITS] or [SUSTAINED HITS 1] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010248002",
+     "name": "OPPORTUNISTIC STRIKE",
+     "flavor": "Taking advantage of the foe’s exposed position, these warriors launch a well-timed attack.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one enemy unit that is not within Engagement Range of one or more units from your army and is within 6\" of and visible to your unit. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010251002",
+     "name": "PIVOTAL MOMENT",
+     "flavor": "The outcome of the battle hangs in the balance. This is the time to strike hard and without mercy.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010252002",
+     "name": "RENEWED FOCUS",
+     "flavor": "Shutting out the din of battle, these warriors focus only on their foes, unleashing an inescapable fusillade of death and destruction.",
+     "cp": 0,
+     "type": "Battle Tactic Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or your Fight phase.",
+     "target": "One unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010255002",
+     "name": "STRATEGIC RETREAT",
+     "flavor": "The soundest military minds find no shame in signalling a retreat. Strength preserved may prove pivotal at a later juncture.",
+     "cp": 0,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Challenger",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One unit from your army (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Core Abilities",
+   "stratagems": [
+    {
+     "id": "000010851002",
+     "name": "ADVANCE MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "Advance roll + your unit’s <b>M</b> characteristic.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is on the battlefield and <b>unengaged</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Make an <b>advance roll</b> by rolling one D6."
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit must be <b>unengaged</b>.</li><li>Until the end of the turn, unless otherwise stated, your unit is <u>not</u> <b>eligible to declare a charge</b> or <b>start an action</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000011123002",
+     "name": "ASSAULT DISEMBARK MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "SET-UP DISTANCE:",
+       "html": "3\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "<ul><li>Embarked within a <b>TRANSPORT</b> on the battlefield</li><li>Did not embark within that <b>TRANSPORT</b> this phase</li><li>That <b>TRANSPORT</b> has not made an advance/fall-back move this phase</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "Set up each model wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010853002",
+     "name": "ASSAULT SHOOTING",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Shooting Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "All of the following apply to your unit:<ul><li><b>Unengaged</b> and made an <b>advance move</b> this turn.</li><li>Has one or more <b>[ASSAULT]</b> weapons.</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit shoots as described in Making Attacks (04)."
+      },
+      {
+       "label": "WHILE SHOOTING:",
+       "html": "You can only select <b>[ASSAULT]</b> weapons to make attacks with."
+      },
+      {
+       "label": "AFTER SHOOTING:",
+       "html": "Until the end of the phase, your unit is <u>not</u> <b>eligible to start an action</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010813002",
+     "name": "CHARGE MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "Charge roll.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit declared a charge this phase."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select one or more enemy units that are within 12\" of your unit and within the maximum distance of your unit; until the end of this move, each of those enemy units is a charge target."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li>Each model must end its move closer to one or more <b>charge targets</b>.</li><li>Each model that can end its move within 1\" of one or more <b>charge targets</b> must do so.</li><li>Each model that can end its move <b>engaged</b> with one or more <b>charge targets</b> must do so.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit must be <b>engaged</b> with <u>all</u> of the <b>charge targets</b>.</li><li>Your unit cannot be <b>engaged</b> with one or more enemy units that are not <b>charge targets</b>.</li><li>Until the end of the turn, each model in your unit has the <b>Fights First</b> ability (24.13).</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010854002",
+     "name": "CLOSE-QUARTERS SHOOTING",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Shooting Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "All of the following apply to your unit:<ul><li><b>Engaged</b> and did not make an <b>advance move</b> this turn.</li><li>Has one or more <b>[CLOSE-QUARTERS]</b> weapons or is a <b>MONSTER</b>/<b>VEHICLE</b> unit.</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit shoots as described in Making Attacks (04)."
+      },
+      {
+       "label": "WHILE SHOOTING:",
+       "html": "Models in your unit can target enemy units your unit is <b>engaged</b> with.<ul><li><b>MONSTER</b>/<b>VEHICLE Models:</b> Each time a <b>MONSTER</b>/<b>VEHICLE</b> model in your unit makes an attack:<ul><li>Unless that attack is made with a <b>[CLOSE-QUARTERS]</b> weapon and targets a unit your unit is <b>engaged</b> with, subtract 1 from the <b>hit roll</b>.</li><li>If that attack is made with a [BLAST] weapon, it still cannot target a unit your unit is <b>engaged</b> with.</li></ul></li><li><b>Non-MONSTER</b>/<b>Non-VEHICLE Models:</b> You can only select <b>[CLOSE-QUARTERS]</b> weapons to make attacks with and you can only select enemy units that are <b>engaged</b> with your unit as targets.</li></ul>"
+      },
+      {
+       "label": "AFTER SHOOTING:",
+       "html": "Until the end of the phase, your unit is <u>not</u> <b>eligible to start an action</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010817002",
+     "name": "CONSOLIDATION MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "3\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "It is the Fight phase and your unit was <b>eligible to fight</b> this phase."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select <b>consolidation mode</b>:<ul><li><span class=\"mode-tag\">Ongoing Consolidation:</span> If your unit is <b>engaged</b>, you must select this mode and select <u>every</u> enemy unit it is <b>engaged</b> with.</li><li><span class=\"mode-tag\">Engaging Consolidation:</span> Otherwise, if your unit is within 3\" of one or more enemy units, you must select this mode and select one or more of those enemy units.</li><li><span class=\"mode-tag\">Objective Consolidation:</span> Otherwise, if your unit is within 3\" of one or more <b>objectives</b>, you must select this mode and select one of those <b>objectives</b>.</li></ul>"
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li><span class=\"mode-tag\">Ongoing Consolidation:</span> Models in base-contact with one or more enemy models cannot be moved. Each model that is moved must end its move closer to the closest selected enemy unit, and <b>engaged</b> with it if possible.</li><li><span class=\"mode-tag\">Engaging Consolidation:</span> Each model that is moved must end its move closer to the closest selected enemy unit, and <b>engaged</b> with it if possible.</li><li><span class=\"mode-tag\">Objective Consolidation:</span> Each model that is moved must end its move within range of the selected <b>objective</b> if possible, or closer to it if not.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li><span class=\"mode-tag\">Ongoing Consolidation:</span> Each model that started this move <b>engaged</b> with an enemy unit must still be <b>engaged</b> with that enemy unit. If one or more enemy units <b>engaged</b> with your unit have not been <b>selected to fight</b> this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes <b>eligible to fight</b> and is <b>selected to fight</b> (12.04).</li><li><span class=\"mode-tag\">Engaging Consolidation:</span> Your unit must be <b>engaged</b> with <u>all</u> of the selected enemy units. If one or more enemy units <b>engaged</b> with your unit have not been <b>selected to fight</b> this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes <b>eligible to fight</b> and is <b>selected to fight</b> (12.04).</li><li><span class=\"mode-tag\">Objective Consolidation:</span> Your unit must be <b>unengaged</b> and within range of the selected <b>objective</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010818002",
+     "name": "DISEMBARK MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "SET-UP DISTANCE:",
+       "html": "<ul><li><b>Rapid/Tactical Disembark:</b> 3\"</li><li><b>Combat Disembark:</b> 6\"</li></ul>",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "<u>All</u> of the following apply to your unit:<ul><li>Embarked within a <b>TRANSPORT</b> model that is on the battlefield.</li><li>Did not embark within that <b>TRANSPORT</b> this phase.</li><li>That <b>TRANSPORT</b> has not made an <b>advance</b> or <b>fall-back move</b> this phase.</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit is set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select <b>disembark mode</b>:<ul><li><span class=\"mode-tag\">Rapid Disembark:</span> If that <b>TRANSPORT</b> made a <b>normal</b> or <b>ingress move</b> this phase, you must select this mode.</li><li><span class=\"mode-tag\">Tactical Disembark:</span> Otherwise, If that <b>TRANSPORT remained stationary</b> or has not yet been <b>selected to move</b> this phase, and if you can set up your unit as described below, you must select this mode.</li><li><span class=\"mode-tag\">Combat Disembark:</span> Otherwise, you must select this mode. Make a <b>hazard roll</b> for each model in your unit.</li></ul>"
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "Set up each model in your unit wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>.<ul><li><span class=\"mode-tag\">Rapid Disembark:</span> If that <b>TRANSPORT</b> made an <b>ingress move</b> this turn, each model must follow the same rules that <b>TRANSPORT</b> had to follow while resolving that move.</li><li><span class=\"mode-tag\">Combat Disembark:</span> Each model can be set up <b>engaged</b> with one or more enemy units that <b>TRANSPORT</b> is <b>engaged</b> with.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li><span class=\"mode-tag\">Rapid Disembark:</span> Until the end of the turn, your unit is <u>not</u> <b>eligible to declare a charge</b>.</li><li><span class=\"mode-tag\">Tactical Disembark:</span> Select your unit to make a <b>normal</b> or <b>advance move</b>.</li><li><span class=\"mode-tag\">Combat Disembark:</span> Your unit is <b>battle-shocked</b> and, until the end of the turn, it is <u>not</u> <b>eligible to declare a charge</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010819002",
+     "name": "EMERGENCY DISEMBARK MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "SET-UP DISTANCE:",
+       "html": "6\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is embarked within a <b>TRANSPORT</b> model that was just <b>destroyed</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit is set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Make a <b>hazard roll</b> for each model in your unit (06.03)."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "Set up each model in your unit: <b>(1)</b> Wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, and as close as possible to that <b>TRANSPORT</b>. <b>OR: (2)</b> If the above is not possible while remaining <b>unengaged</b>, set up that model wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>, as close as possible to that <b>TRANSPORT</b>, and <b>engaged</b>. Each model that still cannot be set up is <b>destroyed</b>."
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "Your unit is <b>battle-shocked</b> and, until the end of the turn, it is <u>not</u> <b>eligible to declare a charge</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010850002",
+     "name": "FALL-BACK MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "Your unit’s <b>M</b> characteristic.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is <b>engaged</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select fall-back mode:<ul><li><span class=\"mode-tag\">Ordered Retreat:</span> If your unit is not <b>battle-shocked</b>, you can select this mode.</li><li><span class=\"mode-tag\">Desperate Escape:</span> Otherwise, you must select this mode. Make a <b>hazard roll</b> for each model in your unit (06.03).</li></ul>"
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li><span class=\"mode-tag\">Desperate Escape:</span> Each model that is moved can be moved through enemy models.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit must be <b>unengaged</b>.</li><li>Until the end of the turn, unless otherwise stated, your unit is <u>not</u> <b>eligible to shoot</b>, <b>declare a charge</b> or <b>start an action</b>.</li><li><span class=\"mode-tag\">Desperate Escape:</span> If your unit is not <b>battle-shocked</b>, you must make a <b>battle-shock roll</b> for your unit (01.07).</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010855002",
+     "name": "INDIRECT SHOOTING",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Shooting Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "<u>All</u> of the following apply to your unit:<ul><li><b>Unengaged</b> and did not make an <b>advance move</b> this turn.</li><li>Has one or more <b>[INDIRECT FIRE]</b> weapons.</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit shoots as described in Making Attacks (04)."
+      },
+      {
+       "label": "WHILE SHOOTING:",
+       "html": "<ul><li><b>[INDIRECT FIRE]</b> weapons in your unit can target units that are not <b>visible</b> to the attacking model.</li><li>Each time an <b>[INDIRECT FIRE]</b> weapon makes an attack:<ul><li>The target has the <b>benefit of cover</b> against that attack (13.08).</li><li>You cannot re-roll <b>hit rolls</b>.</li><li>An unmodified <b>hit roll</b> of 1-5 fails, unless your unit <b>remained stationary</b> this turn and the target is <b>visible</b> to one or more friendly units, in which case an unmodified <b>hit roll</b> of 1-3 fails instead.</li></ul></li></ul>"
+      },
+      {
+       "label": "AFTER SHOOTING:",
+       "html": "Until the end of the phase, your unit is <u>not</u> <b>eligible to start an action</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010821002",
+     "name": "INGRESS MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "SET-UP DISTANCE:",
+       "html": "6\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is in <b>strategic reserves</b> (excluding units that are embarked within <b>TRANSPORTS</b> that are themselves in <b>strategic reserves</b>)."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit is set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Your unit is set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "Set up your unit wholly within the <b>set-up distance</b> of one or more battlefield edges and more than 8\" horizontally from all enemy units.<ul><li><b>Before the Third Battle Round:</b> While doing so, no models can be set up within your opponent’s deployment zone.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "Unless otherwise stated, until the start of the next Charge phase, your unit is <u>not</u> eligible to make any other type of move."
+      }
+     ]
+    },
+    {
+     "id": "000010815002",
+     "name": "NORMAL FIGHT",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Fight Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is <b>engaged</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit fights as described in Making Attacks (04)."
+      }
+     ]
+    },
+    {
+     "id": "000010849002",
+     "name": "NORMAL MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "Your unit’s <b>M</b> characteristic.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is on the battlefield and <b>unengaged</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "Your unit must be <b>unengaged</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010852002",
+     "name": "NORMAL SHOOTING",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Shooting Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is <b>unengaged</b> and did not make an <b>advance move</b> this turn."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit shoots as described in Making Attacks (04)."
+      },
+      {
+       "label": "AFTER SHOOTING:",
+       "html": "Until the end of the phase, your unit is <u>not</u> <b>eligible to start an action</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010816002",
+     "name": "OVERRUN FIGHT",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Fight Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Your unit is <b>unengaged</b>, or was <b>unengaged</b> at the start of the Fight step but became <b>engaged</b> during the Fight phase."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit can make one additional <b>pile-in move</b>, then fights as described in Making Attacks (04)."
+      }
+     ]
+    },
+    {
+     "id": "000010814002",
+     "name": "PILE-IN MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "3\".",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "It is the Fight phase and one or more of the following apply to your unit:<ul><li>It is <b>engaged</b>.</li><li>It made a <b>charge move</b> this turn.</li><li>It was selected to make an <b>overrun fight</b> this phase (12.06).</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select pile-in targets:<ul><li>If your unit is <b>engaged</b>, select <u>every</u> enemy unit it is <b>engaged</b> with.</li><li>Otherwise, select one or more enemy units within 5\" of your unit.</li></ul>"
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li>Models in base-contact with one or more enemy models cannot be moved.</li><li>Each model that is moved must end its move closer to the closest <b>pile-in target</b>, and <b>engaged</b> with it if possible.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit must be <b>engaged</b>.</li><li>Each model that started this move <b>engaged</b> with an enemy unit must still be <b>engaged</b> with that enemy unit.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000011128002",
+     "name": "PULSE JET MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "Pulse roll + 18\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "As stated in the rule allowing this <b>move type</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (Core Rules, 03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "<ul><li>Make a <b>pulse roll</b> by rolling one D6.</li></ul>"
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li>Ignore all vertical distance for the purposes of how far your unit has moved.</li><li>Your unit can move through all types of model.</li><li>Your unit can move horizontally and vertically through all categories of <b>terrain feature</b>.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit must be <b>unengaged</b>.</li><li>Until the end of the turn, your unit is <u>not</u> <b>eligible to declare a charge</b> or <b>start an action</b>.</li><li>Until the start of your next turn, attacks that target your unit have -1 to <b>hit rolls</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "id": "000010848002",
+     "name": "REMAIN STATIONARY",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "‘–’",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "Any unit."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "No models are moved (either in straight lines or rotated). Units that remain stationary do not trigger any rules that are triggered when a unit starts or ends a move."
+      }
+     ]
+    },
+    {
+     "id": "000010843002",
+     "name": "SCOUT MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "The <b>X\"</b> in <b>Scouts X\"</b>.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "It is the Resolve Pre-battle Abilities step, and your unit is wholly within your deployment zone."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "Your unit must be more than 8\" horizontally from all enemy units."
+      }
+     ]
+    },
+    {
+     "id": "000011124002",
+     "name": "SHOCK DISEMBARK MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "SET-UP DISTANCE:",
+       "html": "3\"",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "<ul><li>Embarked within a <b>TRANSPORT</b> on the battlefield</li><li>Did not embark within that <b>TRANSPORT</b> this phase</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Set up as described in Set Up (03.02)."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "Set up each model wholly within the <b>set-up distance</b> of that <b>TRANSPORT</b>."
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "Your unit is not eligible to declare a charge until the end of the turn."
+      }
+     ]
+    },
+    {
+     "id": "000010810009",
+     "name": "SNAP SHOOTING",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Shooting Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "As stated in the rule allowing this <b>shooting type</b>."
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit shoots as described in Making Attacks (04)."
+      },
+      {
+       "label": "WHILE SHOOTING:",
+       "html": "<ul><li>You can only target <u>one</u> <b>visible</b> enemy unit within 24\" of your unit (and only if it is an eligible target).</li><li>Each attack only hits on an unmodified <b>hit roll</b> of 6 (irrespective of the attacking weapon’s <b>BS</b> characteristic or any modifiers). Those hits are not <b>critical hits</b>.</li><li>You cannot re-roll <b>hit rolls</b>.</li></ul>"
+      },
+      {
+       "label": "AFTER SHOOTING:",
+       "html": "Until the end of the phase, your unit is <u>not</u> <b>eligible to start an action</b>."
+      }
+     ]
+    },
+    {
+     "id": "000010822002",
+     "name": "SURGE MOVE",
+     "flavor": "",
+     "cp": 0,
+     "noCp": true,
+     "type": "Movement Ability",
+     "group": "CORE - Core Abilities",
+     "timing": "anyTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "",
+     "target": "",
+     "effect": "",
+     "restrictions": "",
+     "sections": [
+      {
+       "label": "MAXIMUM DISTANCE:",
+       "html": "As stated in the rule allowing this move type.",
+       "boxed": true
+      },
+      {
+       "label": "ELIGIBLE IF:",
+       "html": "<u>All</u> of the following apply:<ul><li>The rule allowing this <b>move type</b> has been triggered.</li><li>Your unit is not <b>battle-shocked</b>.</li><li>Your unit is <b>unengaged</b>.</li><li>Your unit has not moved this phase.</li></ul>"
+      },
+      {
+       "label": "EFFECT:",
+       "html": "Your unit moves as described in Moving (03)."
+      },
+      {
+       "label": "BEFORE MOVING:",
+       "html": "Select the closest enemy unit to be the <b>surge target</b>."
+      },
+      {
+       "label": "WHILE MOVING:",
+       "html": "<ul><li>Each model must end its move <b>engaged</b> with the <b>surge target</b> if possible.</li><li>Each model that cannot end its move <b>engaged</b> with the <b>surge target</b> must end its move as close as possible to the <b>surge target</b>.</li></ul>"
+      },
+      {
+       "label": "AFTER MOVING:",
+       "html": "<ul><li>Your unit cannot be <b>engaged</b> with one or more enemy units that were not the <b>surge target</b>.</li><li>Your unit cannot move again this phase.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mission Pack",
+   "stratagems": [
+    {
+     "id": "000010245002",
+     "name": "NEW ORDERS",
+     "flavor": "High command has received new intelligence.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CORE - Mission Pack",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "End of your Command phase.",
+     "target": "One of your active Secondary Mission cards.",
+     "effect": "Discard it and draw one new Secondary Mission card.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

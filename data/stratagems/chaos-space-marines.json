@@ -1,0 +1,1807 @@
+{
+ "faction": "Chaos Space Marines",
+ "slug": "chaos-space-marines",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Cabal of Chaos",
+   "stratagems": [
+    {
+     "id": "000010152003",
+     "name": "FLESHY CURSE",
+     "flavor": "Chanting words of forbidden power, this heretic witch triggers a ghastly explosion of hypermutation within the bodies of foes, rapidly transforming them into heaving mounds of gibbering meat.",
+     "cp": 1,
+     "type": "Cabal of Chaos Stratagem",
+     "group": "CHAOS SPACE MARINES - Cabal of Chaos",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly HERETIC ASTARTES PSYKER unit.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. Roll one D6:<ul><li>On a 1, that enemy unit suffers 1 mortal wound.</li><li>On a 2-4, that enemy unit suffers D3 <b>mortal wounds</b>.</li><li>On a 5-6, that enemy unit suffers 2D3 <b>mortal wounds</b>.</li></ul>These <b>mortal wounds</b> are inflicted by a psychic attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010152002",
+     "name": "INFERNAL VIGOUR",
+     "flavor": "With the unbound energies of the Warp surging through them, this infernal champion heals of their hurts as quickly as the enemy can inflict them.",
+     "cp": 1,
+     "type": "Cabal of Chaos Stratagem",
+     "group": "CHAOS SPACE MARINES - Cabal of Chaos",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One friendly HERETIC ASTARTES PSYKER/DAEMON unit (excluding KHORNE units).",
+     "effect": "Your unit heals D3+1 wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010152004",
+     "name": "WREATHED IN WARPFLAME",
+     "flavor": "Secondary cantrips blossom out like poisoned flowers from the heart of this sorcerous manifestation, raining mutating flame upon the foe in roiling clouds.",
+     "cp": 1,
+     "type": "Cabal of Chaos Stratagem",
+     "group": "CHAOS SPACE MARINES - Cabal of Chaos",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly HERETIC ASTARTES PSYKER unit is selected to shoot.",
+     "target": "That <b>HERETIC ASTARTES PSYKER</b> unit.",
+     "effect": "Your unit’s ranged attacks have [IGNORES COVER].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Champions of Chaos",
+   "stratagems": [
+    {
+     "id": "000009521005",
+     "name": "AGGRESSIVE STRIKE",
+     "flavor": "Veterans of countless teleport assaults, these warriors burst from the warp already striding, firing and bellowing praise to the Dark Gods",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Champions of Chaos",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your Movement phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that arrived using the Deep Strike ability this turn.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": "Until the end of the turn, your unit is not eligible to declare a charge."
+    },
+    {
+     "id": "000009521002",
+     "name": "IMPERIOUS ADVANCE",
+     "flavor": "Attempting to bar the path of these chosen warriors only fills them with a cruel and arrogant desire to crush those who stand in their way.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Champions of Chaos",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One HERETIc ASTARTES TERMINATOR unit from your army that has not been selected to fight this phase.",
+     "effect": "Select any number of models in your unit. Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the selected models, and each time you select targets for attacks made by those models, they must target an enemy unit that is wholly on the opposite side of a Hatchway from them.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009521004",
+     "name": "INFERNAL PATRONS",
+     "flavor": "Many chosen warriors of the Dark Gods have forged pacts with minor daemonic entities, gaining their insidious aid to terrify and disorient the foe in battle.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Champions of Chaos",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after your opponent targets a unit from their army with a Stratagem.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army within 3\" of and visible to that enemy unit.",
+     "effect": "That enemy unit must take a Leadership test; if failed, that usage of that Stratagem has no effect (your opponent cannot use that Stratagem again this phase).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009521003",
+     "name": "MALIGN WILL",
+     "flavor": "These warriors' will to conquer and despoil is so great that it manifests through the dark power of the warp into a corporeal blight upon realspace.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Champions of Chaos",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time your unit takes a Leadership test for the Dark Pacts ability, subtract 1 from the result and, if passed, select one objective marker within 6\" of your unit. If there are no enemy units within range of that objective marker (excluding Battle-shocked units], that objective marker is Secured by your army.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Chaos Cult",
+   "stratagems": [
+    {
+     "id": "000008982002",
+     "name": "CHOSEN FOR GLORY",
+     "flavor": "Within the massed ranks of a heretic cult, only a few are marked for greatness.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One DAMNED unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, you can re-roll the Wound roll as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008982005",
+     "name": "CRAZED FOCUS",
+     "flavor": "Sven in the grip of frothing madness, these heretics are murderous in the extreme",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One DAMNED unit from your army that has not been selected to shoot this phase.",
+     "effect": "Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, improve the Strength characteristic of that attack by 1 as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008982004",
+     "name": "INFERNAL SACRIFICE",
+     "flavor": "Those in thrall to the Dark Gods will gladly sacrifice their lives to draw the eye of their darkling patrons.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One DAMNED unit from your army that has not been selected to fight this phase.",
+     "effect": "Your unit can make a Desperate Pact. If it does, your unit suffers D3 mortal wounds (in addition to any suffered for failing the resulting Leadership test), and until the end of the phase, add 1 to the Attacks characteristic of the melee weapons equipped by models in your unit, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, until the end of the phase, improve the Strength characteristic of those weapons by 1 as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008982007",
+     "name": "MORTAL THRALLS",
+     "flavor": "Disciples of the Chaos Gods think nothing of sacrificing their lesser thralls to protect those of greater worth.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected ts targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was selected as the target of one or more of the attacking units attacks, and one friendly DAMNED unit within 3\" of your unit and visible to both your unit and the attacking unit.",
+     "effect": "Until the end of the phase, while your <b>DAMNED</b> unit is on the battlefield, each time your opponent would make a Wound roll for an attack that targets your <b>HERETIC ASTARTES</b> unit, if your <b>DAMNED</b> unit is visible to the attacking model and is an eligible target for that attack, no roll is made; instead, your <b>DAMNED</b> unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008982006",
+     "name": "RECKLESS HASTE",
+     "flavor": "Consumed by a desire to spill blood, these fanatical heretics hurl themselves towards the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase",
+     "target": "One DAMNED unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008982003",
+     "name": "SELFLESS DEMISE",
+     "flavor": "The zealous followers of the Dark Gods are devoted to the last. As death comes they strike a desperate final blow in hope of reward.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Chaos Cult",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One DAMNED unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6 on a 6, the attacking unit suffers 1 mortal wound after all of its attacks have been resolved.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Creations of Bile",
+   "stratagems": [
+    {
+     "id": "000009774007",
+     "name": "AUTOSTIMULANTS",
+     "flavor": "Arrays of subdermal vials inject autostimulants and biocatalysts into the warriors’ enhanced muscles, invigorating them for incredible feats of exertion.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your Charge phase.",
+     "target": "One Heretic Astartes Infantry unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009774005",
+     "name": "DELAYED MUTATIONS",
+     "flavor": "Fabius Bile’s experiments are notoriously unstable. In the heat of battle, new mutations may burst forth in explosions of gristle and oozing gore, many of which are as lethal to the subject as they are to the enemy.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Heretic Astartes Infantry unit (excluding Damned units) from your army.",
+     "effect": "Your unit suffers D3 mortal wounds. Then select one augmentation (see Experimental Augmentations). Until the start of your next Command phase, models in your unit have the selected augmentation in addition to any other augmentations they have.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009774006",
+     "name": "DIABOLIC REGENERATION",
+     "flavor": "Not even death can lay the most vile of Bile’s creations low.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Heretic Astartes Infantry unit (excluding Damned units) from your army.",
+     "effect": "One destroyed model (excluding Character models) is returned to your unit. If your unit is a Battleline unit, D3 destroyed models (excluding <b>CHARACTER</b> models) are returned to your unit instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009774003",
+     "name": "MASTERS ARE WATCHING",
+     "flavor": "Feeling the expectant gaze of Bile’s greatest creations from across the battlefield, transhuman and mortal warriors strive slavishly to impress.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Heretic Astartes Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, subtracting 1 from the result if it is a Damned unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009774002",
+     "name": "MONSTROUS VISAGES",
+     "flavor": "Bile’s experimental ministrations have left these warriors as freakish monsters. Cursed with clusters of compound eyes, distended, fang-stuffed jaws or myriad other grotesqueries, they are hideous to behold.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Heretic Astartes Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009774004",
+     "name": "SPECIMENS FOR THE SPIDER",
+     "flavor": "The Clonefather’s agents are always searching for new test subjects. They strive to harvest the bodies of great leaders and champions, dragging them from battle and leaving the remaining foes utterly demoralised.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Creations of Bile",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Heretic Astartes Infantry unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a melee attack that targets a <b>CHARACTER</b> unit, you can re-roll the Wound roll. After your unit has fought, if one or more enemy <b>CHARACTER</b> models were destroyed as a result of those attacks, select one enemy unit within 6\" of your unit. That enemy unit must take a Battle-shock test. If the enemy <b>WARLORD</b> was destroyed as a result of those attacks, each enemy unit within 6\" of your unit must take a Battle-shock test instead.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Cult of the Arkifane",
+   "stratagems": [
+    {
+     "id": "000010744003",
+     "name": "BALEFIRE BOON",
+     "flavor": "Channelling the infernal flames of the soul forges, this unit tears through its victims with blows and blasts that melt the toughest armour.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Soul Forge unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010744005",
+     "name": "BIOMECHANOID REGENERATION",
+     "flavor": "Metal and muscle, wire and sinew flow together, reknitting battle damage with sparking clots of repulsive mutant growth.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding Damned units).",
+     "effect": "One model in your unit regains up to D3 lost wounds. If your unit has the Soul Forge keyword, one model in your unit regains up to 3 lost wounds instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010744006",
+     "name": "FORGE-FIRE SURGE",
+     "flavor": "Warp-tainted motive force and empyric plasma flows through engine and living entity alike, driving them on even as it scours them from within.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a <b>HERETIC ASTARTES</b> unit from your army Advances.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced. If your unit has the Soul Forge keyword, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010744004",
+     "name": "SOUL-TALLY OFFERING",
+     "flavor": "Offering up so great a sacrificial victim will surely win favour with the Arkifane, or go some way toward settling the looming debts already incurred to him.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Soul Forge unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a <b>CHARACTER</b>, <b>MONSTER</b> or <b>VEHICLE</b> unit, you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010744002",
+     "name": "TOUCH OF THE ARKIFANE",
+     "flavor": "The blessings of Vashtorr flow through these warriors’ weapons, infusing them with power and mutating them into still-deadlier forms.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding Damned units) that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010744007",
+     "name": "UNHOLY FORTITUDE",
+     "flavor": "Responding swiftly to incoming fire, the bound entity within this daemon engine raises arcane wards to soak up the foe’s fury.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Cult of the Arkifane",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Soul Forge unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, add 1 to the Toughness characteristic of models in your unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Deceptors",
+   "stratagems": [
+    {
+     "id": "000008965005",
+     "name": "COILS OF DECEPTION",
+     "flavor": "Some Heretic Astartes are masters of deceit, often feigning retreat only to open fire from close range.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a <b>HERETIC ASTARTES</b> unit from your army Falls Back.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back",
+     "restrictions": ""
+    },
+    {
+     "id": "000008965002",
+     "name": "DETONATOR",
+     "flavor": "These warriors employ expert saboteurs who utilise melta charges and improvised explosives to sow destruction.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after an enemy model with the Deadly Demise ability (excluding <b>TITANIC</b> models) is destroyed",
+     "target": "One HERETIC ASTARTES CHARACTER unit from your army that was within 18\" of that enemy model when it was destroyed.",
+     "effect": "Your opponent does not roll to determine whether mortal wounds are inflicted by their model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted (if that ability inflicts a random number of mortal wounds, your opponent rolls to determine that number as normal).",
+     "restrictions": ""
+    },
+    {
+     "id": "000008965003",
+     "name": "FROM ALL SIDES",
+     "flavor": "When the assault comes, it does so swiftly and without warning.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your Charge phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
+     "effect": "Until the end of the phase, add 1 to Charge rolls made for your unit for each other <b>HERETIC ASTARTES</b> unit from your army that made a Charge move this phase (to a maximum of +3)",
+     "restrictions": ""
+    },
+    {
+     "id": "000008965004",
+     "name": "PICK THEM OFF",
+     "flavor": "The Heretic Astartes are pitiless reavers, targeting weak points in the enemy line with ruthless efficiency.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If the target is Below Half-strength, you can re-roll the Wound roll as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008965006",
+     "name": "RELENTLESS PURSUIT",
+     "flavor": "These warriors stalk their assigned target with dogged determination, reacting to their every move",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008965007",
+     "name": "SCRAMBLED COORDINATES",
+     "flavor": "Employing fell techno-sorcery, the Heretic Astartes disroot enemy navigational cogitators and scramble teleporter beacons.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Deceptors",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of the Reinforcements step of your opponent’s Movement phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
+     "effect": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Devotees of Destruction",
+   "stratagems": [
+    {
+     "id": "000010985002",
+     "name": "RUINATION’S BOUNTY",
+     "flavor": "As the murderous rain of projectiles redoubles and the fires of ruin burn higher, so the favour of the Dark Gods falls upon the architects of this devastation.",
+     "cp": 1,
+     "type": "Devotees of Destruction Stratagem",
+     "group": "CHAOS SPACE MARINES - Devotees of Destruction",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly HAVOCS/OBLITERATORS unit is selected to shoot.",
+     "target": "That <b>HAVOCS/OBLITERATORS</b> unit.",
+     "effect": "When your unit uses the Dark Pacts ability, your unit’s ranged attacks have:<ul><li>[LETHAL HITS].</li><li>[SUSTAINED HITS 1].</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010985003",
+     "name": "SNARE OF FIRE",
+     "flavor": "Even as the foe attempts to escape the rain of ruination, or to close with the foes so cruelly winnowing their ranks, so these Havocs move to establish new sight lines and draw their victims into an inescapable crossfire.",
+     "cp": 1,
+     "type": "Devotees of Destruction Stratagem",
+     "group": "CHAOS SPACE MARINES - Devotees of Destruction",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged HAVOCS unit.",
+     "target": "That <b>HAVOCS</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010985004",
+     "name": "UNDYING HATRED",
+     "flavor": "Gripped by a maniacal need to annihilate their hated enemies, these killers will not easily succumb to the clutches of death.",
+     "cp": 1,
+     "type": "Devotees of Destruction Stratagem",
+     "group": "CHAOS SPACE MARINES - Devotees of Destruction",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly HAVOCS/OBLITERATORS unit.",
+     "target": "That <b>HAVOCS/OBLITERATORS</b> unit.",
+     "effect": "Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Dread Talons",
+   "stratagems": [
+    {
+     "id": "000008973003",
+     "name": "BLOODY EXAMPLE",
+     "flavor": "The violent and bloody slaughter of the enemy’s leadership hurls their followers into abject panic.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a <b>HERETIC ASTARTES</b> unit from your army destroys a <b>CHARACTER</b> unit.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Each enemy unit within 12\" of and visible to your unit must take a Battle-shock test.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008973002",
+     "name": "DEPTHLESS CRUELTY",
+     "flavor": "Terror troops such as these inflict agonies upon their victims with malicious relish, targeting the weakened and wounded without pity",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase",
+     "target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008973007",
+     "name": "MERCILESS PURSUIT",
+     "flavor": "The Heretic Astartes allow none to flee the battle, pursuing their broken foes with relentless savagery.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your opponent’s Movement phase.",
+     "target": "One HERETIC ASTARTES INFANTRY unit from your army that is not within Engagement range of one or more enemy units.",
+     "effect": "Select one enemy unit that Fell Back this turn and is within 6\" of your unit. Your unit can declare a charge as if it were your Charge phase. When doing so, you can only select that enemy unit as the target of that charge (and only if it is an eligible target). Note that even if this charge is successful, your unit does not receive any Charge bonus this turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008973004",
+     "name": "PITILESS HUNTERS",
+     "flavor": "These predatory warriors sense weakness as the hydra shark smells blood, sating their bloodlust upon the fearful and wounded.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008973005",
+     "name": "RELENTLESS TERROR",
+     "flavor": "These warriors strike in screaming waves, each charge as brutal as the last.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a HERETIC ASTARTES INFANTRY unit from your army Falls Back.",
+     "target": "That <b>HERETIC ASTARTES INFANTRY</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008973006",
+     "name": "SCREAMING DESCENT",
+     "flavor": "Jump pack borne warriors descend from the skies, terrifying screams emanating from their vox-grilles as they plummet towards their prey.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Dread Talons",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Reinforcements step of your Movement phase, from the second battle round onwards.",
+     "target": "One HERETIC ASTARTES JUMP PACK unit from your army that is in Reserves.",
+     "effect": "Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge. Then select one enemy <b>INFANTRY</b> or <b>MOUNTED</b> unit within 9\" of and visible to your unit: that unit must take a Battle-shock test.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Fellhammer Siege-host",
+   "stratagems": [
+    {
+     "id": "000008977003",
+     "name": "BRUTAL ATTRITION",
+     "flavor": "These implacable soldiers weather the enemy's fury before striking back in kind, to devastating effect.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One HERETIC ASTARTES INFANTRY unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 mortal wound.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008977002",
+     "name": "PERSISTENT ASSAILANTS",
+     "flavor": "These iron-willed warriors refuse to retreat, even i the face of overwhelming odds. Mounting losses serve only to drive them forward",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was selected as the target of one or more attacks this phase and has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit is Below Half-strength you can re-roll the Wound roll as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008977004",
+     "name": "PITILESS CANNONADE",
+     "flavor": "These warriors focus their ire upon a wounded foe, combining fire to fell their target in a cavalcade of destructive force.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Below Half-strength, a successful unmodified Hit roll of 5+ scores a Critical Hit",
+     "restrictions": ""
+    },
+    {
+     "id": "000008977005",
+     "name": "POINT-BLANK DESTRUCTION",
+     "flavor": "Even in the press of combat, the Heretic Astartes bring heavy weapons to bear, shattering fortifications and obliterating enemy infantry.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that is within Engagement Range of one or more enemy units and has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, your unit’s ranged weapons (excluding Blast weapons) have the [PISTOL] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008977007",
+     "name": "SIEGECRAFT",
+     "flavor": "Veterans of countless grinding sieges, these Heretic Astartes repel and pin down wave after wave of foes with rapid boltgun fire and accurate artillery.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponents Charge phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 2 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll).",
+     "restrictions": ""
+    },
+    {
+     "id": "000008977006",
+     "name": "STEADFAST DETERMINATION",
+     "flavor": "These warriors possess endless endurance and are capable of weathering untold hardships in order to destroy their foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Fellhammer Siege-host",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Huron’s Marauders",
+   "stratagems": [
+    {
+     "id": "000010689003",
+     "name": "AT THE TYRANT’S COMMAND",
+     "flavor": "At Huron’s order, mortals and transhuman Renegades alike throw themselves into the heart of the battle.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit (excluding Monsters and Vehicles) from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010689007",
+     "name": "ENCIRCLING SURGE",
+     "flavor": "As the fighting continues, these warriors slip away, moving to outflank and surround the embattled foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010689002",
+     "name": "HARDENED KILLERS",
+     "flavor": "The mortals under Huron’s command have earned their place through bloody success on countless battlefields.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One Damned unit from your army.",
+     "effect": "Select one of the following effects:<ul><li>Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.</li><li>Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.</li><li>Improve the Save characteristic of models in this unit by 1.</li></ul>Until the start of your next turn, your unit has the benefit of that effect.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010689005",
+     "name": "REAVERS’ FLURRY",
+     "flavor": "The Red Corsairs excel in the furious violence of melee combat, butchering outmatched foes in a lethal flurry of steel.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Your Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that made a Charge move this turn.",
+     "effect": "Until the end of the phase, add 1 to the Attacks characteristics of melee weapons equipped by models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010689004",
+     "name": "SEIZE THE PRIZE",
+     "flavor": "After locating targets of opportunity, the Red Corsairs pursue them with shocking speed and relentless determination.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a <b>HERETIC ASTARTES</b> unit (excluding Monsters and Vehicles) from your army has been selected to Advance.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Do not make an Advance roll for your unit. Instead, until the end of the phase add 6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010689006",
+     "name": "TO THE FAVOURED THE SPOILS",
+     "flavor": "Huron and his spies are always watching and judging. Those that strive hardest to reach and destroy the Tyrant’s foes may earn a greater share of the plunder.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Huron’s Marauders",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One HERETIC ASTARTES unit from your army that lost one or more wounds as a result of those attacks.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Infernal Reavers",
+   "stratagems": [
+    {
+     "id": "000009504005",
+     "name": "CRUEL EXECUTION",
+     "flavor": "Veteran killers all, these warriors will exploit the slightest enemy misstep to simply move back and gun their victims down in cold blood.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Infernal Reavers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units).",
+     "effect": "Until the end of the phase, your unit is eligible to shoot in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009504002",
+     "name": "INVETERATE MURDERERS",
+     "flavor": "So long have these warriors fought and killed their way across the galaxy that they have become experts in finding the weak spots of even the hardiest foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Infernal Reavers",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if the Strength characteristic of that attack is less than or equal to the Toughness characteristic of the target, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009504003",
+     "name": "LOW CUNNING",
+     "flavor": "Disabused of such notions as honour or self-sacrifice, Chaos Space Marines use every trick and cunning ruse to ensure their own survival.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Infernal Reavers",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009504004",
+     "name": "NEXT PRIZE",
+     "flavor": "The Long Waris gruelling and requires endless captured materiel to wage. Thus this warband are forever searching for the next cache of arms or riches to loot with rapacious eagerness.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Infernal Reavers",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase, just after a <b>HERETIC ASTARTES</b> unit from your army has Secured an objective marker, or your Movement phase, just after a <b>HERETIC ASTARTES</b> unit from your army has opened a Hatchway.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Your unit can make a Normal move of up to 3\". If this Stratagem is used in your Movement phase, at least one model from your unit must end that move on the opposite side of the Hatchway from the one it started the phase on.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Murdertalon Raiders",
+   "stratagems": [
+    {
+     "id": "000010989002",
+     "name": "PLUNGING TALONS",
+     "flavor": "With a last-second blast of speed from their jump packs, the Chaos Space Marines slam into their enemies blades-first.",
+     "cp": 1,
+     "type": "Murdertalon Raiders Stratagem",
+     "group": "CHAOS SPACE MARINES - Murdertalon Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly HERETIC ASTARTES INFANTRY FLY unit that made a charge move this turn is selected to fight.",
+     "target": "That <b>HERETIC ASTARTES INFANTRY FLY</b> unit.",
+     "effect": "Your unit’s melee attacks have [LANCE].",
+     "restrictions": ""
+    },
+    {
+     "id": "000010989003",
+     "name": "RAKING PASS",
+     "flavor": "Surging in and out of the enemy lines on wings of dark fire, these predatory killers wreak bloody havoc.",
+     "cp": 1,
+     "type": "Murdertalon Raiders Stratagem",
+     "group": "CHAOS SPACE MARINES - Murdertalon Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly HERETIC ASTARTES INFANTRY FLY unit is selected to make a fall-back move.",
+     "target": "That <b>HERETIC ASTARTES INFANTRY FLY</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010989004",
+     "name": "WARP-TWISTED TERRORS",
+     "flavor": "So hideous and otherworldly have many Warp Talons been rendered by the energies of the Warp, that merely to look upon their approach is enough to scare the enemy out of their minds.",
+     "cp": 1,
+     "type": "Murdertalon Raiders Stratagem",
+     "group": "CHAOS SPACE MARINES - Murdertalon Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly WARP TALONS unit ends a move.",
+     "target": "That <b>WARP TALONS</b> unit.",
+     "effect": "Select one visible enemy unit (excluding <b>MONSTER/VEHICLE</b> units) within 9\" of your unit. That enemy unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Nightmare Hunt",
+   "stratagems": [
+    {
+     "id": "000010642007",
+     "name": "HORRIFIC INCURSION",
+     "flavor": "Accompanied by a burst of sensory torment, a sudden deployment can shatter the prey’s discipline.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that arrived from Reserves this turn.",
+     "effect": "Select one enemy unit (excluding <b>MONSTER</b> and <b>VEHICLE</b> units) within 12\" of and visible to your unit: that unit must take a Battle-shock test, subtracting 1 from the result.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010642005",
+     "name": "MALICIOUS SURGE",
+     "flavor": "Pairing unholy power with blistering speed, the full horror of these warriors’ strength is brought crashing into their foes.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Heretic Astartes Infantry unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010642003",
+     "name": "PREY ON THE WEAK",
+     "flavor": "Suitably wounded, or with the corpses of their comrades around them, the enemy’s faltering cohesion marks them as doomed.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010642006",
+     "name": "RELENTLESS TERROR",
+     "flavor": "These warriors strike in screaming waves, each charge as brutal as the last.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Heretic Astartes Infantry unit from your army Falls Back.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010642004",
+     "name": "SADISTIC DISPLAY",
+     "flavor": "It is not enough to slay. The foe’s allies must understand exactly what horrors await them.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a <b>HERETIC ASTARTES</b> unit from your army destroys an enemy unit.",
+     "target": "That <b>HERETIC ASTARTES</b> unit.",
+     "effect": "Each enemy unit within 6\" of and visible to your unit (excluding <b>MONSTER</b> and <b>VEHICLE</b> units) must take a Battle-shock test.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010642002",
+     "name": "TALONS SUNK DEEP",
+     "flavor": "When indecision and terror grip the foe, their frailties are exposed to the cruelest of lunges.",
+     "cp": 1,
+     "type": "Nightmare Hunt Stratagem",
+     "group": "CHAOS SPACE MARINES - Nightmare Hunt",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Heretic Astartes Infantry unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Pactbound Zealots",
+   "stratagems": [
+    {
+     "id": "000008358003",
+     "name": "ETERNAL HATE",
+     "flavor": "The Blood God’s thirst can never be slaked.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if it is a Khorne unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008358002",
+     "name": "EYE OF THE GODS",
+     "flavor": "The eyes of the Dark Gods fall upon those who slaughter in their name.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED, DAEMON and EPIC HERO units) destroys a enemy unit.",
+     "target": "One <b>HERETIC ASTARTES CHARACTER</b> model in that unit.",
+     "effect": "Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that <b>CHARACTER</b> model, and add 1 to the Attacks. Strength and Damage characteristics of that <b>CHARACTER</b> model’s melee weapons.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008358007",
+     "name": "FESTERING MIASMA",
+     "flavor": "A roiling storm of warp energy obscures the Heretic Astartes, leaving their foes shooting at indistinct shadows.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit has the Stealth ability. In addition, if your unit is a Nurgle unit, it can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000008358004",
+     "name": "PROFANE ZEAL",
+     "flavor": "Those Heretic Astartes sworn to the service of the Dark Gods display zeal through violence.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Heretic Astartes Chaos Undivided unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008358005",
+     "name": "SKINSHIFT",
+     "flavor": "Those who offer praise to the God of Change may gam the benefits of his mutagenic powers.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
+     "effect": "One model in your unit regains up to 3 lost wounds. In addition, if your unit is a Tzeentch unit below its Starting Strength, one destroyed model (excluding Character models) is returned to your unit with its full wounds remaining.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008358006",
+     "name": "TORPEFYING REFRAIN",
+     "flavor": "As these warriors traverse the battlefield, an unnatural symphony of hypnotic music accompanies their every move, stupefying their enemies.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Pactbound Zealots",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back. If your unit is a Slaanesh unit, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Renegade Raiders",
+   "stratagems": [
+    {
+     "id": "000008969004",
+     "name": "OPPORTUNISTIC RAIDERS",
+     "flavor": "Mobility is the key to victory These Heretic Astartes raiders outmanoeuvre and outflank the foe in order to achieve victory.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was eligible to fight this phase.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\", or up to 12\" if it is a MOUNTED unit. Otherwise, your unit can make a Fall Back move. It cannot embark within a TRANSPORT at the end of this move if it disembarked from a <b>TRANSPORT</b> this turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008969007",
+     "name": "REAVERS’ HASTE",
+     "flavor": "The prospect of riches spurs these renegade warriors forwards. Woe betide any in their path.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced. If you select one or more units within range of an objective marker as a target of that charge, add 1 to the Charge roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008969006",
+     "name": "RUINOUS RAID",
+     "flavor": "Utilising their swift transports, these ravagers plunge through the enemy lines to assault key positions.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or your Fight phase",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that disembarked from a TRANSPORT this turn and has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008969003",
+     "name": "SCOUR AND SEIZE",
+     "flavor": "If the bounty is to be claimed, the foe must first be purged.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, that attack has the [PRECISION] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008969002",
+     "name": "UNFAILINGLY OBDURATE",
+     "flavor": "Such is their determination to claim their due that these warriors will gladly weather a storm of fire.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008969005",
+     "name": "WARPCHARGED ENGINES",
+     "flavor": "The engines of this vehicle or construct crackle with the raw energies of the immaterium, propelling it forward or incredible speed.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One HERETIC ASTARTES TRANSPORT or HERETIC ASTARTES MOUNTED unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Renegade Warband",
+   "stratagems": [
+    {
+     "id": "000010695006",
+     "name": "CORRUPTED MUNITIONS",
+     "flavor": "Without traditional methods of resupply and rearmament, Renegades must plunder or barter for their ammunition. Whether seized from the holds of captive vessels or acquired from daemonic arms dealers or xenos black marketeers, these munitions are horrifically effective.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit in your army that has just been selected to shoot.",
+     "effect": "Until the end of the phase, each time a model in this unit makes a ranged attack, improve the Armour Penetration of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010695002",
+     "name": "NEVER OUTGUNNED",
+     "flavor": "Centuries of combined combat experience enable these Renegade killers to eliminate any target, bringing down resilient foes by targeting weak points or reducing hordes of enemy infantry to bloody mist with rapid volleys.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that has just been selected to shoot or fight.",
+     "effect": "Select either the [LETHAL HITS] or [SUSTAINED HITS 1] ability. Until the end of the phase, weapons equipped by models in your unit have the selected ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010695007",
+     "name": "REAVERS’ REACTION",
+     "flavor": "Reacting to incoming fire, traitorous infantry adjust their battle plan without breaking stride, moving to take cover or closing in upon their assailants with vengeance in mind.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One <b>HERETIC ASTARTES</b> unit (excluding Monsters and Vehicles) from your army that was hit by one or more of those attacks.",
+     "effect": "Your unit can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010695005",
+     "name": "RENEGADE CLAIM",
+     "flavor": "Renegades do not relinquish their prizes easily.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army within range of an objective marker you control.",
+     "effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010695004",
+     "name": "UNDYING HATRED",
+     "flavor": "Freed from the Emperor’s yoke, these warriors are motivated only by bitter hatred, channelling their ire into every brutal strike: even their final one.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010695003",
+     "name": "VENGEFUL DESTRUCTION",
+     "flavor": "Hatred is a powerful motivator. Those who cross Renegade Space Marines rarely live long enough to regret their actions.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Renegade Warband",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Heretic Astartes Infantry (excluding Damned units) or Heretic Astartes Mounted unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time your unit makes an attack that targets your Vendetta target, add 1 to the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Soulforged Warpack",
+   "stratagems": [
+    {
+     "id": "000008986004",
+     "name": "DAEMONIC POSSESSION",
+     "flavor": "Those steeped in techno-sorcery may trammel daemonic entities within mechanical constructs.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One HERETIC ASTARTES VEHICLE unit from your army (excluding Daemon units).",
+     "effect": "Until the end of the battle, your unit has the <b>DAEMON</b> keyword.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008986002",
+     "name": "DESPERATE PLEDGE",
+     "flavor": "A daemon construct may beseech the Arkifane for further aid, adding to its soul debt in return for greater might.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008986007",
+     "name": "FEEDING FRENZY",
+     "flavor": "The daemonic entities at the heart of possessed vehicles hunger for the life force of their enemies.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit (excluding <b>MONSTER</b> and <b>VEHICLES</b>) is selected to Fall Back.",
+     "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within Engagement Range of that enemy unit.",
+     "effect": "Until the end of the phase, each time an enemy unit (excluding <b>MONSTERS</b> and <b>VEHICLES</b>) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, of that enemy unit is Battle-shocked, substract 1 from each of those tests.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008986003",
+     "name": "GLUT OF SOULS",
+     "flavor": "Wrh each soul harvested the bound daemon comes closer to settling its contract and earning freedom.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding Titanic units) that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wound).",
+     "restrictions": ""
+    },
+    {
+     "id": "000008986006",
+     "name": "PREDATORY PURSUIT",
+     "flavor": "Corrupted Heretic Astartes Vehicles Pursue their prey with an animalistic determination.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall back move.",
+     "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008986005",
+     "name": "UNSTOPPABLE RAMPAGE",
+     "flavor": "The tortured machine spirits of Heretic Astartes vehicles are driven forward by their anguish.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Soulforged Warpack",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or Charge phase.",
+     "target": "One HERETIC ASTARTES DAEMON VEHICLE or Vashtorr the Arkifane unit from your army that has not been selected to move or charge this phase.",
+     "effect": "Until the end of the phase, each time your unit makes Normal, Advance or charge move, it can move horizontally through terrain features as if they were not there.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Underdeck Uprising",
+   "stratagems": [
+    {
+     "id": "000009513004",
+     "name": "CRUDE SABOTAGE",
+     "flavor": "Using charged rigged from scavenged junk and pollutant runoff, the fanatical masses blast open the hatchways that bar their paths to ascension.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Underdeck Uprising",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One CULTIST MOB or DAMNED CHARAcTER unit from your army that has not been selected to move this phase and is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one closed Hatchway within 1“ of your unit. Your unit can attempt to operate that Hatchway.",
+     "restrictions": "Until the end of the turn, your unit cannot attempt to operate a Hatchway again."
+    },
+    {
+     "id": "000009513003",
+     "name": "FLEETING MIGHT",
+     "flavor": "For one tantalising instant, the dark prayers of these fanatics are answered by some infernal warp patron, placing the power to slay champions in their hands.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Underdeck Uprising",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, just after a DAMNED unit from your army makes a Dark Pact.",
+     "target": "That <b>DAMNED</b> unit.",
+     "effect": "Until the end of the phase, weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009513002",
+     "name": "INFERNAL ALTARS",
+     "flavor": "Whether heretical fanes unveiled amidst the rebellion or heaped corpses and votive offerings, these ritual foci lend the faithful supernatural protection.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Underdeck Uprising",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One DAMNED unit from your army that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if your unit is within range of an objective marker, models in your unit have the Feel No Pain 5+ ability against that attack. If your unit has the CULTIST MOB keyword, models in it have the Feel No Pain 4+ ability against that attack instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009513005",
+     "name": "STORM THE BRIDGE!",
+     "flavor": "Seizing their opportunity to strike a fatal blow against those who have oppressed them for so long - and please the Dark Gods in the process - these heretics surge forwards with zealous ferocity.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Underdeck Uprising",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One DAMNED or CHAOS SPAwN unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Veterans of the Long War",
+   "stratagems": [
+    {
+     "id": "000008961005",
+     "name": "BLACK CRUSADE",
+     "flavor": "The Warmaster s Black Crusade grinds ever onwards without restraint or remorse.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase",
+     "target": "One HERETIC ASTARTES INFANTRY unit or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units).",
+     "effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back, and bolt pistols, boltguns and combi-bolters equipped by models in your unit have the [DEVASTATING WOUNDS] ability while your unit has not already inflicted 6 wounds this turn using that ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008961004",
+     "name": "BRINGERS OF DESPAIR",
+     "flavor": "Fearful of countenance, these ancient warriors are redolent with warp power and radiate a horrifying aura of might.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that is within Engagement Range of your focus of hatred.",
+     "effect": "Until the end of the phase, your unit has the Fights First ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008961003",
+     "name": "CONTEMPTUOUS DISREGARD",
+     "flavor": "Such embittered warriors as these shrug off hails of enemy fire with arrogant disdain.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponents Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008961002",
+     "name": "ENDLESS IRE",
+     "flavor": "No amount of bloodshed can truly satisfy this bitter champion's desire for vengeance.",
+     "cp": 2,
+     "type": "Epic Deed Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after your focus of hatred is destroyed.",
+     "target": "One HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED units)",
+     "effect": "Select one enemy unit within 12\" of and visible to your unit. Until the start of your next Command phase, that enemy unit is considered to be your focus of hatred.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008961006",
+     "name": "LET THE GALAXY BURN",
+     "flavor": "No barricade or fortification is proof against the vengeful fury of these hate-fuelled murderers.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding TZEENTCH units) that has not been selected to shoot this phase",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and change the Attacks characteristic of Torrent weapons equipped by models in your unit to 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000008961007",
+     "name": "MILLENNIA OF EXPERIENCE",
+     "flavor": "Thousands of years of ceaseless conflict have forged these warriors into skilled and merciless killers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Veterans of the Long War",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units) that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Warpstrike Champions",
+   "stratagems": [
+    {
+     "id": "000010740003",
+     "name": "ARMOUR OF CORRUPTION",
+     "flavor": "Drawn to the largest and toughest warriors by their inherent sense of might and superiority, overspilling warp energies make their conceit a resilient reality.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Heretic Astartes Terminator, Obliterators or Mutilators unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the turn, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": "You cannot target the same unit with the Armour of Corruption and Empyric Dislocation Stratagems in the same phase."
+    },
+    {
+     "id": "000010740002",
+     "name": "EMPYRIC DISLOCATION",
+     "flavor": "These warriors have not quite escaped the grip of the Warp, remaining slightly incorporeal in a way that causes enemy fire to pass harmlessly through them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>HERETIC ASTARTES</b> unit from your army (excluding Damned units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": "You cannot target the same unit with the Empyric Dislocation and Armour of Corruption Stratagems in the same phase."
+    },
+    {
+     "id": "000010740007",
+     "name": "PORTAL OF SPITE",
+     "flavor": "The warp rift through which these warriors reach the battlefield has been directed toward chosen prey by a vengeful daemonic entity.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One HERETIC ASTARTES unit from your army that was set up using the Deep Strike ability this turn and has not declared a charge this phase.",
+     "effect": "Your unit has +2 to charge rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010740006",
+     "name": "SIEGEBREAKER STRIKE",
+     "flavor": "These warriors have drilled relentlessly in the art of laying down murderous fire against dug-in foes the moment they teleport into battle.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "Up to two <b>HERETIC ASTARTES</b> units from your army that were set up using the Deep Strike ability this turn and have not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your units have the [IGNORES COVER] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010740004",
+     "name": "WARP FLICKER",
+     "flavor": "Momentary flares of empyric energy wreathe this unit, causing them to stutter through time and space more swiftly.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Heretic Astartes Terminator, Obliterators or Mutilators unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010740005",
+     "name": "WARP-TAINTED",
+     "flavor": "Immaterial energies still cling to these warriors like tattered shrouds, leaving sites of significance tainted by their touch and haunted by insubstantial spectres.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "CHAOS SPACE MARINES - Warpstrike Champions",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Heretic Astartes Terminator, Obliterators or Mutilators unit from your army, within range of an objective marker you control.",
+     "effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}

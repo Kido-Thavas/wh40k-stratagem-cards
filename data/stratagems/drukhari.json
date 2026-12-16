@@ -1,0 +1,1060 @@
+{
+ "faction": "Drukhari",
+ "slug": "drukhari",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Covenite Coterie",
+   "stratagems": [
+    {
+     "id": "000010585006",
+     "name": "CONNOISSEURS OF PAIN",
+     "flavor": "These epicureans of extreme sensation revel in their agonies as much as those of the foe.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Drukhari unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Spend 1 Pain token. Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1. At the end of the phase, if your unit is still on the battlefield and it is a Haemonculus Covens unit, you gain 1 Pain token.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010585005",
+     "name": "DISTILLERS OF FEAR",
+     "flavor": "By arcane syringe and unholy invocation, the enemy's terror is syphoned out of their bodies, leaving them as little more than contorted husks.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Haemonculus Covens unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit that is Battle-shocked, that attack has the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010585007",
+     "name": "ENFOLDING NIGHTMARE",
+     "flavor": "Even as the prey seek to drive the covenites back with hails of firepower, the horrors lurch closer.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One HAEMONCULUS COVENS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Your unit can make a surge move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010585004",
+     "name": "POISONER’S ART",
+     "flavor": "The venoms wielded by these warriors are potent enough to impress Shaimesh himself.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a Haemonculus Covens unit from your army has fought.",
+     "target": "That <b>HAEMONCULUS COVENS</b> unit.",
+     "effect": "Select one enemy unit (excluding <b>VEHICLES</b>) hit by one or more of your unit’s attacks this phase. Until the end of the battle, that enemy unit is poisoned. At the start of each Command phase, roll one D6 for each poisoned unit on the battlefield: on a 4+, that unit suffers D3 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010585002",
+     "name": "POSTMORTALITY",
+     "flavor": "To the greatest Haemonculi, death is but an intriguing and temporary state to be experienced.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One HAEMONCULUS model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "Spend 1-3 Pain tokens. At the end of the phase, set up the <b>destroyed</b> model on the battlefield, unengaged and as close as possible to where it was <b>destroyed</b>. That model is not part of an attached unit and its unit has a starting strength of 1. That model has a number of wounds remaining equal to the number of Pain tokens you just spent.",
+     "restrictions": "You cannot use this Stratagem if you have 0 Pain tokens, and you cannot target the same <b>HAEMONCULUS</b> model with this <b>Stratagem</b> more than once per battle."
+    },
+    {
+     "id": "000010585003",
+     "name": "SYMPHONY OF SUFFERING",
+     "flavor": "So extreme are the foe's agonies that they spread a shock wave of terror through their comrades.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "DRUKHARI - Covenite Coterie",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a Drukhari unit from your army destroys an enemy unit.",
+     "target": "That <b>DRUKHARI</b> unit.",
+     "effect": "Each enemy unit within 9\" of and visible to your unit must take a Battle-shock test, subtracting 1 from that test if your unit is a Haemonculus Covens unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Exhibition of Slaughter",
+   "stratagems": [
+    {
+     "id": "000011033004",
+     "name": "ACROBATIC DISPLAY",
+     "flavor": "Moving so quickly they seem to blur, the Wyches evade incoming fire with contemptuous elegance.",
+     "cp": 1,
+     "type": "Exhibition of Slaughter Stratagem",
+     "group": "DRUKHARI - Exhibition of Slaughter",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly WYCH CULT unit.",
+     "target": "That <b>WYCH CULT</b> unit.",
+     "effect": "Your unit has 5+ InSv.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011033002",
+     "name": "PLANNED STRIKES",
+     "flavor": "Murderous rehearsals ensure that those who survive can bring down the most resilient of prey in puissant displays.",
+     "cp": 1,
+     "type": "Exhibition of Slaughter Stratagem",
+     "group": "DRUKHARI - Exhibition of Slaughter",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly WYCH CULT unit is selected to fight.",
+     "target": "That <b>WYCH CULT</b> unit.",
+     "effect": "Your unit’s melee attacks have [LETHAL HITS].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011033003",
+     "name": "SCULPTING THE STAGE",
+     "flavor": "Gauche are the gladiators who kill too relentlessly. Preparing the stage with a variety of torments in order to build the tension for a delightful crescendo is the mark of a true artist.",
+     "cp": 1,
+     "type": "Exhibition of Slaughter Stratagem",
+     "group": "DRUKHARI - Exhibition of Slaughter",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly WYCH CULT unit is selected to make an advance/fall-back move.",
+     "target": "That <b>WYCH CULT</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to start an action.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Kabalite Agonysts",
+   "stratagems": [
+    {
+     "id": "000011037004",
+     "name": "KILLERS FROM THE DARK SPIRES",
+     "flavor": "Defensive barriers or camouflage are little protection against those who have honed their talents hunting amongst the twisted and dark spires of their kabal’s territory.",
+     "cp": 1,
+     "type": "Kabalite Agonysts Stratagem",
+     "group": "DRUKHARI - Kabalite Agonysts",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly KABALITE WARRIORS unit is selected to shoot.",
+     "target": "That <b>KABALITE WARRIORS</b> unit.",
+     "effect": "Your unit’s ranged attacks have [IGNORES COVER].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011037002",
+     "name": "PRIORITISED VICTIM",
+     "flavor": "Contracts to annihilate, maim or capture singular victims of rarefied value are eagerly competed for by a kabal’s killers.",
+     "cp": 1,
+     "type": "Kabalite Agonysts Stratagem",
+     "group": "DRUKHARI - Kabalite Agonysts",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly BLADES FOR HIRE/KABAL unit targets a <b>CHARACTER</b> unit.",
+     "target": "That <b>BLADES FOR HIRE/KABAL</b> unit.",
+     "effect": "Your unit’s attacks that target a <b>CHARACTER</b> unit can:<ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011037003",
+     "name": "SHADOWS’ REACH",
+     "flavor": "The capability of militant kabals to project their killing power is rightfully feared, as is the fact that the perpetrators can usually never be found.",
+     "cp": 1,
+     "type": "Kabalite Agonysts Stratagem",
+     "group": "DRUKHARI - Kabalite Agonysts",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly BLADES FOR HIRE/KABAL unit has shot.",
+     "target": "That <b>BLADES FOR HIRE/KABAL</b> unit.",
+     "effect": "Those attacks do not prevent your unit from being hidden.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Kabalite Cartel",
+   "stratagems": [
+    {
+     "id": "000010589007",
+     "name": "DEADLY DECEIVERS",
+     "flavor": "A life lived amidst the shadowed spires of Commorragh teaches many ways to creep up on your enemies, unseen and unsuspected.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010589002",
+     "name": "DOUBLE-CROSS",
+     "flavor": "What better way to eliminate rivals than tricking them into taking the blade meant for your ribs?",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Kabal or Blades for Hire unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly Drukhari unit (excluding Vehicles).",
+     "effect": "Until the end of the phase, each time you would allocate an attack to a model in your <b>KABAL</b> or <b>BLADES FOR HIRE</b> unit, if your <b>DRUKHARI</b> unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your <b>DRUKHARI</b> unit suffers a number of mortal wounds equal to the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010589005",
+     "name": "ENEMIES WITHOUT NUMBER",
+     "flavor": "This Archon’s personal kill list of rivals, nemeses and victims is virtually never-ending.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase, just after you complete a Contract.",
+     "target": "One Archon <b>WARLORD</b> from your army.",
+     "effect": "Select one new Contract (this can be one you have already completed), then select one unit from your opponent’s army that is on the battlefield and matches the ‘Contract’ description in that Contract. Until that Contract is completed, that unit is your Contract unit and the Murderous Agenda Detachment rule applies as normal.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010589006",
+     "name": "MAKING A POINT",
+     "flavor": "Whether seeking to impress a watching Archon, show up rivals or revel in their supremacy, these marksmen fire for spiteful effect.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Kabalite Warriors or Hand of the Archon unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, improve the Ballistic Skill and Armour Penetration characteristics of ranged weapons equipped by models in your unit by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010589004",
+     "name": "TAILORED TOXINS",
+     "flavor": "Specially prepared for their chosen prey, these malignant poisons are the anathema of their targets.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Kabal or Blades for Hire unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets your Contract unit, an unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010589003",
+     "name": "TAKEN ALIVE",
+     "flavor": "Borne away screaming into the shadows, everyone knows these unfortunates face a dreadful fate.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Kabalite Cartel",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Drukhari unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Hit roll. If your Contract unit is destroyed as a result of those attacks, every unit in your opponent’s army must take a Battle-shock test. You cannot gain more than 3 Pain tokens as a result of failed Battle-shock tests caused by this Stratagem.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Kabalite Corsairs",
+   "stratagems": [
+    {
+     "id": "000009434003",
+     "name": "DECKPLATE SWEEPERS",
+     "flavor": "Indiscriminate hails of splinter fire fill chambers and corridors, leaving nowhere to hide in the enclosed space.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Kabalite Corsairs",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One KABAL unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of splinter cannons, splinter rifles and splinter pistols equipped by models in your unit by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009434002",
+     "name": "ELUSIVE DUELLISTS",
+     "flavor": "These warriors delight in the close-quarters blade-duels of boarding actions, weaving around their enemies' blows and cutting them down in droves.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Kabalite Corsairs",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>DRUKHARI</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll and, if your unit has the INcUBI keyword, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009434005",
+     "name": "OPPORTUNISTIC THIEVES",
+     "flavor": "Any undefended source of riches or power is fair game to these fast-moving raiders.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Kabalite Corsairs",
+     "timing": "yourTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your Fight phase.",
+     "target": "One KABAL unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one objective marker you do not control that is visible to your unit. Your unit can make a Normal move of up to D6\", but if it does, every model in that unit must end that move as close as possible to that objective marker.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009434004",
+     "name": "TAKE THEM ALIVE",
+     "flavor": "Aiming to maim rather than slag, and employing psychotropic or paralysing venoms, the Kabalites seek to incapacitate their victims so that they too may be taken as plunder.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Kabalite Corsairs",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after a KABAL unit from your army has shot.",
+     "target": "That <b>KABAL</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of your unit’s attacks this phase (excluding those made with Pistols). That enemy unit must take a Battle-shock test, subtracting 1 from the result if your unit is within 6” of it.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Painbringers",
+   "stratagems": [
+    {
+     "id": "000009451002",
+     "name": "HORRIFYING FORM",
+     "flavor": "The hulking monsters of the Haemonculus Covens are terrifying indeed, cowing enemy warriors with their grotesque and intimidating forms.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Painbringers",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "End of any phase, when an objective marker Secured by your army would be Seized by an enemy unit.",
+     "target": "One HAEMONcULUS COvENS unit from your army within range of that objective marker.",
+     "effect": "Until the end of your next turn, while you have one or more <b>DRUKHARI</b> units within range of that objective marker (excluding Battle-shocked units), that objective marker remains Secured by your army and cannot be Seized by enemy units.",
+     "restrictions": "You can only use this Stratagem once per battle round."
+    },
+    {
+     "id": "000009451004",
+     "name": "MOULDED MUSCULATURE",
+     "flavor": "The muscular fleshcraft monstrosities fielded by the Haemonculi can punch through hatchways and bulkheads to reach their cowering victims.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Painbringers",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One HAEMONcULUS COvENS unit from your army that has not been selected to fight this phase.",
+     "effect": "Select any number of models in your unit. Until the end of the phase, improve the Strength and Armour Penetration characteristics of melee weapons equipped by the selected models by 1, and each time you select targets for attacks made by those models, they must target an enemy unit that is wholly on the opposite side of a Hatchway from them.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009451005",
+     "name": "TERRIFYING AURA",
+     "flavor": "The disturbing nature of these creatures causes weapons to quiver, even in the hands of veteran soldiers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Painbringers",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One HAEMONcULUS COvENS unit from your army that was selected as the target of one or more of the attacking unit's attacks and is within 6\" of the attacking unit.",
+     "effect": "That enemy unit must take a Leadership test, subtracting 1 if it is within 3\" of your unit: if failed, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009451003",
+     "name": "UNFEELING ABOMINATIONS",
+     "flavor": "The creations of the Haemonculi are capable of enduring terrible wounds and continuing to fight.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Painbringers",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One HAEMONcULUS COvENS unit from your army that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if your unit has the GROTESqUES keyword: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": "If your unit has the <b>GROTESQUES</b> keyword, until the end of the phase, it loses the Mindless Killing Machines ability."
+    }
+   ]
+  },
+  {
+   "name": "Realspace Raiders",
+   "stratagems": [
+    {
+     "id": "000010575005",
+     "name": "DARK HARVEST",
+     "flavor": "Wicked sickles and serrated blades hack through writhing flesh as the Drukhari harvest agony and suffering.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "Up to two Wracks units from your army, or one other Drukhari unit from your army.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in each of those units have the [LETHAL HITS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010575006",
+     "name": "EAGER FOR THE KILL",
+     "flavor": "The exhilarating promise of bloodshed goads these warriors into battle with preternatural haste.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your Movement phase.",
+     "target": "Up to two Wyches units from your army, or one other Drukhari unit from your army, that have not been selected to move this phase.",
+     "effect": "Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit (this is not cumulative with the Reavers’ Matchless Swiftness ability).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010575003",
+     "name": "FIGHTING SHADOWS",
+     "flavor": "Even attempting to strike the Drukhari is like trying to lay a blade to smoke, so sly and swift are they.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Drukhari unit from your army (excluding Haemonculus Covens units) that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010575002",
+     "name": "INSENSIBLE TO PAIN",
+     "flavor": "The twisted creations of the haemonculus covens are uncaring of all but the most mortal injuries.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Haemonculus Covens unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010575004",
+     "name": "INSTINCTIVE SPITE",
+     "flavor": "It is hardwired into the Drukhari psyche to prey upon weakened and suffering victims.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Start of your Shooting phase or the start of the Fight phase.",
+     "target": "Up to two Drukhari Battleline units from your army, or one other Drukhari unit from your army.",
+     "effect": "You can spend 1 Pain token. Until the end of the phase, each time a model in each of those units makes an attack that targets an enemy unit that is Below Half-strength, add 1 to the Hit roll. If you spent 1 Pain token, add 1 to the Wound roll as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010575007",
+     "name": "RAID AND FADE",
+     "flavor": "The Drukhari are masters at using hit-and-run tactics, engaging a target with a flurry of shots before quickly manoeuvring into cover or out of sight.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Realspace Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "End of your Shooting phase.",
+     "target": "Up to two Kabalite Warriors units from your army, or one other Drukhari unit from your army (excluding ScouRGES and Aircraft).",
+     "effect": "Each of those units can make a Normal move of up to 6\".",
+     "restrictions": "You cannot select units that are within Engagement Range of one or more enemy units. Until the end of the turn, those units are not eligible to declare a charge."
+    }
+   ]
+  },
+  {
+   "name": "Reaper’s Wager",
+   "stratagems": [
+    {
+     "id": "000009782007",
+     "name": "DANCE MACABRE",
+     "flavor": "The saedath’s victims become unwitting partners in a frantic dance of ghastly slaughter.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Drukhari Infantry or Harlequins Infantry unit from your army that is within 8\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to D6\". If your unit is currently losing the wager, it can make a Normal move of up to 6\" instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009782003",
+     "name": "FATEFUL ROLE",
+     "flavor": "These warriors are so absorbed by their desire to win the wager that they risk death to land their killing blows.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Drukhari or Harlequins unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if that unit is losing the wager: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009782002",
+     "name": "MALICIOUS FRENZY",
+     "flavor": "Jealous competition descends into frenzied carnage as the kill count climbs higher and the intoxicating screams of the dying fill the air.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Drukhari or Harlequins unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Select [LETHAL HITS] or [SUSTAINED HITS 1]. Until the end of the phase, weapons equipped by models in your unit have the selected ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009782004",
+     "name": "MURDERER’S CIRCUS",
+     "flavor": "In bounding leaps and graceful pirouettes, the cavalcade of capricious killers bounds through hails of fire, cackling gleefully as they come.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Drukhari or Harlequins unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009782006",
+     "name": "SCINTILLATING TEMPO",
+     "flavor": "Commorrite or Harlequin, these lithe combatants move with stunning speed, darting in and out of firing lines before their foes can raise their weapons.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.",
+     "target": "That unit.",
+     "effect": "Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009782005",
+     "name": "SHORTEN THE ODDS",
+     "flavor": "Having selected their victims, these killers strive to complete the kill with speed and brutality whilst moving ever closer to winning their macabre wager.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Reaper’s Wager",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Drukhari or Harlequins unit from your army has Advanced.",
+     "target": "That unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ship-killer Cult",
+   "stratagems": [
+    {
+     "id": "000009442002",
+     "name": "HYPERAGILITY",
+     "flavor": "Driven by combat drugs and the elation of their victims'fear and pain, the Wyches weave around their enemies' blades with easy scorn.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Ship-killer Cult",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One WYcH CULT unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll and subtract 1 from the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009442004",
+     "name": "NO OBSTACLE",
+     "flavor": "Scenting their prey's fear sweat, tracking their fluttering heartbeats, the Wyches beardown unerringly on their victims through corridors and chambers.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Ship-killer Cult",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One WYCH CULT unit from your army that opened a Hatchway this turn.",
+     "effect": "Until the end of the phase, your unit can declare a charge that includes one or more targets that are not visible to it, provided each of those units that are not visible to it are wholly on the opposite side of that Hatchway from your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009442005",
+     "name": "PHANTASM GRENADES",
+     "flavor": "These hallucinogenic atomisers spew clouds of nightmare-inducing gasses that leave the foe glassy-eyed and reeling.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "DRUKHARI - Ship-killer Cult",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a WYcH CULT unit from your army ends a Normal move, before any enemy units fire Overwatch.",
+     "target": "That <b>WYCH CULT</b> unit.",
+     "effect": "Select one enemy unit within 9\" of and visible to your unit. That enemy unit must take a Battle-shock test, subtracting 1 from the result: if failed, until the end of the turn, that enemy unit cannot fire Overwatch.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009442003",
+     "name": "TOYING WITH THE PREY",
+     "flavor": "More than simply besting their victims in combat, the Wyches slowly take them apart, one perfectly placed cut and slice at a time, making a terrifying example to shatter enemy morale.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Ship-killer Cult",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a WYcH CULT unit from your army has fought.",
+     "target": "That <b>WYCH CULT</b> unit.",
+     "effect": "If your unit destroyed one or more enemy models this phase, select one of those enemy models. Until the end of your opponent’s next turn, subtract 1 from the Objective Control characteristic of models in that enemy model's unit (to a minimum of l).",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Skysplinter Assault",
+   "stratagems": [
+    {
+     "id": "000010577007",
+     "name": "NIGHT SHIELD",
+     "flavor": "These powerful Drukhari devices occlude their raiding vehicles from physical sight, targeting sensors, and even psychic senses.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Drukhari Vehicle unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010577004",
+     "name": "POUNCE ON THE PREY",
+     "flavor": "Incredible alien agility and a delight in taking wild risks help these warriors to leap acrobatically from their skimming transports directly into battle.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Drukhari Infantry unit from your army disembarks from a Transport that made a Normal move this phase.",
+     "target": "That <b>INFANTRY</b> unit.",
+     "effect": "Your unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010577005",
+     "name": "SKYBORNE ANNIHILATION",
+     "flavor": "These warriors are well versed in raining suppressing fire on the foe even as they close with them from on high, shredding defences and leaving the survivors easy prey for the raid.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Drukhari unit from your army that has not been selected to shoot this phase and that disembarked from a Transport this turn.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability, or the [SUSTAINED HITS 2] ability if your unit is a Kabalite Warriors or Hand of the Archon unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010577006",
+     "name": "SWOOPING MOCKERY",
+     "flavor": "The crew of this skimmer delight in evading and taunting their enemies with mocking ease.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Drukhari Transport from your army that is within 8\" of that enemy unit.",
+     "effect": "Your <b>TRANSPORT</b> can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010577002",
+     "name": "VICIOUS BLADES",
+     "flavor": "Wielding a horrifying array of hooked boarding blades, barbed lariats and other specialised tools of agony, these warriors hack and slash at their foes even as their transport skims low overhead.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a Drukhari Transport from your army has selected its targets.",
+     "target": "That <b>TRANSPORT</b>.",
+     "effect": "After your <b>TRANSPORT</b> has fought, select one enemy unit that was the target of one or more of those attacks and roll one D6 for each model embarked within your <b>TRANSPORT</b>, adding 1 to the result if that embarked model is a Wracks model: for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+     "restrictions": ""
+    },
+    {
+     "id": "000010577003",
+     "name": "WRAITHLIKE RETREAT",
+     "flavor": "Employing smoke grenades, paralysing mists or simple cunning and agility, these warriors slip away like spectres.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Skysplinter Assault",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of the Fight phase.",
+     "target": "One DRUKHARI INFANTRY unit from your army that fought this phase.",
+     "effect": "Your unit can make a Normal or Fall Back move, but unless it is a WYCHES unit, it must end that move wholly within 3\" horizontally and 5\" vertically of a friendly DRUKHARI TRANSPORT and must embark within that <b>TRANSPORT</b> at the end of that move (otherwise, it cannot make that move). Your unit can embark within that <b>TRANSPORT</b> in a turn it disembarked from that <b>TRANSPORT</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Space Lane Raiders",
+   "stratagems": [
+    {
+     "id": "000009426003",
+     "name": "CREW-THIEVES",
+     "flavor": "The fast-acting incapacitation toxins on the blades of these Wracks allow them to lay low the defenders, before dragging them away, alive but powerless, to a far more horrible fate than death.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Space Lane Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One WRAcKS unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [ANTI-INFANTRY 3+] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009426002",
+     "name": "SHIPBOARD SHADES",
+     "flavor": "Amidst the strobing lumens and gouting steam of voidship combat, the Drukhari flicker and flit like malevolent, half-seen shadows.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Space Lane Raiders",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>DRUKHARI</b> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009426005",
+     "name": "VETERAN PIRATES",
+     "flavor": "No strangers to shipboard warfare, these warriors are skilled in loosing volleys then vanishing swiftly back behind corners and bulkheads to avoid reprisals.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Space Lane Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after a KABALITE WARRIORS unit from your army has shot.",
+     "target": "That <b>KABALITE WARRIORS</b> unit.",
+     "effect": "Your unit can make a Normal move of up to 3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009426004",
+     "name": "VOIDSHIP GLADIATORS",
+     "flavor": "Treating the vessel they have boarded as just another arena to perform in, these Wyches turn every iota of their skill and agility to the task.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Space Lane Raiders",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One WYcHES unit from your army that has not been selected to move this phase.",
+     "effect": "Roll one D6: on a 2+, until the end of the turn, enemy units cannot fire Overwatch at your unit.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Spectacle of Spite",
+   "stratagems": [
+    {
+     "id": "000010581006",
+     "name": "A CHALLENGE MET",
+     "flavor": "The foe's advance is not something to be wary of but rather an opportunity to be seized.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a fall-back move.",
+     "target": "One friendly unengaged WYCH CULT unit that is within 6\" of that enemy unit.",
+     "effect": "Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a <b>fall-back move</b> this phase and are within the maximum distance.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010581007",
+     "name": "ACROBATIC DISPLAY",
+     "flavor": "Moving so quickly they seem to blur, the Wyches evade incoming fire with contemptuous elegance.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 5+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010581002",
+     "name": "BERSERK FUGUE",
+     "flavor": "The cult's gladiators enter a killing trance when combat is joined, allowing them to fight on through the most grievous hurts with undimmed ferocity.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Wych Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010581003",
+     "name": "DEADLY DEBUT",
+     "flavor": "Imitating Lelith Hesperax, these warriors begin their gladiatorial bout with an opening so spectacularly violent that none can fail to be impressed.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One DRUKHARI unit from your army that made a Charge move this turn and has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LETHAL HITS] ability. If your unit is a Wyches unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1 as well.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010581004",
+     "name": "FEIGNED WEAKNESS",
+     "flavor": "Employing a common ruse from the arenas, the Drukhari appear to cower, wounded and exhausted, before surging back at their overconfident opponents with blades and fangs bared.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a Drukhari unit from your army Falls Back.",
+     "target": "That <b>DRUKHARI</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010581005",
+     "name": "PRETERNATURAL AGILITY",
+     "flavor": "Bounding and weaving, the Wyches cross the battlefield with unmatched acrobatic agility.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "DRUKHARI - Spectacle of Spite",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Start of your Movement or Charge phase.",
+     "target": "One Wych Cult unit from your army.",
+     "effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, you can ignore any or all modifiers to its Move characteristic and to Advance and Charge rolls made for it and, until the end of the turn, each time a model in your unit makes such a move, it can move horizontally through models (when doing so, such a model can move within Engagement Range of such models but cannot end a Normal or Advance move within Engagement Range of them).",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Tools of Torment",
+   "stratagems": [
+    {
+     "id": "000011041003",
+     "name": "DIVIDENDS OF AGONY",
+     "flavor": "Sharing is typically anathema to the self‑centred Drukhari, except where horror can be fruitfully reinvested in those marked for later harvest.",
+     "cp": 1,
+     "type": "Tools of Torment Stratagem",
+     "group": "DRUKHARI - Tools of Torment",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly HAEMONCULUS COVENS unit destroys an enemy unit.",
+     "target": "That <b>HAEMONCULUS COVENS</b> unit.",
+     "effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011041002",
+     "name": "SALTING THE WOUND",
+     "flavor": "Confusion, terror, and panic are triggers for a Haemonculus’ Engines of Pain, which stimulate them to drive their evil augmentations even deeper into the foe.",
+     "cp": 1,
+     "type": "Tools of Torment Stratagem",
+     "group": "DRUKHARI - Tools of Torment",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when a friendly CRONOS/TALOS unit is selected to fight.",
+     "target": "That <b>CRONOS/TALOS</b> unit.",
+     "effect": "Your unit’s attacks that target a battle-shocked unit have [DEVASTATING WOUNDS].",
+     "restrictions": ""
+    },
+    {
+     "id": "000011041004",
+     "name": "URGENT METAMORPHOSIS",
+     "flavor": "The unhurried menace exuded by Covenites as they extricate themselves from gore‑slick foes can metamorphose in an instant back to pain‑hungry savagery.",
+     "cp": 1,
+     "type": "Tools of Torment Stratagem",
+     "group": "DRUKHARI - Tools of Torment",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly HAEMONCULUS COVENS unit is selected to make a fall-back move.",
+     "target": "That <b>HAEMONCULUS COVENS</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}
