@@ -1,0 +1,676 @@
+{
+ "faction": "Imperial Knights",
+ "slug": "imperial-knights",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Dominus Foebreakers",
+   "stratagems": [
+    {
+     "id": "000011005004",
+     "name": "FIRE SHOCKED",
+     "flavor": "So thunderous is the fire of a Dominus‑class Knight that even those who survive its salvoes are often reduced to shattered remnants cowering and praying for their lives.",
+     "cp": 1,
+     "type": "Dominus Foebreakers Stratagem",
+     "group": "IMPERIAL KNIGHTS - Dominus Foebreakers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit has shot.",
+     "target": "That <b>IMPERIAL KNIGHTS DOMINUS</b> unit.",
+     "effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011005003",
+     "name": "FOEBREAKER FIRESTORM",
+     "flavor": "It takes a skilled noble and a steady machine spirit to unleash such weaponry at point‑blank range into closing enemy threats.",
+     "cp": 1,
+     "type": "Dominus Foebreakers Stratagem",
+     "group": "IMPERIAL KNIGHTS - Dominus Foebreakers",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly engaged IMPERIAL KNIGHTS DOMINUS unit is selected to shoot.",
+     "target": "That <b>IMPERIAL KNIGHTS DOMINUS</b> unit.",
+     "effect": "Your unit’s [BLAST] ranged attacks:<ul><li>Do not have <b>[BLAST]</b>.</li><li>Have +1 <b>A</b>.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000011005002",
+     "name": "GROUND-SHAKING STRIDES",
+     "flavor": "Making the most of their Knight‑suit’s twinned reactor cores, the pilot pushes its motivator‑units to their limits to gain a burst of speed.",
+     "cp": 1,
+     "type": "Dominus Foebreakers Stratagem",
+     "group": "IMPERIAL KNIGHTS - Dominus Foebreakers",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit is selected to move.",
+     "target": "That <b>IMPERIAL KNIGHTS DOMINUS</b> unit.",
+     "effect": "Your unit has +2\" <b>M</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Freeblade Company",
+   "stratagems": [
+    {
+     "id": "000010756007",
+     "name": "FLANKING MANOEUVRES",
+     "flavor": "Eager to earn glory, Knight Armigers focus on swiftly redeploying mid‑battle to flank the foe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Armiger unit from your army that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010756004",
+     "name": "FULL TILT",
+     "flavor": "With the enemy before them, their Knight’s machine spirit snarling, and the rush of battle coursing through their veins, this scion pours power into their motive actuators and thunders forward.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Imperial Knights unit from your army.",
+     "effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an Armiger or Destrier unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010756002",
+     "name": "NOBLE SACRIFICE",
+     "flavor": "Sensing their end drawing close, the scion overloads their Knight’s plasma core to take the enemy with them.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase.",
+     "target": "One Imperial Knights unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
+     "effect": "Your unit’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 4+, adding 1 to the result if it is an Armiger unit, instead of only a 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010756005",
+     "name": "POINT-BLANK BARRAGE",
+     "flavor": "Few can withstand the point‑blank fury of a Knight.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, when making ranged attacks with Blast weapons, models in your unit can target enemy units within Engagement Range of your unit (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, until the end of the phase, your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 mortal wound after all of its attacks have been resolved.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010756003",
+     "name": "STRENGTH FROM EXILE",
+     "flavor": "Well used to a life without allies or fire support, Freeblades operate more effectively alone.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other friendly units within 9\" of your unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010756006",
+     "name": "SURVIVOR OF STRIFE",
+     "flavor": "The fires of war have steeled this Freeblade’s resolve.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Freeblade Company",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Gate Warden Lance",
+   "stratagems": [
+    {
+     "id": "000010498002",
+     "name": "DRIVE THEM OUT!",
+     "flavor": "Drawing upon their indignant fury at a repugnant incursion into their realm, Nobles pilot their Knight suits in an aggressive purgation of the breach.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010498007",
+     "name": "FORTRESS OF INTIMIDATION",
+     "flavor": "Rising like towering keeps armed with threatening weapons and inscribed with heraldry proclaiming bloody victories in countless campaigns, Imperial Knights are daunting prospects to engage.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Start of your opponent’s Charge phase.",
+     "target": "One Imperial Knights Titanic unit from your army that is on your defensive line.",
+     "effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010498003",
+     "name": "LANCEBREAKER",
+     "flavor": "With a command, experienced Nobles can lock huge actuators into position, bring reserve power cells into wakefulness and shunt extra shielding into place to make their Knightly steed a bastion of defiance.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks and is on your defensive line.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the Wound roll",
+     "restrictions": ""
+    },
+    {
+     "id": "000010498005",
+     "name": "MARSHAL THE DEFENCE",
+     "flavor": "When the cry goes up to redress their defensive positions - to shut down incursions or leave assaulting enemies flat-footed and vulnerable - the Nobles pour power into their Knights’ servos.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "Up to two Imperial Knights units from your army that have not been selected to move this phase.",
+     "effect": "Until the end of the phase, add 3\" to the Move characteristic of models in your units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010498004",
+     "name": "STEADFAST SUPERIORITY",
+     "flavor": "Once tasked with preserving a war zone’s sanctity, a Knight will fight with unbowed destructive ferocity, unyielding in their anger while foes remain.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Imperial Knights unit from your army that is within Engagement Range of one or more enemy units, that is on your defensive line and that has not already been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010498006",
+     "name": "TITANIC BOMBARDMENT",
+     "flavor": "Like an imperious artillery captain atop their gatehouse, the Noble directs a deluge of apocalyptic firepower into the enemy's seething tides.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Gate Warden Lance",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Imperial Knights Titanic unit from your army that Remained Stationary this turn, that is on your defensive line and that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 2] ability.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Questor Forgepact",
+   "stratagems": [
+    {
+     "id": "000009762004",
+     "name": "IN THE SHADOW OF GIANTS",
+     "flavor": "With the enemy distracted by battling the mighty Knights, the servants of the Omnissiah are free to complete crucial missions unimpeded.",
+     "cp": 1,
+     "type": "Questor Forgepact Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questor Forgepact",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make an advance/fall-back move.",
+     "target": "That <b>ADEPTUS MECHANICUS</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to start an action.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009762002",
+     "name": "OMNISSIAH’S GRACE",
+     "flavor": "So resolute is their faith that the Machine God’s worshippers brave storms of killing fire, trusting in the Omnissiah to shield them from harm.",
+     "cp": 1,
+     "type": "Questor Forgepact Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questor Forgepact",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly IMPERIAL KNIGHTS unit suffers a mortal wound.",
+     "target": "That <b>IMPERIAL KNIGHTS</b> unit.",
+     "effect": "Your unit has Feel No Pain 5+ against mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009762003",
+     "name": "VENGEANCE OF THE MACHINE CULT",
+     "flavor": "Those who dare to fell the Machine God’s creations find themselves subject to the vengeance of the Adeptus Mechanicus.",
+     "cp": 1,
+     "type": "Questor Forgepact Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questor Forgepact",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit.",
+     "target": "One friendly ADEPTUS MECHANICUS unit.",
+     "effect": "That enemy unit is marked until the end of the battle:<ul><li>While a unit is marked, friendly <b>ADEPTUS MECHANICUS</b> units’ attacks that target that unit can re-roll wound rolls.</li></ul>",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Questoris Companions",
+   "stratagems": [
+    {
+     "id": "000010503002",
+     "name": "COURAGEOUS STAND",
+     "flavor": "When the night is long and the unworthy claw at one's shield, it is chivalry and duty that buoy the soul and bolster failing strength.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Imperial Knights Titanic unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010503007",
+     "name": "DRIVEN BY THE PAST",
+     "flavor": "To the worthiest Noble, the whispers that reach their mind from a Throne Mechanicum appear as a tapestry of virtues, standards they strive to meet with wholehearted alacrity.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One Imperial Knights Titanic unit from your army.",
+     "effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010503005",
+     "name": "HERO’S TREAD",
+     "flavor": "It is said that unalloyed heroism can purge the foulest dishonour, that the very footsteps of those of noblest purity are enough to sanctify their path.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "End of your Command phase.",
+     "target": "One Imperial Knights Titanic model from your army that is within range of an objective marker you control.",
+     "effect": "Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010503004",
+     "name": "MOMENT OF GLORY",
+     "flavor": "Veteran pilots waste no more time exalting their victory than the Code Chivalric demands before powering back into the fray with the long strides of the selflessly determined warrior Noble.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just before an Imperial Knights Titanic unit from your army Consolidates.",
+     "target": "That <b>IMPERIAL KNIGHTS TITANIC</b> unit.",
+     "effect": "Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within Engagement Range of one or more enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010503003",
+     "name": "TITANIC DUEL",
+     "flavor": "The greatest Knightly champions suffer no dishonourable rival to insult them for long with their existence.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Imperial Knights Titanic model from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time your model makes an attack that targets a <b>MONSTER</b>, <b>TITANIC</b> or <b>WALKER</b> unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010503006",
+     "name": "UNSTOPPABLE WARRIOR",
+     "flavor": "Death is a distant priority when heroism's favour awaits. A breath to seize a new perspective, a new angle at which to tilt towards the foe, permits only a brief reprieve for the enemy of a true warrior.",
+     "cp": 2,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Questoris Companions",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an Imperial Knights Titanic unit from your army Falls Back.",
+     "target": "That <b>IMPERIAL KNIGHTS TITANIC</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Spearhead-At-Arms",
+   "stratagems": [
+    {
+     "id": "000010507003",
+     "name": "EXEMPLAR’S WISDOM",
+     "flavor": "With a fusillade upon their chosen enemy, the Bondsmen's mentor lectures their loyal servants on the application offeree to the foe's weak points.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Imperial Knights Titanic model from your army has shot.",
+     "target": "That <b>IMPERIAL KNIGHTS TITANIC</b> model, and one or more friendly Armiger models affected by that model’s Bondsman ability.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time one of your <b>ARMIGER</b> models makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010507006",
+     "name": "LET DUTY BE YOUR SHIELD",
+     "flavor": "Heeding the teachings of their Noble master, a Bondsman is reminded that only by enduring can they hope to discharge their sworn obligations.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Armiger unit from your army that was selected as the target of one or more of the attacking units attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010507004",
+     "name": "MANTLE OF THE MENTOR",
+     "flavor": "With a rapid volley of covering fire from a Noble liege, Bondsmen employ hit-and-run tactics at high speed.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly <b>ARMIGER</b> models affected by that model’s Bondsman ability.",
+     "effect": "Until the end of the phase, your <b>ARMIGER</b> models are eligible to shoot in a turn in which they Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010507007",
+     "name": "SQUIRES OFTHE HUNT",
+     "flavor": "At a ritualised signal, Bondsmen encircle the foe to cut off escape, prowling onto unexpected attack routes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly <b>ARMIGER</b> models affected by that model’s Bondsman ability.",
+     "effect": "For each of your <b>ARMIGER</b> models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that <b>ARMIGER</b> model from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010507005",
+     "name": "THIN THEIR RANKS",
+     "flavor": "A stentorian firing solution floods their Helms Mechanicum, and eager young Nobles shred their master's foes in a blizzard of fury.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly <b>ARMIGER</b> models affected by that model’s Bondsman ability.",
+     "effect": "Until the end of the phase, ranged weapons equipped by your <b>ARMIGER</b> models have the [RAPID FIRE 1] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010507002",
+     "name": "VIRTUE OF COURAGE",
+     "flavor": "A Knight must have the courage to face the greatest horrors of the galaxy, with duty focusing their blows.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Spearhead-At-Arms",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Start of the Fight phase.",
+     "target": "One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly <b>ARMIGER</b> models affected by that model’s Bondsman ability.",
+     "effect": "Select one enemy unit. Until the end of the phase, each time one of your <b>ARMIGER</b> models makes an attack that targets that enemy unit, add 1 to the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Throne-Bonded Outriders",
+   "stratagems": [
+    {
+     "id": "000011009003",
+     "name": "HELM CONDITIONING",
+     "flavor": "Some longer‑serving bondsmen become so conditioned to efficient obedience by their Helm Mechanicum that they can be issued neural commands from ever‑greater distances.",
+     "cp": 1,
+     "type": "Throne-Bonded Outriders Stratagem",
+     "group": "IMPERIAL KNIGHTS - Throne-Bonded Outriders",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase, when a friendly IMPERIAL KNIGHTS unit uses a Bondsman ability.",
+     "target": "That <b>IMPERIAL KNIGHTS</b> unit.",
+     "effect": "When selecting an ARMIGER model for that <b>Bondsman</b> ability, you can select one within 18\" of your unit (excluding models already affected by a <b>Bondsman</b> ability).",
+     "restrictions": ""
+    },
+    {
+     "id": "000011009004",
+     "name": "HONOURED TO SERVE",
+     "flavor": "Determined to prove worthy of a place in battle alongside their supposed betters, bondsmen jump to obey every command issued by their rulers.",
+     "cp": 1,
+     "type": "Throne-Bonded Outriders Stratagem",
+     "group": "IMPERIAL KNIGHTS - Throne-Bonded Outriders",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly ARMIGER unit has shot.",
+     "target": "That <b>ARMIGER</b> unit.",
+     "effect": "Those attacks do not prevent your unit from being eligible to start an action.",
+     "restrictions": ""
+    },
+    {
+     "id": "000011009002",
+     "name": "NEURAL LASH",
+     "flavor": "Noble pilots have little time for panicked or despairing bondsmen, and think nothing of enforcing stoic obedience by way of stinging neural compulsion.",
+     "cp": 1,
+     "type": "Throne-Bonded Outriders Stratagem",
+     "group": "IMPERIAL KNIGHTS - Throne-Bonded Outriders",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Command phase.",
+     "target": "One friendly IMPERIAL KNIGHTS TITANIC unit.",
+     "effect": "Select one friendly battle-shocked ARMIGER unit within 12\" of your unit. That <b>ARMIGER</b> unit is no longer <b>battle-shocked</b>.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Valourstrike Lance",
+   "stratagems": [
+    {
+     "id": "000010494004",
+     "name": "FULL TILT",
+     "flavor": "With their fellows' oaths ringing through the vox-net and the rush of battle coursing through their veins, Noble pilots pour power into their steeds' motive actuators and thunder onwards.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to move this phase.",
+     "effect": "Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010494007",
+     "name": "ROTATE ION SHIELDS",
+     "flavor": "Veteran Knight pilots can swiftly re-angle their ion shields and manipulate their energies to deflect incoming firepower.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010494002",
+     "name": "RUN THEM THROUGH!",
+     "flavor": "With deafening challenges blaring from their emitters, honour-bound comrades slam into their foes, where the Nobles' martial prowess and their Knight suits’ overwhelming power are wedded to overcome the most monstrous resilience.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010494006",
+     "name": "TACTICAL FOIL",
+     "flavor": "The neural bond through their Throne Mechanicum enables seasoned pilots to accomplish swift counter-monoeuvres seemingly impossible for such towering war engines.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Imperial Knights model from your army that is within 8\" of that unit.",
+     "effect": "Your model can make a Normal move of up to D6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010494003",
+     "name": "THUNDERSTOMP",
+     "flavor": "The Noble brings their Knight suit’s weight down with the force of an industrial piledriver, trampling their honourless foes beneath their iron tread.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Imperial Knights model from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010494005",
+     "name": "VOW OF RETRIBUTION",
+     "flavor": "With the swearing of cooperative pacts, Knightly companions vow to visit annihilation on their enemies in a searing barrage of retributive firepower.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL KNIGHTS - Valourstrike Lance",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Imperial Knights unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by your models have the [LETHAL HITS] ability.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}
