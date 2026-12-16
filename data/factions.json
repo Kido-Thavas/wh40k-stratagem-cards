@@ -5,9 +5,43 @@
     "slug": "core",
     "name": "Core",
     "group": "Core",
-    "stratagems_expected": 11,
-    "status": "cards-done",
-    "detachments": []
+    "stratagems_expected": 47,
+    "status": "partial (Core only; Boarding Actions, Challenger, etc. todo)",
+    "detachments": [
+      {
+        "slug": "core",
+        "name": "Core",
+        "stratagems": 10,
+        "status": "cards-done"
+      },
+      {
+        "slug": "boarding-actions",
+        "name": "Boarding Actions",
+        "stratagems": 5,
+        "status": "todo"
+      },
+      {
+        "slug": "challenger",
+        "name": "Challenger",
+        "stratagems": 9,
+        "status": "todo"
+      },
+      {
+        "slug": "core-abilities",
+        "name": "Core Abilities",
+        "stratagems": 22,
+        "status": "todo"
+      },
+      {
+        "slug": "mission-pack",
+        "name": "Mission Pack",
+        "stratagems": 1,
+        "status": "todo"
+      }
+    ],
+    "detachments_expected": 5,
+    "wahapedia_name": "Core",
+    "color": "#555555"
   },
   "factions": [
     {
@@ -15,9 +49,66 @@
       "name": "Adepta Sororitas",
       "group": "Imperium",
       "stratagems_expected": 44,
-      "detachments_expected": 10,
+      "detachments_expected": 9,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "army-of-faith",
+          "name": "Army of Faith",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "bringers-of-flame",
+          "name": "Bringers of Flame",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "champions-of-faith",
+          "name": "Champions of Faith",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "chorus-of-condemnation",
+          "name": "Chorus of Condemnation",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "hallowed-martyrs",
+          "name": "Hallowed Martyrs",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "penitent-host",
+          "name": "Penitent Host",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "penitents-and-pilgrims",
+          "name": "Penitents and Pilgrims",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "pious-protectors",
+          "name": "Pious Protectors",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "sacred-champions",
+          "name": "Sacred Champions",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Adepta Sororitas",
+      "color": "#8a1c28"
     },
     {
       "slug": "adeptus-custodes",
@@ -26,7 +117,100 @@
       "stratagems_expected": 49,
       "detachments_expected": 15,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "aquilan-shield",
+          "name": "Aquilan Shield",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "auric-champions",
+          "name": "Auric Champions",
+          "stratagems": 2,
+          "status": "todo"
+        },
+        {
+          "slug": "black-ship-guardians",
+          "name": "Black Ship Guardians",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "dread-host",
+          "name": "Dread Host",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "emissaries-imperatus",
+          "name": "Emissaries Imperatus",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "emperors-chosen",
+          "name": "Emperor’s Chosen",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "grav-assault-force",
+          "name": "Grav-Assault Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "guardians-of-the-throne",
+          "name": "Guardians of the Throne",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "honoured-companions",
+          "name": "Honoured Companions",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "lions-of-the-emperor",
+          "name": "Lions of the Emperor",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "might-of-the-moritoi",
+          "name": "Might of the Moritoi",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "null-maiden-vigil",
+          "name": "Null Maiden Vigil",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "shadowkeepers",
+          "name": "Shadowkeepers",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "solar-watch",
+          "name": "Solar Watch",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "voyagers-in-darkness",
+          "name": "Voyagers in Darkness",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Adeptus Custodes",
+      "color": "#a38239"
     },
     {
       "slug": "adeptus-mechanicus",
@@ -35,7 +219,88 @@
       "stratagems_expected": 63,
       "detachments_expected": 13,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "cohort-acquisitus",
+          "name": "Cohort Acquisitus",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "cohort-cybernetica",
+          "name": "Cohort Cybernetica",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "data-psalm-conclave",
+          "name": "Data-Psalm Conclave",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "electromartyrs",
+          "name": "Electromartyrs",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "eradication-cohort",
+          "name": "Eradication Cohort",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "explorator-maniple",
+          "name": "Explorator Maniple",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "haloscreed-battle-clade",
+          "name": "Haloscreed Battle Clade",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "lords-of-the-forge",
+          "name": "Lords of the Forge",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "luminen-auto-choir",
+          "name": "Luminen Auto-choir",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "machine-cult",
+          "name": "Machine Cult",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "rad-zone-corps",
+          "name": "Rad-Zone Corps",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "response-clade",
+          "name": "Response Clade",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "skitarii-hunter-cohort",
+          "name": "Skitarii Hunter Cohort",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Adeptus Mechanicus",
+      "color": "#801c25"
     },
     {
       "slug": "astra-militarum",
@@ -44,7 +309,88 @@
       "stratagems_expected": 65,
       "detachments_expected": 13,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "abhuman-auxiliaries",
+          "name": "Abhuman Auxiliaries",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "armoured-infantry",
+          "name": "Armoured Infantry",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "bridgehead-strike",
+          "name": "Bridgehead Strike",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "combined-arms",
+          "name": "Combined Arms",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "designation-force",
+          "name": "Designation Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "embarked-regiment",
+          "name": "Embarked Regiment",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "grizzled-company",
+          "name": "Grizzled Company",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hammer-of-the-emperor",
+          "name": "Hammer of the Emperor",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "mechanised-assault",
+          "name": "Mechanised Assault",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "recon-element",
+          "name": "Recon Element",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "siege-regiment",
+          "name": "Siege Regiment",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "steel-hammer",
+          "name": "Steel Hammer",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "tempestus-boarding-regiment",
+          "name": "Tempestus Boarding Regiment",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Astra Militarum",
+      "color": "#5d6c3a"
     },
     {
       "slug": "grey-knights",
@@ -53,7 +399,76 @@
       "stratagems_expected": 53,
       "detachments_expected": 11,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "argent-assault",
+          "name": "Argent Assault",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "augurium-task-force",
+          "name": "Augurium Task Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "baneslayer-strike",
+          "name": "Baneslayer Strike",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "banishers",
+          "name": "Banishers",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "brotherhood-strike",
+          "name": "Brotherhood Strike",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "fires-of-purgation",
+          "name": "Fires of Purgation",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "hallowed-conclave",
+          "name": "Hallowed Conclave",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "immaterial-interdiction",
+          "name": "Immaterial Interdiction",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "sanctic-spearhead",
+          "name": "Sanctic Spearhead",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "void-purge-force",
+          "name": "Void Purge Force",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "warpbane-task-force",
+          "name": "Warpbane Task Force",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Grey Knights",
+      "color": "#4a5c6e"
     },
     {
       "slug": "agents-of-the-imperium",
@@ -62,7 +477,52 @@
       "stratagems_expected": 38,
       "detachments_expected": 7,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "imperialis-fleet",
+          "name": "Imperialis Fleet",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "interdiction-team",
+          "name": "Interdiction Team",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "ordo-hereticus-purgation-force",
+          "name": "Ordo Hereticus Purgation Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "ordo-malleus-daemon-hunters",
+          "name": "Ordo Malleus Daemon Hunters",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "ordo-xenos-alien-hunters",
+          "name": "Ordo Xenos Alien Hunters",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "veiled-blade-elimination-force",
+          "name": "Veiled Blade Elimination Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "voidships-company",
+          "name": "Voidship’s Company",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Imperial Agents",
+      "color": "#3b4859"
     },
     {
       "slug": "imperial-knights",
@@ -71,7 +531,58 @@
       "stratagems_expected": 39,
       "detachments_expected": 8,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "dominus-foebreakers",
+          "name": "Dominus Foebreakers",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "freeblade-company",
+          "name": "Freeblade Company",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "gate-warden-lance",
+          "name": "Gate Warden Lance",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "questor-forgepact",
+          "name": "Questor Forgepact",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "questoris-companions",
+          "name": "Questoris Companions",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "spearhead-at-arms",
+          "name": "Spearhead-At-Arms",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "throne-bonded-outriders",
+          "name": "Throne-Bonded Outriders",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "valourstrike-lance",
+          "name": "Valourstrike Lance",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Imperial Knights",
+      "color": "#336b9a"
     },
     {
       "slug": "space-marines",
@@ -80,16 +591,334 @@
       "stratagems_expected": 158,
       "detachments_expected": 39,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "angelic-inheritors",
+          "name": "Angelic Inheritors",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "assault-brethren",
+          "name": "Assault Brethren",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "black-spear-task-force",
+          "name": "Black Spear Task Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "blade-of-ultramar",
+          "name": "Blade of Ultramar",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "boarding-strike",
+          "name": "Boarding Strike",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "ceramite-sentinels",
+          "name": "Ceramite Sentinels",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "champions-of-fenris",
+          "name": "Champions of Fenris",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "darkflight-pursuit",
+          "name": "Darkflight Pursuit",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "deathwatch-support",
+          "name": "Deathwatch Support",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "devastator-brethren",
+          "name": "Devastator Brethren",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "encarmine-speartip",
+          "name": "Encarmine Speartip",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "fist-of-the-god-emperor",
+          "name": "Fist of the God-Emperor",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "forgefathers-seekers",
+          "name": "Forgefather’s Seekers",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "gauntlet-task-force",
+          "name": "Gauntlet Task Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "gladius-task-force",
+          "name": "Gladius Task Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "gravis-linebreaker-force",
+          "name": "Gravis Linebreaker Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "gravis-siege-force",
+          "name": "Gravis Siege Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "inner-circle-task-force",
+          "name": "Inner Circle Task Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "ironclad-champions",
+          "name": "Ironclad Champions",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "ironstorm-spearhead",
+          "name": "Ironstorm Spearhead",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "marshals-household",
+          "name": "Marshal’s Household",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "medusas-wrath",
+          "name": "Medusa's Wrath",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "phobos-shadow-force",
+          "name": "Phobos Shadow Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "phobos-shock-force",
+          "name": "Phobos Shock Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "pilum-strike-team",
+          "name": "Pilum Strike Team",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "saga-of-the-beastslayer",
+          "name": "Saga of the Beastslayer",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "saga-of-the-great-wolf",
+          "name": "Saga of the Great Wolf",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "shadowmark-talon",
+          "name": "Shadowmark Talon",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "shield-of-the-void",
+          "name": "Shield of the Void",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "spearpoint-task-force",
+          "name": "Spearpoint Task Force",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "stormlance-task-force",
+          "name": "Stormlance Task Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "tactical-brethren",
+          "name": "Tactical Brethren",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "tacticus-attack-force",
+          "name": "Tacticus Attack Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "tacticus-firestorm-force",
+          "name": "Tacticus Firestorm Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "terminator-assault",
+          "name": "Terminator Assault",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "terminator-storm-force",
+          "name": "Terminator Storm Force",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "vow-sworn-crusaders",
+          "name": "Vow-sworn Crusaders",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "wrath-of-the-doomed",
+          "name": "Wrath of the Doomed",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "wrath-of-the-rock",
+          "name": "Wrath of the Rock",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Space Marines",
+      "color": "#2f6198"
     },
     {
       "slug": "chaos-daemons",
       "name": "Chaos Daemons",
       "group": "Chaos",
       "stratagems_expected": 66,
-      "detachments_expected": 14,
+      "detachments_expected": 13,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "blood-legion",
+          "name": "Blood Legion",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "cavalcade-of-chaos",
+          "name": "Cavalcade of Chaos",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "daemonic-incursion",
+          "name": "Daemonic Incursion",
+          "stratagems": 10,
+          "status": "todo"
+        },
+        {
+          "slug": "dread-carnival",
+          "name": "Dread Carnival",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "infernal-onslaught",
+          "name": "Infernal Onslaught",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "legion-of-excess",
+          "name": "Legion of Excess",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "lords-of-the-warp",
+          "name": "Lords of the Warp",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "pandaemoniac-inferno",
+          "name": "Pandaemoniac Inferno",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "plague-legion",
+          "name": "Plague Legion",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "rotten-and-rusted",
+          "name": "Rotten and Rusted",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "scintillating-legion",
+          "name": "Scintillating Legion",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "shadow-legion",
+          "name": "Shadow Legion",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "warptide",
+          "name": "Warptide",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Chaos Daemons",
+      "color": "#5c276b"
     },
     {
       "slug": "chaos-knights",
@@ -98,7 +927,58 @@
       "stratagems_expected": 39,
       "detachments_expected": 8,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "bastions-of-tyranny",
+          "name": "Bastions of Tyranny",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "helhunt-lance",
+          "name": "Helhunt Lance",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "houndpack-lance",
+          "name": "Houndpack Lance",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hunting-warpack",
+          "name": "Hunting Warpack",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "iconoclast-fiefdom",
+          "name": "Iconoclast Fiefdom",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "infernal-lance",
+          "name": "Infernal Lance",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "lords-of-dread",
+          "name": "Lords of Dread",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "traitoris-lance",
+          "name": "Traitoris Lance",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Chaos Knights",
+      "color": "#69252b"
     },
     {
       "slug": "chaos-space-marines",
@@ -107,16 +987,214 @@
       "stratagems_expected": 105,
       "detachments_expected": 20,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "cabal-of-chaos",
+          "name": "Cabal of Chaos",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "champions-of-chaos",
+          "name": "Champions of Chaos",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "chaos-cult",
+          "name": "Chaos Cult",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "creations-of-bile",
+          "name": "Creations of Bile",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "cult-of-the-arkifane",
+          "name": "Cult of the Arkifane",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "deceptors",
+          "name": "Deceptors",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "devotees-of-destruction",
+          "name": "Devotees of Destruction",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "dread-talons",
+          "name": "Dread Talons",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "fellhammer-siege-host",
+          "name": "Fellhammer Siege-host",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hurons-marauders",
+          "name": "Huron’s Marauders",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "infernal-reavers",
+          "name": "Infernal Reavers",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "murdertalon-raiders",
+          "name": "Murdertalon Raiders",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "nightmare-hunt",
+          "name": "Nightmare Hunt",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "pactbound-zealots",
+          "name": "Pactbound Zealots",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "renegade-raiders",
+          "name": "Renegade Raiders",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "renegade-warband",
+          "name": "Renegade Warband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "soulforged-warpack",
+          "name": "Soulforged Warpack",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "underdeck-uprising",
+          "name": "Underdeck Uprising",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "veterans-of-the-long-war",
+          "name": "Veterans of the Long War",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "warpstrike-champions",
+          "name": "Warpstrike Champions",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Chaos Space Marines",
+      "color": "#444651"
     },
     {
       "slug": "death-guard",
       "name": "Death Guard",
       "group": "Chaos",
       "stratagems_expected": 57,
-      "detachments_expected": 13,
+      "detachments_expected": 12,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "arch-contaminators",
+          "name": "Arch-Contaminators",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "champions-of-contagion",
+          "name": "Champions of Contagion",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "contagion-engines",
+          "name": "Contagion Engines",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "death-lords-chosen",
+          "name": "Death Lord’s Chosen",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "flyblown-host",
+          "name": "Flyblown Host",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "mortarions-hammer",
+          "name": "Mortarion’s Hammer",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "paragons-of-putrescence",
+          "name": "Paragons of Putrescence",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "shamblerot-vectorium",
+          "name": "Shamblerot Vectorium",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "tallyband-summoners",
+          "name": "Tallyband Summoners",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "unclean-uprising",
+          "name": "Unclean Uprising",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "vectors-of-decay",
+          "name": "Vectors of Decay",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "virulent-vectorium",
+          "name": "Virulent Vectorium",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Death Guard",
+      "color": "#5c6b3a"
     },
     {
       "slug": "emperors-children",
@@ -125,7 +1203,76 @@
       "stratagems_expected": 55,
       "detachments_expected": 11,
       "status": "cards-done",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "carnival-of-excess",
+          "name": "Carnival of Excess",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "coterie-of-the-conceited",
+          "name": "Coterie of the Conceited",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "court-of-the-phoenician",
+          "name": "Court of the Phoenician",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "elegant-brutes",
+          "name": "Elegant Brutes",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "frenzied-host",
+          "name": "Frenzied Host",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "mercurial-host",
+          "name": "Mercurial Host",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "peerless-bladesmen",
+          "name": "Peerless Bladesmen",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "rapid-evisceration",
+          "name": "Rapid Evisceration",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "slaaneshs-chosen",
+          "name": "Slaanesh’s Chosen",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "spectacle-of-slaughter",
+          "name": "Spectacle of Slaughter",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "sublime-strike",
+          "name": "Sublime Strike",
+          "stratagems": 4,
+          "status": "cards-done"
+        }
+      ],
+      "wahapedia_name": "Emperor’s Children",
+      "color": "#6e276b"
     },
     {
       "slug": "thousand-sons",
@@ -134,7 +1281,82 @@
       "stratagems_expected": 57,
       "detachments_expected": 12,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "changehost-of-deceit",
+          "name": "Changehost of Deceit",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "chosen-cabal",
+          "name": "Chosen Cabal",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "devoted-thralls",
+          "name": "Devoted Thralls",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "fateseekers",
+          "name": "Fateseekers",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "grand-coven",
+          "name": "Grand Coven",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hexwarp-thrallband",
+          "name": "Hexwarp Thrallband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "ritual-of-regeneration",
+          "name": "Ritual of Regeneration",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "rubricae-phalanx",
+          "name": "Rubricae Phalanx",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "sekhetar-cohort",
+          "name": "Sekhetar Cohort",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "servants-of-change",
+          "name": "Servants of Change",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "warpforged-cabal",
+          "name": "Warpforged Cabal",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "warpmeld-pact",
+          "name": "Warpmeld Pact",
+          "stratagems": 6,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Thousand Sons",
+      "color": "#27686e"
     },
     {
       "slug": "world-eaters",
@@ -143,25 +1365,292 @@
       "stratagems_expected": 47,
       "detachments_expected": 10,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "berzerker-warband",
+          "name": "Berzerker Warband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "boarding-butchers",
+          "name": "Boarding Butchers",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "brazen-engines",
+          "name": "Brazen Engines",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "butchers-of-khorne",
+          "name": "Butchers of Khorne",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "cult-of-blood",
+          "name": "Cult of Blood",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "goretrack-onslaught",
+          "name": "Goretrack Onslaught",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "khorne-daemonkin",
+          "name": "Khorne Daemonkin",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "possessed-slaughterband",
+          "name": "Possessed Slaughterband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "skullsworn",
+          "name": "Skullsworn",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "vessels-of-wrath",
+          "name": "Vessels of Wrath",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "World Eaters",
+      "color": "#96292a"
     },
     {
       "slug": "aeldari",
       "name": "Aeldari",
       "group": "Xenos",
-      "stratagems_expected": 95,
+      "stratagems_expected": 100,
       "detachments_expected": 20,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "armoured-warhost",
+          "name": "Armoured Warhost",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "army-rules",
+          "name": "Army Rules",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "aspect-host",
+          "name": "Aspect Host",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "corsair-coterie",
+          "name": "Corsair Coterie",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "devoted-of-ynnead",
+          "name": "Devoted of Ynnead",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "eldritch-raiders",
+          "name": "Eldritch Raiders",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "fateful-performance",
+          "name": "Fateful Performance",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "ghosts-of-the-webway",
+          "name": "Ghosts of the Webway",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "guardian-battlehost",
+          "name": "Guardian Battlehost",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "khaines-arrow",
+          "name": "Khaine’s Arrow",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "path-of-the-outcast",
+          "name": "Path of the Outcast",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "protector-host",
+          "name": "Protector Host",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "seer-council",
+          "name": "Seer Council",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "serpents-brood",
+          "name": "Serpent’s Brood",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "spirit-conclave",
+          "name": "Spirit Conclave",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "star-dancer-masque",
+          "name": "Star-dancer Masque",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "twilight-flickers",
+          "name": "Twilight Flickers",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "warhost",
+          "name": "Warhost",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "windrider-host",
+          "name": "Windrider Host",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "wraiths-of-the-void",
+          "name": "Wraiths of the Void",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Aeldari",
+      "color": "#2b7a71"
     },
     {
       "slug": "drukhari",
       "name": "Drukhari",
       "group": "Xenos",
-      "stratagems_expected": 62,
-      "detachments_expected": 14,
+      "stratagems_expected": 61,
+      "detachments_expected": 13,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "covenite-coterie",
+          "name": "Covenite Coterie",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "exhibition-of-slaughter",
+          "name": "Exhibition of Slaughter",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "kabalite-agonysts",
+          "name": "Kabalite Agonysts",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "kabalite-cartel",
+          "name": "Kabalite Cartel",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "kabalite-corsairs",
+          "name": "Kabalite Corsairs",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "painbringers",
+          "name": "Painbringers",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "realspace-raiders",
+          "name": "Realspace Raiders",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "reapers-wager",
+          "name": "Reaper’s Wager",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "ship-killer-cult",
+          "name": "Ship-killer Cult",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "skysplinter-assault",
+          "name": "Skysplinter Assault",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "space-lane-raiders",
+          "name": "Space Lane Raiders",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "spectacle-of-spite",
+          "name": "Spectacle of Spite",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "tools-of-torment",
+          "name": "Tools of Torment",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Drukhari",
+      "color": "#4a276b"
     },
     {
       "slug": "genestealer-cults",
@@ -170,7 +1659,82 @@
       "stratagems_expected": 57,
       "detachments_expected": 12,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "biosanctic-broodsurge",
+          "name": "Biosanctic Broodsurge",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "brood-brother-auxilia",
+          "name": "Brood Brother Auxilia",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "cult-unveiled",
+          "name": "Cult Unveiled",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "final-day",
+          "name": "Final Day",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "genespawn-onslaught",
+          "name": "Genespawn Onslaught",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "heroes-of-the-uprising",
+          "name": "Heroes of the Uprising",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "host-of-ascension",
+          "name": "Host of Ascension",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "infestation-swarm",
+          "name": "Infestation Swarm",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "outlander-claw",
+          "name": "Outlander Claw",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "purestrain-broodswarm",
+          "name": "Purestrain Broodswarm",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "xenocreed-congregation",
+          "name": "Xenocreed Congregation",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "xenocult-masses",
+          "name": "Xenocult Masses",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Genestealer Cults",
+      "color": "#8a6123"
     },
     {
       "slug": "leagues-of-votann",
@@ -179,7 +1743,82 @@
       "stratagems_expected": 59,
       "detachments_expected": 12,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "armoured-trailblazers",
+          "name": "Armoured Trailblazers",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "brandfast-oathband",
+          "name": "Brandfast Oathband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "d-lve-assault-shift",
+          "name": "Dêlve Assault Shift",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "farseekers",
+          "name": "Farseekers",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "hearthband",
+          "name": "Hearthband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hearthfire-strike",
+          "name": "Hearthfire Strike",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "hearthfyre-arsenal",
+          "name": "Hearthfyre Arsenal",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "hearthguard-covenant",
+          "name": "Hearthguard Covenant",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "mercenary-oathband",
+          "name": "Mercenary Oathband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "needga-rd-oathband",
+          "name": "Needgaârd Oathband",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "persecution-prospect",
+          "name": "Persecution Prospect",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "void-salvagers",
+          "name": "Void Salvagers",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Leagues of Votann",
+      "color": "#8a5923"
     },
     {
       "slug": "necrons",
@@ -188,16 +1827,208 @@
       "stratagems_expected": 79,
       "detachments_expected": 16,
       "status": "cards-done",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "annihilation-legion",
+          "name": "Annihilation Legion",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "awakened-dynasty",
+          "name": "Awakened Dynasty",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "canoptek-court",
+          "name": "Canoptek Court",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "canoptek-harvesters",
+          "name": "Canoptek Harvesters",
+          "stratagems": 4,
+          "status": "cards-done"
+        },
+        {
+          "slug": "cryptek-conclave",
+          "name": "Cryptek Conclave",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "cursed-legion",
+          "name": "Cursed Legion",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "deranged-outcasts",
+          "name": "Deranged Outcasts",
+          "stratagems": 4,
+          "status": "cards-done"
+        },
+        {
+          "slug": "hand-of-the-dynasty",
+          "name": "Hand of the Dynasty",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "harbinger-cabal",
+          "name": "Harbinger Cabal",
+          "stratagems": 4,
+          "status": "cards-done"
+        },
+        {
+          "slug": "hypercrypt-legion",
+          "name": "Hypercrypt Legion",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "obeisance-phalanx",
+          "name": "Obeisance Phalanx",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "pantheon-of-woe",
+          "name": "Pantheon of Woe",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "skyshroud-spearhead",
+          "name": "Skyshroud Spearhead",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "starshatter-arsenal",
+          "name": "Starshatter Arsenal",
+          "stratagems": 6,
+          "status": "cards-done"
+        },
+        {
+          "slug": "the-phaerons-armoury",
+          "name": "The Phaeron's Armoury",
+          "stratagems": 3,
+          "status": "cards-done"
+        },
+        {
+          "slug": "tomb-ship-complement",
+          "name": "Tomb Ship Complement",
+          "stratagems": 4,
+          "status": "cards-done"
+        }
+      ],
+      "wahapedia_name": "Necrons",
+      "color": "#297a4a"
     },
     {
       "slug": "orks",
       "name": "Orks",
       "group": "Xenos",
       "stratagems_expected": 48,
-      "detachments_expected": 17,
+      "detachments_expected": 15,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "blitz-brigade",
+          "name": "Blitz Brigade",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "bully-boyz",
+          "name": "Bully Boyz",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "da-big-hunt",
+          "name": "Da Big Hunt",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "dread-mob",
+          "name": "Dread Mob",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "flyboyz",
+          "name": "Flyboyz",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "green-tide",
+          "name": "Green Tide",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "kaptin-killers",
+          "name": "Kaptin Killers",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "kult-of-speed",
+          "name": "Kult of Speed",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "madcap-meks",
+          "name": "Madcap Meks",
+          "stratagems": 1,
+          "status": "todo"
+        },
+        {
+          "slug": "ramship-raiders",
+          "name": "Ramship Raiders",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "runt-swarm",
+          "name": "Runt Swarm",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "shoota-boyz",
+          "name": "Shoota Boyz",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "taktikal-brigade",
+          "name": "Taktikal Brigade",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "war-horde",
+          "name": "War Horde",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "wreckas",
+          "name": "Wreckas",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Orks",
+      "color": "#2b7a2b"
     },
     {
       "slug": "tau-empire",
@@ -206,7 +2037,64 @@
       "stratagems_expected": 39,
       "detachments_expected": 9,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "advanced-acquisition-cadre",
+          "name": "Advanced Acquisition Cadre",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "auxiliary-cadre",
+          "name": "Auxiliary Cadre",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "experimental-prototype-cadre",
+          "name": "Experimental Prototype Cadre",
+          "stratagems": 1,
+          "status": "todo"
+        },
+        {
+          "slug": "kauyon",
+          "name": "Kauyon",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "kroot-hunting-pack",
+          "name": "Kroot Hunting Pack",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "kroot-raiding-party",
+          "name": "Kroot Raiding Party",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "montka",
+          "name": "Mont’ka",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "retaliation-cadre",
+          "name": "Retaliation Cadre",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "starfire-cadre",
+          "name": "Starfire Cadre",
+          "stratagems": 4,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "T’au Empire",
+      "color": "#8a5923"
     },
     {
       "slug": "tyranids",
@@ -215,7 +2103,94 @@
       "stratagems_expected": 67,
       "detachments_expected": 14,
       "status": "todo",
-      "detachments": []
+      "detachments": [
+        {
+          "slug": "ambush-predators",
+          "name": "Ambush Predators",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "assimilation-swarm",
+          "name": "Assimilation Swarm",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "biotide",
+          "name": "Biotide",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "boarding-swarm",
+          "name": "Boarding Swarm",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "crusher-stampede",
+          "name": "Crusher Stampede",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "infestation-swarm",
+          "name": "Infestation Swarm",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "invasion-fleet",
+          "name": "Invasion Fleet",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "subterranean-assault",
+          "name": "Subterranean Assault",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "synaptic-nexus",
+          "name": "Synaptic Nexus",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "talons-of-the-norn-queen",
+          "name": "Talons of the Norn Queen",
+          "stratagems": 3,
+          "status": "todo"
+        },
+        {
+          "slug": "tyranid-attack",
+          "name": "Tyranid Attack",
+          "stratagems": 4,
+          "status": "todo"
+        },
+        {
+          "slug": "unending-swarm",
+          "name": "Unending Swarm",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "vanguard-onslaught",
+          "name": "Vanguard Onslaught",
+          "stratagems": 6,
+          "status": "todo"
+        },
+        {
+          "slug": "warrior-bioform-onslaught",
+          "name": "Warrior Bioform Onslaught",
+          "stratagems": 3,
+          "status": "todo"
+        }
+      ],
+      "wahapedia_name": "Tyranids",
+      "color": "#555555"
     }
   ]
 }
