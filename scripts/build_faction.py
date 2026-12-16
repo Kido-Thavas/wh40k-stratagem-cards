@@ -9,7 +9,9 @@ import argparse, subprocess, sys
 from common import ROOT, find_source_pdf, load_factions
 def run(*a): print("->", " ".join(a), flush=True); subprocess.run([sys.executable, *a], cwd=ROOT / "scripts", check=True)
 ap = argparse.ArgumentParser(); ap.add_argument("slug"); ap.add_argument("--height", default="4096")
-ap.add_argument("--user", default="Kido-Thavas"); ap.add_argument("--repo", default="wh40k-stratagem-cards"); a = ap.parse_args()
+ap.add_argument("--user", default="Kido-Thavas"); ap.add_argument("--repo", default="wh40k-stratagem-cards")
+ap.add_argument("--no-rules", action="store_true", help="skip army, detachment, and enhancement rule cards")
+a = ap.parse_args()
 factions = {f["slug"]: f for f in load_factions()}
 if a.slug not in factions: sys.exit(f"unknown faction '{a.slug}' - see data/factions.json")
 base = f"https://raw.githubusercontent.com/{a.user}/{a.repo}/main/decks"
@@ -23,7 +25,7 @@ if pdf:
     run("build_deck.py", a.slug, "--base-url", f"{base}/{a.slug}")
 else:
     print(f"! no stratagem PDF found under sources/{factions[a.slug]['group'].lower()}/{a.slug} - add the combined faction PDF")
-if a.slug != "core":
+if a.slug != "core" and not a.no_rules:
     run("make_rules_cards.py", a.slug, "--height", a.height)
     run("build_deck.py", f"{a.slug}-rules", "--cards", f"../cards/{a.slug}", "--kinds", "army-rule,detachment-rule,enhancements", "--back", a.slug, "--base-url", f"{base}/{a.slug}-rules")
 print("done:", a.slug)
