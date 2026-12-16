@@ -1,0 +1,663 @@
+{
+ "faction": "Imperial Agents",
+ "slug": "agents-of-the-imperium",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Imperialis Fleet",
+   "stratagems": [
+    {
+     "id": "000009139004",
+     "name": "CLOSE-QUARTERS BARRAGE",
+     "flavor": "Soldiers trained in shipboard warfare and chamber-by-chamber clearance know how best to focus theirfirepower during close-range firefights.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One VOIDFARERS unit from your army.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets a unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009139006",
+     "name": "DISPLACER FIELD",
+     "flavor": "These rare protective fields perform microteleport displacements to remove their bearers from harm.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One AGENTS OF THE IMpERIUM CHARACTER unit from your army (excluding OFFICIO ASSASSINORUM units) that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save and, after the attacking unit has resolved its attacks, unless your unit is within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\" (when doing so, models in this unit move as if they have the Fly keyword).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009139005",
+     "name": "EMPEROR’S WILL",
+     "flavor": "Believing theyfightforthe safety of the Golden Throne motivates warriors to exceptional deeds.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One AGENTS OF THE IMpERIUM unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to shoot in a turn in which it Advanced or Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009139003",
+     "name": "MASTERS OF THE VOID",
+     "flavor": "With command of the orbital engagement zone comes the ability to strike at the enemy from unexpected angles.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One VOIDFARERS CHARACTER unit from your army.",
+     "effect": "Until the end of the phase, each AGENTS OF THE IMpERIUM unit from your army that is arriving from Strategic Reserves this turn can be set up within your opponent’s deployment zone (all other restrictions still apply).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009139007",
+     "name": "SELFLESS BODYGUARD",
+     "flavor": "Loyal Imperial warriors will martyr themselves gladly to protect high-ranking Imperial agents.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One AGENTS OF THE IMpERIUM Attached unit that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack with the [PRECISION] ability is allocated to a <b>CHARACTER</b> model in your unit, if there are one or more Bodyguard models in your unit, roll one D6: on a 2+, that attack is allocated to a Bodyguard model of your choice in your unit instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009139002",
+     "name": "VIOLENT ACQUISITION",
+     "flavor": "If a high-ranking Imperial agent locates something they wish to acquire, nothing will stop them from unleashing all the forces at their command to seize it.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Imperialis Fleet",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One AGENTS OF THE IMpERIUM unit from your army.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit within range of an objective marker, that attack has the [SUSTAINED HITS 1], [LANCE] and [IGNORES COVER] abilities.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Interdiction Team",
+   "stratagems": [
+    {
+     "id": "000009370004",
+     "name": "ARBITRARY EXECUTION",
+     "flavor": "Well practised in bringing down their targets with effective head shots, the Arbitrators wield their sidearms to deadly effect.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Interdiction Team",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One ADEPTUS ARBITES unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, Arbites shotpistols equipped by models in your unit have an Attacks characteristic of 2 and the [LETHAL HITS] ability, and models in your unit can target enemy units that are not within Engagement Range of them (provided they are otherwise eligible targets).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009370002",
+     "name": "CRACKDOWN",
+     "flavor": "Veterans of close-quarters brutality, these warriors know how to swiftly incapacitate enemies in the close-quarters confines of voidships and the like.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Interdiction Team",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One ADEPTUS ARBITES unit from your army.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009370003",
+     "name": "DUTY AND DEATH",
+     "flavor": "So important are the targets of Adeptus Arbites voidship raids that the Arbitrators will not let themselves fall until they know their duty is done.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Interdiction Team",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One ADEPTUS ARBITES unit from your army that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 4+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009370005",
+     "name": "INESCAPABLE JUDGEMENT",
+     "flavor": "Attempting to flee from the implacable Arbitrators and their ferocious cybercanids only exposes the foe to a swift and brutal end.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Interdiction Team",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent's Movement phase, just after an enemy unit is selected to Fall Back.",
+     "target": "One ADEPTUS ARBITES unit from your army within Engagement Range of that enemy unit.",
+     "effect": "Until the end of the phase, when that enemy unit Falls Back, models in it must take Desperate Escape tests as if their unit was Battle-shocked. When doing so, if that enemy unit is also Battle-shocked by other means, subtract 1 from each of those Desperate Escape tests.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ordo Hereticus Purgation Force",
+   "stratagems": [
+    {
+     "id": "000009131003",
+     "name": "DISPENSE JUSTICE",
+     "flavor": "Agents of the Ordo Hereticus are unmerciful in meting out what they see as the Emperor's justice.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, weapons equipped by models in your unit have the [LETHAL HITS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009131007",
+     "name": "EXACT PUNISHMENT",
+     "flavor": "Vengeance is swift and unforgiving for those who attack the servants of the Emperor.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an AGENTS OF THE IMpERIUM unit from your army is destroyed as the result of an enemy unit's attacks.",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that was within 6\" of the destroyed unit (you cannot target the destroyed unit with the Stratagem).",
+     "effect": "After the attacking unit has shot, your unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009131005",
+     "name": "EXECUTION ORDER",
+     "flavor": "There can be no mercy for heretic leaders.",
+     "cp": 2,
+     "type": "Epic Deed Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit from your army.",
+     "effect": "Select one enemy <b>CHARACTER</b> unit on the battlefield. Until the start of your next Command phase, each time a model in your unit targets that <b>CHARACTER</b> unit, its weapons have the [PRECISION] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009131004",
+     "name": "INVIOLATE JURISDICTION",
+     "flavor": "These warriors defend the sanctity of the Emperor's realm with unwavering determination, no matter the odds stacked against them.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit from your army within range of an objective marker and that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009131006",
+     "name": "LINE OF FIRE",
+     "flavor": "These ruthless warriors will risk firing into their own ranks if it ensures the deaths of heretics.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, models in your unit can target enemy units that are within Engagement Range of one or more friendly units with ranged weapons (excluding Blast weapons), provided the target is within 12\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009131002",
+     "name": "STUN GRENADES",
+     "flavor": "Emitting blasts of light, sound and blinding smoke, these devices disorient the foe.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Hereticus Purgation Force",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start of any phase (excluding the Command phase).",
+     "target": "One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS GRENADES unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Select one enemy unit (excluding <b>MONSTERS</b> or <b>VEHICLES</b>) within 8\" of and visible to your unit. That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ordo Malleus Daemon Hunters",
+   "stratagems": [
+    {
+     "id": "000009135006",
+     "name": "HEXAGRAMMIC WARDS",
+     "flavor": "Ancient warding sigils inscribed in shimmering silver, these strange runic designs ward away the hostile energies of the warp.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One ORDO MAllEUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, all Psychic weapons equipped by models in the attacking unit have the [HAZARDOUS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009135007",
+     "name": "PSYBOLT AMMUNITION",
+     "flavor": "Specially consecrated and silver-tipped, these bolt shells channel the firer’s innate psychic fury and detonate spectacularly on impact.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One GREy KNIGHTS TERMINATOR SQUAD unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] and [PSYCHIC] abilities.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009135003",
+     "name": "RITES OF EXORCISM",
+     "flavor": "With the correct words of abjuration and banishment, daemons can be driven out of realspace and back into the warp.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit from your army.",
+     "effect": "Select one enemy <b>DAEMON</b> unit within 12\" and visible to your unit. That unit must take a Battle-shock test. If that test is failed, then until the end of the phase, each time a friendly AGENTS OF THE IMpERIUM unit makes an attack that targets that <b>DAEMON</b> unit, that attack has the [DEVASTATING WOUNDS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009135002",
+     "name": "RITUAL OF WARDING",
+     "flavor": "Whether sanctifying the battlefield against heresy or binding sinister guardian entities to keep watch, this ritual extends its practitioner’s strategic influence.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "anyTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Start of any Command phase.",
+     "target": "One INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit from your army that is within range of an objective marker you control.",
+     "effect": "That objective marker is said to be Warded and remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn. While an objective marker is Warded and under your control, enemy <b>DAEMON</b> units cannot be set up on the battlefield within 6\" of it.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009135004",
+     "name": "STEEL HEART",
+     "flavor": "The battle-brothers of the Grey Knights never flee from their daemonic foes, instead merely withdrawing momentarily before striking anew.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a GREy KNIGHTS TERMINATOR SQUAD unit from your army Falls Back.",
+     "target": "That <b>GREY KNIGHTS TERMINATOR SQUAD</b> unit.",
+     "effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009135005",
+     "name": "TRUESILVER ARMOUR",
+     "flavor": "Grey Knights battle plate incorporates litanies of purity, strands of sanctified silver and other sacred wards, whose defences can be further empowered by ritual mantras.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Malleus Daemon Hunters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase orthe Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One GREy KNIGHTS TERMINATOR SQUAD unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Ordo Xenos Alien Hunters",
+   "stratagems": [
+    {
+     "id": "000009127003",
+     "name": "ADAPTIVE TACTICS",
+     "flavor": "Only a truly versatile approach to warfare allows the Deathwatch to focus their tactical genius and best the myriad xenos foes they face.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "command"
+     ],
+     "when": "Your Command phase.",
+     "target": "One DEATHwATCH unit from your army.",
+     "effect": "Select the Furor Tactics, Malleus Tactics or Purgatus Tactics. Until the start of your next Command phase, that Deathwatch Mission Tactic is active for your unit instead of any other Deathwatch Mission Tactic that is active for your army, even if you have already selected that Deathwatch Mission Tactic this battle.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009127002",
+     "name": "ARMOUR OF CONTEMPT",
+     "flavor": "The belligerence and transhuman physiologies of the Deathwatch make them unyielding foes.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One DEATHwATCH unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009127005",
+     "name": "DRAGONFIRE ROUNDS",
+     "flavor": "Dragonfire rounds explode just before contact, saturating foes in cover with searing gas and flames.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [ASSAULT] and [IGNORES COVER] abilities.",
+     "restrictions": "You cannot select any units that have already been targeted with either the Kraken Rounds or Hellfire Rounds Stratagems this phase."
+    },
+    {
+     "id": "000009127004",
+     "name": "HELLFIRE ROUNDS",
+     "flavor": "Hellfire rounds contain reservoirs of virulent bioacids that eat away the flesh of their victims in seconds and leave nothing but bubbling gruel.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons (excluding Devastating Wounds weapons) equipped by models in your unit have the [ANTI-INFANTRY 2+] and [ANTI-MONSTER 5+] abilities.",
+     "restrictions": "You cannot select any units that have already been targeted with either the Kraken Rounds or Dragonfire Rounds Stratagems this phase."
+    },
+    {
+     "id": "000009127006",
+     "name": "KRAKEN ROUNDS",
+     "flavor": "Kraken rounds utilise adamantine cores and improved propellants to penetrate the thickest hide.",
+     "cp": 1,
+     "type": "Wargear Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, improve the Armour Penetration characteristic of ranged weapons equipped by models in your unit by 1 and improve the Range characteristic of those weapons by 6\".",
+     "restrictions": "You cannot select any units that have already been targeted with either the Dragonfire Rounds or Hellfire Rounds Stratagems this phase."
+    },
+    {
+     "id": "000009127007",
+     "name": "RAPID TACTICAL RELOCATION",
+     "flavor": "The Ordo Xenos and Deathwatch alike have access to swift gunships and landers that allow for hasty repositioning in the midst of battle.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Ordo Xenos Alien Hunters",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One INQUISITOR or DEATHwATCH INFANTRy unit from your army.",
+     "effect": "Remove your unit from the battlefield. In the Reinforcements step of your next Movement phase, set your unit up anywhere on the battlefield that is more than 8\" horizontally away from all enemy models.",
+     "restrictions": "You cannot select a unit that is within Engagement Range of one or more enemy units."
+    }
+   ]
+  },
+  {
+   "name": "Veiled Blade Elimination Force",
+   "stratagems": [
+    {
+     "id": "000009758006",
+     "name": "BLIND GRENADES",
+     "flavor": "These grenades release thick black smoke and broad-spectrum electromagnetic chaff that disrupt vision and foul augury equipment upon detonating.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
+     "target": "One Agents of the Imperium Grenades or Vindicare Assassin unit from your army that was selected as one of the targets of that charge and is not within Engagement Range of one or more enemy units.",
+     "effect": "Until the end of the phase, subtract 1 from Charge rolls made for that enemy unit, or, if your unit is a <b>VINDICARE ASSASSIN</b>, subtract 2 from Charge rolls made for that enemy unit instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009758007",
+     "name": "ENSNARING TRAP",
+     "flavor": "The eyes of the Officio Assassinorum are everywhere. As the foe turns to flee, the noose tightens, agents already forewarned of enemy movements and moving swiftly to cut off all avenues of retreat.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "End of your opponent’s Charge phase.",
+     "target": "One Agents of the Imperium Infantry unit from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units.",
+     "effect": "Your unit can declare a charge. When doing so, you must select one or more of those enemy units as the targets of that charge. In addition, if it is a CALLIDUS ASSASSIN unit and it makes a Charge move as a result of this Stratagem, until the end of the turn, each time a model in your unit makes a melee attack, add 1 to the Wound roll",
+     "restrictions": ""
+    },
+    {
+     "id": "000009758003",
+     "name": "HYPERSTIMMS",
+     "flavor": "Unenhanced mortal bodies are routinely – and unknowingly – dosed with experimental stimulant cocktails that serve to reinforce their resilience, at least in the short term.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Agents of the Imperium Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, add 1 to the Toughness characteristic of models in your unit. In addition, if it is an Eversor Assassin unit, until the end of the phase, it has the Feel No Pain 4+ ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009758005",
+     "name": "ORBITAL OVERSIGHT",
+     "flavor": "Aided by orbiting assets, when the assault begins, voidships flood communication networks with jamming frequencies, fire screening bombardments and otherwise mask the agents’ approach.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Agents of the Imperium Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\", or, if your unit has the Lone Operative ability, if the attacking model is within 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009758002",
+     "name": "PRIME TARGET",
+     "flavor": "A primary target has been revealed. All efforts must be made to ensure the kill.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One Agents of the Imperium unit from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a <b>CHARACTER</b> unit, re-roll a Wound roll of 1. If that attack is made by an Officio Assassinorum model and it targets the enemy <b>WARLORD</b>, you can re-roll the Wound roll instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009758004",
+     "name": "WILL-SAPPING SALVO",
+     "flavor": "Aiming concentrated volleys of fire toward an exceptionally resilient foe, these agents erode the will of their target, increasing their vulnerability to the concentrated psychic onslaughts of the Culexus Assassin’s animus speculum.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Veiled Blade Elimination Force",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Agents of the Imperium Infantry unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability. In addition, if it is a Culexus Assassin unit, until the end of the phase, change the Damage characteristic of ranged weapons equipped by models in your unit to 3.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Voidship’s Company",
+   "stratagems": [
+    {
+     "id": "000009361003",
+     "name": "AMMO RATIONS",
+     "flavor": "Many Navis officers carry limited quantities of specialist ammunition such as hellfire or manstopper rounds, to be issued to their squads in the face of especially formidable opposition.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Voidship’s Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One or more VOIDfARERS units from your army.",
+     "effect": "Select one enemy unit. Until the end of the phase, each time a model in one of your units makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009361004",
+     "name": "BOARDING DRILL",
+     "flavor": "Exhaustively trained in the strategy and tactics of shipboard warfare, these warriors never miss an opportunity to seize the advantage over their foes.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Voidship’s Company",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One VOIDfARERS unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to shoot or perform a Tactical Manoeuvre in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009361002",
+     "name": "BREACH AND CLEAR",
+     "flavor": "Naval armsmen of every stripe train extensively in the tactics of chamber-by-chamber combat, clearing one space of foes before pressing on to the next.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "IMPERIAL AGENTS - Voidship’s Company",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after an IMPERIAL NAvY BREAcHERS unit from yourarmy opens a Hatchway.",
+     "target": "That <b>IMPERIAL NAVY BREACHERS</b> unit.",
+     "effect": "Until the end of the turn, each time a model in your unit makes an attack, if that model is on the opposite side of the Hatchway from the side it started the turn on, add 1 to the Hit roll and add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009361005",
+     "name": "SHIP’S WATCH",
+     "flavor": "The Navis Imperialis prides itself on the ironclad discipline and keen watchfulness of its warriors.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "IMPERIAL AGENTS - Voidship’s Company",
+     "timing": "oppTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your opponent's Movement or Charge phase.",
+     "target": "Up to two VOIDSMEN-AT-ARMS units from your army that have not fired Overwatch this phase.",
+     "effect": "Until the end of the phase, each time a model in one of your units makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6. When doing so, models in your units can ignore other models in their unit for the purposes of visibility, and each time a model in one of your units makes an attack, if that unit contains a Canid model, a successful unmodified Hit roll of 5+ scores a Critical Hit.",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}
