@@ -18,8 +18,8 @@ data/factions.json        every faction (+ detachments as you add them), expecte
 sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases)
 decks/<faction>/          TTS deck sheets (10x7), back, <faction>.tts.json
-backs/<faction>.png       card backs, one per faction (black and white line art)
-scripts/                  extract_cards, make_backs, build_deck, scaffold, rewrite_urls, status
+backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
+scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
 ```
 
@@ -45,7 +45,7 @@ Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 20
 | Group | Faction | Stratagems | Detachments | Status |
 |---|---|---|---|---|
 | Core | Core | 47 | 5 | partial (Core only; Boarding Actions, Challenger, etc. todo) |
-| Imperium | Adepta Sororitas | 44 | 9 | todo |
+| Imperium | Adepta Sororitas | 44 | 9 | cards-done |
 | Imperium | Adeptus Custodes | 49 | 15 | todo |
 | Imperium | Adeptus Mechanicus | 63 | 13 | todo |
 | Imperium | Astra Militarum | 65 | 13 | todo |

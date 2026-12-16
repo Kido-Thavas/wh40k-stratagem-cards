@@ -1,0 +1,782 @@
+{
+ "ObjectStates": [
+  {
+   "Name": "DeckCustom",
+   "Nickname": "adepta-sororitas stratagems",
+   "Transform": {
+    "posX": 0,
+    "posY": 1,
+    "posZ": 0,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1,
+    "scaleY": 1,
+    "scaleZ": 1
+   },
+   "DeckIDs": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+   ],
+   "CustomDeck": {
+    "1": {
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adepta-sororitas/adepta-sororitas_01.jpg",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adepta-sororitas/back.jpg",
+     "NumWidth": 10,
+     "NumHeight": 7,
+     "BackIsHidden": true,
+     "UniqueBack": false,
+     "Type": 0
+    }
+   },
+   "ContainedObjects": [
+    {
+     "Name": "CardCustom",
+     "Nickname": "ANGELIC DESCENT",
+     "CardID": 100,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BLINDING RADIANCE",
+     "CardID": 101,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DIVINE GUIDANCE",
+     "CardID": 102,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "FAITH AND FURY",
+     "CardID": 103,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "LIGHT OF THE EMPERO",
+     "CardID": 104,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SHIELD OF FAITH",
+     "CardID": 105,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BLAZING IRE",
+     "CardID": 106,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CARRY FORTH THE FAITHFU",
+     "CardID": 107,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CLEANSING FLAMES",
+     "CardID": 108,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "RIGHTEOUS BLOWS",
+     "CardID": 109,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "RITES OF FIRE",
+     "CardID": 110,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SHIELD OF AVERSION",
+     "CardID": 111,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BASTION OF FAITH",
+     "CardID": 112,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "INDEFATIGABLE DEDICATIO",
+     "CardID": 113,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PATH OF THE RIGHTEOU",
+     "CardID": 114,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SHIELD OF DENIAL",
+     "CardID": 115,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUFFER NOT THE UNFAITHFU",
+     "CardID": 116,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "TO THE HEART OF HERESY",
+     "CardID": 117,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DEVASTATING REPRI\u2026",
+     "CardID": 118,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "HARMONISED EXORCISM",
+     "CardID": 119,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "INSPIRATIONAL BATTLE CANTICLE",
+     "CardID": 120,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DIVINE INTERVENTION",
+     "CardID": 121,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PRAISE THE FALLEN",
+     "CardID": 122,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "RIGHTEOUS VENGEAN\u2026",
+     "CardID": 123,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SANCTIFIED IMMOLATI\u2026",
+     "CardID": 124,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SPIRIT OF THE MARTYR",
+     "CardID": 125,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SUFFERING AND SACRIFI\u2026",
+     "CardID": 126,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "BOUNDLESS ZEAL",
+     "CardID": 127,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "DEVOUT FANATICISM",
+     "CardID": 128,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "FINAL REDEMPTION",
+     "CardID": 129,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "LASH OF GUILT",
+     "CardID": 130,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PASSION OF THE PENITEN",
+     "CardID": 131,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PURITY OF SUFFERING",
+     "CardID": 132,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "CONTEMPT FOR DEATH",
+     "CardID": 133,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "FEVERED ZEALOTS",
+     "CardID": 134,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SAVAGE FRENZY",
+     "CardID": 135,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SLICK WITH GORE",
+     "CardID": 136,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "FINAL TESTAMENT",
+     "CardID": 137,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "PRAYER OF PRECISION",
+     "CardID": 138,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "RADIANT ILLUMINATION",
+     "CardID": 139,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "REPEL BOARDERS",
+     "CardID": 140,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "FAITHFUL FORTITUDE",
+     "CardID": 141,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "SANCTIFIED BLOWS",
+     "CardID": 142,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "UNFLINCHING DETERMINATIO",
+     "CardID": 143,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    }
+   ]
+  }
+ ]
+}

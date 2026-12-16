@@ -13,5 +13,5 @@ for f in load_factions():
             d.mkdir(parents=True, exist_ok=True); (d / ".gitkeep").touch()
     r = ROOT / "sources" / grp / f["slug"] / "README.md" if grp != "core" else ROOT / "sources" / "core" / "README.md"
     if not r.exists():
-        r.write_text(f"# {f['name']}\n\nDrop the print-tool PDF here (e.g. `{f['slug']}.pdf`), then:\n\n```bash\npython scripts/extract_cards.py {r.parent.as_posix().replace(str(ROOT)+'/','')}/{f['slug']}.pdf cards/{f['slug']}\npython scripts/make_backs.py {f['slug']}\npython scripts/build_deck.py {f['slug']} --base-url <raw url>\n```\n\nExpected: ~{f.get('stratagems_expected','?')} stratagems, {f.get('detachments_expected','?')} detachments.\n")
+        r.write_text(f"# {f['name']}\n\nDrop the print-tool PDF here (e.g. `{f['slug']}.pdf`), then:\n\n```bash\npython scripts/extract_cards.py {r.parent.as_posix().replace(str(ROOT)+'/','')}/{f['slug']}.pdf cards/{f['slug']}\npython scripts/build_deck.py {f['slug']} --base-url <raw url>\n```\n\nExpected: ~{f.get('stratagems_expected','?')} stratagems, {f.get('detachments_expected','?')} detachments.\n")
 print("scaffolded")

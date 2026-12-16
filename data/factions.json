@@ -50,7 +50,7 @@
       "group": "Imperium",
       "stratagems_expected": 44,
       "detachments_expected": 9,
-      "status": "todo",
+      "status": "cards-done",
       "detachments": [
         {
           "slug": "army-of-faith",

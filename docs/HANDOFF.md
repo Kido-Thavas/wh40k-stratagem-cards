@@ -1,3 +1,5 @@
+> Note (Dec 2026): `make_backs.py`, `svg_basic.py`, `run.py`, `add_faction.py` and the grunge/windows back scripts were removed. Backs are the final coloured PNGs in `backs/`. Add a faction with `scripts/build_faction.py <slug>`. Older notes below refer to the removed scripts.
+
 # Handoff (compiled from the original claude.ai chat, Dec 2026)
 
 ## What the user wants
@@ -20,7 +22,7 @@
 2. Which factions to generate rules cards for first (suggested: Necrons, Emperor's Children at 4K).
 3. Provide icons for Chaos + Xenos factions, Core, Necrons, Emperor's Children (same tile screenshots from lexmechanic.com; 64 px icons get rebuilt as crisp glyphs).
 4. Core: data has 47 core stratagems (Core 10, Boarding Actions 5, Challenger 9, Core Abilities 22, Mission Pack 1); the PDF only covered the 11 main ones.
-5. Optional: supply higher-resolution icon files (and a Core icon), re-run `python scripts/make_backs.py`, rebuild decks.
+5. (done) Backs are the final coloured set in `backs/`; the old generator scripts were removed.
 6. The TTS saved-object JSON is generated to TTS's format but **untested in-game**; manual Custom Deck route is in `docs/tabletop-simulator.md`.
 
 ## Known limitations

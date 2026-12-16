@@ -6,13 +6,13 @@ and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted 
 
 ## Setup
 - Python 3.10+, `pip install -r requirements.txt` (pypdfium2, pillow, numpy).
-- Fonts are referenced by Linux paths in `scripts/make_backs.py` and `scripts/rules_lib.py`:
-  DejaVu Sans (Bold, Condensed Bold), Liberation Sans/Mono, Archivo Black. On Windows/macOS change the path constants at the top of those files.
+- Fonts are referenced by Linux paths in `scripts/rules_lib.py`:
+  DejaVu Sans (Bold, Condensed Bold), Liberation Sans/Mono, Archivo Black. On Windows/macOS change the path constants at the top of that file.
 
 ## Commands (run from repo root)
 - Stratagem cards from a print-tool PDF: `python scripts/extract_cards.py sources/<group>/<faction>/<faction>.pdf cards/<faction>`
 - Rules/enhancement cards from CSVs: `python scripts/make_rules_cards.py necrons emperors-children [--height 2048] [--include-boarding]`
-- Backs: `python scripts/make_backs.py [slug...]` - black card, white line-art faction emblem (outline of `assets/icons/<slug>.png`), thin white frame, faction name. Black and white only; no icon = generic line emblem.
+- Backs: final coloured designs live in `backs/<slug>.png` (one per faction, 1512x2112). There is no generator script; `build_deck.py` resizes them to `decks/<slug>/back.jpg`. Replace a PNG and re-run `build_deck.py` to change a back.
 - TTS decks: `python scripts/build_deck.py <slug> --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<slug>`
   (rules decks: `build_deck.py <slug>-rules --cards cards/<slug>/rules --recursive --back <slug>`)
 - After changing deck output: `python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards`; `python scripts/status.py` for the README table.

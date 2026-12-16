@@ -1,0 +1,16 @@
+Add a new faction
+
+Install the packages once: python -m pip install -r requirements.txt.
+Print the faction's stratagems to PDF in the print tool: all detachments, army and detachment rules ticked, 100%, no margins, background graphics on.
+Save it as sources/<group>/<slug>/<slug>.pdf, for example sources/xenos/orks/orks.pdf.
+Run python scripts/build_faction.py <slug>, for example orks. Add --height 2048 for a faster, smaller trial run. It builds the stratagem cards, the rules cards and both decks. It picks up the new back from backs/<slug>.png.
+In data/factions.json, set the faction's status to cards-done. Run python scripts/status.py and update the README table.
+Commit sources/, decks/ and data/. Don't commit cards/*.png.
+
+Get it into TTS
+
+Run python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards once, then commit and push so the JSON points at your GitHub URLs.
+Copy decks/<slug>/<slug>.tts.json into your TTS Saved Objects folder: Documents\My Games\Tabletop Simulator\Saves\Saved Objects\.
+Spawn it from Objects > Saved Objects. If that fails, use the manual Custom Deck route in docs/tabletop-simulator.md.
+
+The saved-object JSON, rules cards at 4K, and build_faction.py for factions other than Necrons and Emperor's Children are all untested. Try one small faction first and tell me what breaks.
