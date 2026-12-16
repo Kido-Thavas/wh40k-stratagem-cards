@@ -3,6 +3,7 @@
 plus a TTS saved-object JSON, from cards/<slug>/*.png and backs/<slug>.png.
 
   python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/USER/REPO/main/decks/necrons
+Rules cards: build_deck.py necrons-rules --cards cards/necrons/rules --recursive --back necrons
 Options: --sheet-width 4096 (safe TTS max; try 8192 for sharper text)  --format jpg|png"""
 import argparse, json, pathlib
 from PIL import Image
@@ -11,9 +12,9 @@ COLS, ROWS, PER = 10, 7, 69
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("slug")
     ap.add_argument("--base-url", default="https://CHANGE.ME/decks"); ap.add_argument("--sheet-width", type=int, default=4096)
-    ap.add_argument("--format", default="jpg", choices=["jpg", "png"]); ap.add_argument("--cards", default=None); a = ap.parse_args()
+    ap.add_argument("--format", default="jpg", choices=["jpg", "png"]); ap.add_argument("--cards", default=None); ap.add_argument("--recursive", action="store_true"); ap.add_argument("--back", default=None); a = ap.parse_args()
     cdir = pathlib.Path(a.cards) if a.cards else ROOT / "cards" / a.slug
-    files = sorted(p for p in cdir.glob("*.png"))
+    files = sorted(cdir.rglob("*.png") if a.recursive else cdir.glob("*.png"))
     idx = {e["file"]: e["title"] for e in json.load(open(cdir / "index.json"))} if (cdir / "index.json").exists() else {}
     out = ROOT / "decks" / a.slug; out.mkdir(parents=True, exist_ok=True)
     cw = a.sheet_width // COLS; ch = round(cw * 252 / 180)
@@ -30,7 +31,7 @@ def main():
         custom[str(s)] = {"FaceURL": f"{a.base_url}/{name}", "BackURL": f"{a.base_url}/back.{a.format}",
                           "NumWidth": COLS, "NumHeight": ROWS, "BackIsHidden": True, "UniqueBack": False, "Type": 0}
         print("sheet", name, len(chunk), "cards", flush=True)
-    back = ROOT / "backs" / f"{a.slug}.png"
+    back = ROOT / "backs" / f"{a.back or a.slug}.png"
     if back.exists(): Image.open(back).convert("RGB").resize((cw, ch), Image.LANCZOS).save(out / f"back.{a.format}", quality=92)
     obj = {"ObjectStates": [{"Name": "DeckCustom", "Nickname": f"{a.slug} stratagems", "Transform": {"posX": 0, "posY": 1, "posZ": 0, "rotX": 0, "rotY": 180, "rotZ": 180, "scaleX": 1, "scaleY": 1, "scaleZ": 1},
                              "DeckIDs": deck_ids, "CustomDeck": custom, "ContainedObjects": cards}]}

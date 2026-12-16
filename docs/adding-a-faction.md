@@ -12,6 +12,23 @@
    (`scripts/make_backs.py <slug>` regenerates a back; all 24 already exist in `backs/`.)
 5. Set the faction's `"status"` to `"cards-done"` in `data/factions.json`, run `python scripts/status.py` and update the README table.
 6. Commit `sources/`, `decks/`, `backs/`, `data/`. Do not commit `cards/*.png` (git-ignored).
+## Data files
+- `data/source/cards_11e.json`: full 11th Edition stratagem export (flavour text, when/target/effect, detachment).
+- `data/stratagems/<faction>.json`: the same data split per faction and detachment.
+- Deck JSON (`decks/<faction>/<faction>.tts.json`) cards carry the full rules text in their Description, so hovering a card in TTS shows it.
+`scripts/scaffold.py` now builds `cards/<faction>/<detachment>/` folders for every detachment.
+
+## Army rules, detachment rules and enhancements
+Generated from the Wahapedia CSV export (`data/source/wahapedia/`), no PDF needed:
+```bash
+python scripts/make_rules_cards.py necrons emperors-children         # 4K, ~1 min per 10 cards
+python scripts/make_rules_cards.py --all --height 2048               # everything, smaller/faster
+python scripts/build_deck.py necrons-rules --cards cards/necrons/rules --recursive --back necrons
+```
+Card styles: army rule (teal, ARMY tag), detachment rule (purple, DP cost + force disposition footer),
+enhancement (gold, points cost, UPGRADE / LEADER info). Add `--include-boarding` for Boarding Actions items.
+Update the CSVs from https://wahapedia.ru/wh40k11ed/the-rules/data-export/ whenever rules change.
+
 ## Card back styles
 - Generic emblem or faction icon: `python scripts/make_backs.py <slug>` (uses `assets/icons/<slug>.png` when present).
   After changing a back, re-run `build_deck.py` or resize it to `decks/<slug>/back.jpg`.
