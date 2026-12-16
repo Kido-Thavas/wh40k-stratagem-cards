@@ -29,8 +29,8 @@
    ],
    "CustomDeck": {
     "1": {
-     "FaceURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/core/core_01.jpg",
-     "BackURL": "https://raw.githubusercontent.com/YOUR_USER/wh40k-stratagem-cards/main/decks/core/back.jpg",
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/core/core_01.jpg",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/core/back.jpg",
      "NumWidth": 10,
      "NumHeight": 7,
      "BackIsHidden": true,
@@ -41,7 +41,7 @@
    "ContainedObjects": [
     {
      "Name": "CardCustom",
-     "Nickname": "COMMAND RE-ROLL",
+     "Nickname": "Command Re-Roll",
      "CardID": 100,
      "Transform": {
       "posX": 0,
@@ -53,11 +53,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Any phase, just after you make one of the following rolls for a friendly unit or model: Advance roll Charge roll Damage roll Hazard roll Hit roll Save roll Wound roll A roll to determine the number of attacks generated with a weapon.\nTARGET: That unit or model.\nEFFECT: You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls , which you must re-roll in full)."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "EPIC CHALLENGE",
+     "Nickname": "Epic Challenge",
      "CardID": 101,
      "Transform": {
       "posX": 0,
@@ -69,11 +70,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight .\nTARGET: That CHARACTER unit.\nEFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INSANE BRAVERY",
+     "Nickname": "Insane Bravery",
      "CardID": 102,
      "Transform": {
       "posX": 0,
@@ -85,11 +87,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit.\nTARGET: That unit.\nEFFECT: That battle-shock roll is automatically successful.\nRESTRICTIONS: You cannot use this stratagem more than once per battle."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "EXPLOSIVES",
+     "Nickname": "Explosives",
      "CardID": 103,
      "Transform": {
       "posX": 0,
@@ -101,11 +104,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One friendly unengaged EXPLOSIVES / GRENADES unit that is eligible to shoot and did not make an advance move this turn.\nEFFECT: Resolve the following sequence: Select one EXPLOSIVES / GRENADES model in your unit. Select one unengaged enemy unit within 8\" of and visible to that model. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound (06.02)."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CRUSHING IMPACT",
+     "Nickname": "Crushing Impact",
      "CardID": 104,
      "Transform": {
       "posX": 0,
@@ -117,11 +121,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Your Charge phase, just after a friendly MONSTER / VEHICLE unit ends a charge move .\nTARGET: That MONSTER / VEHICLE unit.\nEFFECT: Resolve the following sequence: Select one enemy unit engaged with your unit. Select one model in your unit engaged with that enemy unit. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound ; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit)."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "RAPID INGRESS",
+     "Nickname": "Rapid Ingress",
      "CardID": 105,
      "Transform": {
       "posX": 0,
@@ -133,11 +138,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Movement phase.\nTARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT ).\nEFFECT: Your unit makes an ingress move (20.04).\nRESTRICTIONS: You cannot use this stratagem during the first battle round."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "FIRE OVERWATCH",
+     "Nickname": "Fire Overwatch",
      "CardID": 106,
      "Transform": {
       "posX": 0,
@@ -149,11 +155,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Movement phase.\nTARGET: One friendly unengaged unit (excluding TITANIC units).\nEFFECT: Your unit shoots using snap shooting ."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SNAP SHOOTING",
+     "Nickname": "Snap Shooting",
      "CardID": 107,
      "Transform": {
       "posX": 0,
@@ -165,11 +172,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core Abilities | Shooting Ability | 0CP\nWHEN: \nTARGET: \nEFFECT: "
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SMOKESCREEN",
+     "Nickname": "Smokescreen",
      "CardID": 108,
      "Transform": {
       "posX": 0,
@@ -181,11 +189,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Start of your opponent’s Shooting phase.\nTARGET: One friendly SMOKE unit.\nEFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08)."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "HEROIC INTERVENTION",
+     "Nickname": "Heroic Intervention",
      "CardID": 109,
      "Transform": {
       "posX": 0,
@@ -197,11 +206,12 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Charge phase.\nTARGET: One friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER / WALKER unit.\nEFFECT: Resolve a charge with your unit (11.02). While doing so, before making the charge roll , you must select one of the following modes:"
     },
     {
      "Name": "CardCustom",
-     "Nickname": "COUNTEROFFENSIVE",
+     "Nickname": "Counteroffensive",
      "CardID": 110,
      "Transform": {
       "posX": 0,
@@ -213,7 +223,8 @@
       "scaleX": 1,
       "scaleY": 1,
       "scaleZ": 1
-     }
+     },
+     "Description": "Core | Core Stratagem | 2CP\nWHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One friendly unit that is eligible to fight .\nEFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04)."
     }
    ]
   }
