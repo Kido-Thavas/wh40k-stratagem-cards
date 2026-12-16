@@ -1,0 +1,990 @@
+{
+ "faction": "Genestealer Cults",
+ "slug": "genestealer-cults",
+ "edition": "11",
+ "lastUpdate": "2026-10-21 16:06:23",
+ "detachments": [
+  {
+   "name": "Biosanctic Broodsurge",
+   "stratagems": [
+    {
+     "id": "000009076007",
+     "name": "BIO-HORROR REVELATION",
+     "flavor": "Face to face with hideous genetic monstrosities, their full horror can shake even the most stoic soul.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your opponent's Shooting phase.",
+     "target": "One Aberrants, Biophagus or Purestrain Genestealers unit from your army.",
+     "effect": "Until the end of the phase, each time an enemy unit within 9\" of your unit is selected to shoot, it must take a Leadership test, subtracting 1 from the result. If that test is failed, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009076002",
+     "name": "EVASIVE VANGUARD",
+     "flavor": "Adaptive and intelligent, the purest of a cult's broods can evade their foes to find new avenues of ingress.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after an enemy unit ends a move within 8\" of one or more of your Cult Ambush markers, before removing those markers from the battlefield.",
+     "target": "Select one of those Cult Ambush markers.",
+     "effect": "You can set up that Cult Ambush marker anywhere on the battlefield that is more than 8\" horizontally away from all enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009076004",
+     "name": "GENE-TWISTED MUSCLE",
+     "flavor": "The raw strength of those infused with the Patriarch’s distilled power is undeniable when directed against the foe’s hulking tools of tyranny.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Aberrants, Biophagus or Purestrain Genestealers unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a <b>MONSTER</b> or <b>VEHICLE</b>, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009076005",
+     "name": "HYPER-METABOLIC VIGOUR",
+     "flavor": "Evidence of the bio-horror taint in their veins, the most blessed of a cult exhibit an inhuman swiftness.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Aberrants, Biophagus or Purestrain Genestealers unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends it as close as possible to the closest enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009076003",
+     "name": "SAINTLY PAROXYSM",
+     "flavor": "There are few more holy virtues in the cult’s eyes than to use one’s final act to lay low the oppressor.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit destroys a Genestealer Cults Character model from your army.",
+     "target": "That destroyed <b>CHARACTER</b> model. You can use this Stratagem on that model even though it was just destroyed.",
+     "effect": "Roll one D6: on a 2+, that enemy unit suffers D3 mortal wounds. If that Character model is an Abominant or Patriarch, that enemy unit suffers 2D3 mortal wounds instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009076006",
+     "name": "STIMULATED BIO-SURGE",
+     "flavor": "Triggered by xenos bio-stimms flooding their bodies, when the cult’s predators spring their trap, the jaws close inescapably.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Biosanctic Broodsurge",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS unit from your army that has not declared a charge this phase.",
+     "effect": "Your unit has +2 to charge rolls.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Brood Brother Auxilia",
+   "stratagems": [
+    {
+     "id": "000009085007",
+     "name": "A DARK NETWORK",
+     "flavor": "Forewarned of the enemy's sudden onset by spies in their ranks or by the Brood Brothers' own strategos, the cult’s faithful evade potential catastrophe.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Reinforcements step of your opponent’s Movement phase, just after an enemy unit is set up on the battlefield from Reserves.",
+     "target": "One Astra Militarum or <b>GENESTEALER CULTS</b> unit from your army (excluding Monsters and Vehicles) within 12\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009085005",
+     "name": "ACCEPTABLE LOSSES",
+     "flavor": "With martial pragmatism and the cult's victory at stake, Brood Brothers will willingly open fire on the foe even if it endangers infiltrating cells of allies.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Astra Militarum unit from your army.",
+     "effect": "Select one enemy unit within Engagement Range of one or more <b>GENESTEALER CULTS</b> units from your army. Until the end of the phase, your unit can make ranged attacks that target that enemy unit. If it does, after it has resolved those attacks, roll one D6 for each of those <b>GENESTEALER CULTS</b> units: on a 5+, the unit being rolled for suffers D3+1 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009085002",
+     "name": "IN THE SHADOW OF IRON",
+     "flavor": "Hulking armoured war engines provide ideal cover to launch a well-timed ambush.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after an enemy unit ends a move within 8\" of one or more of your Cult Ambush markers.",
+     "target": "One Astra Militarum Vehicle unit from your army.",
+     "effect": "Select one of those Cult Ambush markers. You can set up that Cult Ambush marker anywhere on the battlefield that is more than 8\" horizontally away from all enemy units and wholly within 6\" of your unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009085003",
+     "name": "REGIMENTAL REINFORCEMENTS",
+     "flavor": "Xeno-tainted soldiers have long learned to lurk in the shadows, ready to attack when the cult calls.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an Astra Militarum Infantry Regiment unit from your army (excluding Artillery and Character units) is destroyed.",
+     "target": "That <b>INFANTRY</b> unit. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "Roll one D6: on a 3+, place one Cult Ambush marker anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed) and add a new unit to your army identical to your destroyed unit, in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any <b>[ONE SHOT]</b> weapons those models are equipped with considered as not having been shot.",
+     "restrictions": "You can only use this Stratagem once per battle."
+    },
+    {
+     "id": "000009085004",
+     "name": "SUPPRESS AND OVERWHELM",
+     "flavor": "Disciplined salvoes of fire can drive the foe into cover, leaving them vulnerable to the rest of the cult.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after an Astra Militarum unit from your army has shot.",
+     "target": "That <b>ASTRA MILITARUM</b> unit.",
+     "effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the turn, that enemy unit cannot be targeted with the Fire Overwatch Stratagem and each time a <b>GENESTEALER CULTS</b> unit from your army selects that enemy unit as a target of a charge, you can re-roll the Charge roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009085006",
+     "name": "SYMBIOTIC DESTRUCTION",
+     "flavor": "As the Broodmind coordinates their timing, martial and insurrectionist comrades target their chosen victims in volleys of mutually supportive firepower.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Brood Brother Auxilia",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Astra Militarum and one <b>GENESTEALER CULTS</b> unit from your army that have not been selected to shoot this phase.",
+     "effect": "Select one enemy unit that is visible to both of those selected units and within range of at least one ranged weapon from each of those units. Until the end of the phase, models in those units can only make attacks that target that enemy unit (and only if it is an eligible target). When doing so, each time such a model makes an attack, re-roll a Wound roll of 1.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Cult Unveiled",
+   "stratagems": [
+    {
+     "id": "000009461004",
+     "name": "FOR THE BROOD",
+     "flavor": "Fanatical, and with wills suborned by the insidious Broodmind, these cultists will gladly die amidst hails of their comrades’fire if it means victory.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Cult Unveiled",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>GENESTEALER CULTS</b> unit from your army that has not been selected to shoot this phase.",
+     "effect": "Select one enemy unit within Engagement Range of one or more friendly <b>GENESTEALER CULTS</b> units. Until the end of the phase, your unit can make ranged attacks that target that enemy unit. If it does, after your unit has finished making those attacks, roll one D6 for each of those friendly units: on a 2-4, that friendly unit suffers 1 mortal wound; on a 5+, that friendly unit suffers 2 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009461005",
+     "name": "LURKING MENACE",
+     "flavor": "Foes find their aim confounded as the Genestealer Cultists prowl through gloom and drifting steam, rarely presenting themselves as targets.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Cult Unveiled",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One <b>GENESTEALER CULTS</b> unit from your army that was selected as the target of one or more of the attacking unit's attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, if the attacking model is not within 3\", subtract 1 from the Hit roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009461003",
+     "name": "OUT OF HIDING",
+     "flavor": "Wary of detection, the cult has concealed cells of the faithful through the structure of the ship. Now they emerge into the fight like insects from their cocoon.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Cult Unveiled",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, at the start of the Reinforcements step.",
+     "target": "One NEOPHYTE HYBRIDS unit from your army that is in Reserves.",
+     "effect": "Until the end of the phase, models in your unit have the Deep Strike ability.",
+     "restrictions": "You can only use this Stratagem once."
+    },
+    {
+     "id": "000009461002",
+     "name": "PLANNED EXTRACTION",
+     "flavor": "Driven by the Broodmind and their own guerrilla training, these cultists refuse open battle, instead firing hails of cover fire as they retreat into the shadows.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Cult Unveiled",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One <b>GENESTEALER CULTS</b> unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to shoot in a turn in which it Fell Back.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Final Day",
+   "stratagems": [
+    {
+     "id": "000009828004",
+     "name": "AVENGE THE STAR CHILDREN",
+     "flavor": "Some amongst the cult still retain enough sentience and zeal to feel rage and a need for vengeance if they see the Star Children slain.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.",
+     "target": "One Tyranids Character unit from your army that was destroyed by that enemy unit this phase. You can use this Stratagem on that unit even though it was just destroyed.",
+     "effect": "Until the end of the battle, each time a Genestealer Cults model from your army makes an attack that targets that enemy unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009828006",
+     "name": "DARTING ATTACKS",
+     "flavor": "Like predatory sea beasts lunging from wheeling shoals of fish, the vanguard organisms strike and fade from amidst the cultist hordes repeatedly, picking apart their overwhelmed prey.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting",
+      "charge"
+     ],
+     "when": "Your Shooting phase or your Charge phase.",
+     "target": "One Tyranids unit from your army.",
+     "effect": "Until the end of the phase, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009828005",
+     "name": "DIVINE IMPERATIVE",
+     "flavor": "Cultists dash madly into the fighting without a care for their survival, drawn onward to aid the vanguard organisms by a will they cannot resist.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase, when a friendly Genestealer Cults unit within 12\" of a friendly engaged Tyranids unit declares a charge.",
+     "target": "That <b>GENESTEALER CULTS</b> unit.",
+     "effect": "<ul><li>Your unit has +1 to charge rolls.</li><li>You can use this part of this <b>stratagem</b>. If you do:</li><ul><li>Your unit can re-roll <b>charge rolls</b>.</li><li>Your unit <u>must</u> end that charge move <b>engaged</b> with an enemy unit <b>engaged</b> with that friendly <b>TYRANIDS</b> unit.</li></ul></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000009828002",
+     "name": "HYPERFEROCITY",
+     "flavor": "Goaded by the newly ascendant Hive Mind, the cultists fight with greater fury even as their muscles tear and organs rupture under the strain.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Genestealer Cults unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a Wound roll of 1. If one or more friendly Tyranids units are within 6\" of that enemy unit, you can re-roll the Wound roll instead.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009828003",
+     "name": "PSI SURGE",
+     "flavor": "As the Tyranid invasion gathers pace, the influence of the Hive Mind surges like waves rolling ever higher onto a desolate shore.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Start of any phase.",
+     "target": "One Tyranids unit from your army.",
+     "effect": "Until the start of your next Command phase, increase the range of your unit’s Catalyst ability by 3\".",
+     "restrictions": "Each time you use this Stratagem, until the end of your next Command phase, you cannot use this Stratagem again."
+    },
+    {
+     "id": "000009828007",
+     "name": "RESISTANCE TUNNELS",
+     "flavor": "Never again will the tunnel networks of the cult provide secret roads for hopeful and idealistic freedom fighters. Yet they can still serve one last time as a means by which the Tyranids and their surviving worshippers can vanish from the battlefield only to strike again elsewhere.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Final Day",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Genestealer Cults or Tyranids unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Genespawn Onslaught",
+   "stratagems": [
+    {
+     "id": "000009469005",
+     "name": "GROWING DREAD",
+     "flavor": "The more enemies see of the gene-wrought terrors they are fighting against, the more their tactical cohesion is drowned by horror and panic.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Genespawn Onslaught",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent's Shooting phase, just after an enemy unit is selected to perform a Tactical Manoeuvre.",
+     "target": "One <b>GENESTEALER CULTS</b> unit from your army that is within 9\" of and visible to that enemy unit.",
+     "effect": "That enemy unit must take a Leadership test, subtracting 1 from the result: if failed, that enemy unit does not perform that Tactical Manoeuvre and it cannot perform anotherTactical Manoeuvre this turn (but can otherwise act normally).",
+     "restrictions": ""
+    },
+    {
+     "id": "000009469002",
+     "name": "MONSTROUS MOMENTUM",
+     "flavor": "Not content with slaying their immediate prey, these warriors press on in search of more before the bodies have even stopped twitching.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Genespawn Onslaught",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after a <b>GENESTEALER CULTS</b> unit from your army destroys an enemy unit.",
+     "target": "That <b>GENESTEALER CULTS</b> unit.",
+     "effect": "If your unit is not within Engagement Range of one or more enemy units, until the end of the phase, each time your unit Consolidates, models in your unit can end that move as close as possible to the nearest Hatchway instead of the nearest visible enemy unit. Your unit can then attempt to operate that Hatchway.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009469004",
+     "name": "SOLDIERS OF THE STAR CHILDREN",
+     "flavor": "For all their grotesque appearance, Hybrid Metamorphs are amongst the most skilled and ruthlessly efficient of the cult’s warriors.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Genespawn Onslaught",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, just after a HYBRID METAMORPHS unit from your army is selected to perform the Set Overwatch Tactical Manoeuvre.",
+     "target": "That <b>HYBRID METAMORPHS</b> unit.",
+     "effect": "Select one objective marker you control that your unit is within range of. That objective marker is Secured by your army.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009469003",
+     "name": "UNSTOPPABLE BRUTES",
+     "flavor": "Bulked out with enormous slabs of twisted muscle, Aberrants and Abominants simply smash aside hatches and bulkheads that block their paths.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Genespawn Onslaught",
+     "timing": "yourTurn",
+     "phases": [
+      "movement",
+      "charge"
+     ],
+     "when": "Your Movement or Charge phase.",
+     "target": "One ABOMINANT or ABERRANTS unit from your army that has not been selected to move this phase and has not declared a charge this phase.",
+     "effect": "Until the end of the phase, when makinga Normal, Advance or Charge move, your unit can move through a single closed Hatchway as if it was open. When doing so, that Hatchway is opened and cannot be closed for the rest of the battle. This can allow that unit to declare a charge against enemy units that are not visible to it, but to do so those enemy units must be within 1\" of that Hatchway and wholly on the opposite side of it from your unit.",
+     "restrictions": "You can only use this Stratagem once per turn."
+    }
+   ]
+  },
+  {
+   "name": "Heroes of the Uprising",
+   "stratagems": [
+    {
+     "id": "000010901002",
+     "name": "LIVING UP TO LEGEND",
+     "flavor": "Few sights are more inspiring to the downtrodden yet fanatical masses of the Genestealer Cult than seeing their folk heroes striking down their oppressors.",
+     "cp": 1,
+     "type": "Heroes of the Uprising Stratagem",
+     "group": "GENESTEALER CULTS - Heroes of the Uprising",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly KILLER unit has attacked, if those attacks destroyed an enemy unit or an enemy <b>CHARACTER</b> model.",
+     "target": "That <b>KILLER</b> unit.",
+     "effect": "Each visible friendly battle-shocked GENESTEALER CULTS unit within 12\" of your unit is no longer battle-shocked.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010901004",
+     "name": "LOYAL TO THE END",
+     "flavor": "Even caught firmly within the jaws of death, still this champion of the cult lives up to their reputation for deadly skill and utter devotion to the cause.",
+     "cp": 1,
+     "type": "Heroes of the Uprising Stratagem",
+     "group": "GENESTEALER CULTS - Heroes of the Uprising",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, when an enemy unit targets a friendly KILLER unit.",
+     "target": "That <b>KILLER</b> unit.",
+     "effect": "When a <b>KILLER</b> model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:<ul><li>On a 1, that enemy unit suffers 1 mortal wound.</li><li>On a 2+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.</li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000010901003",
+     "name": "SURGING BROODWORSHIP",
+     "flavor": "Feeding back through the unnatural connection of the broodmind, the sheer worshipful belief of the masses in the superhuman abilities of their champions actually manifests to empower those very figureheads.",
+     "cp": 1,
+     "type": "Heroes of the Uprising Stratagem",
+     "group": "GENESTEALER CULTS - Heroes of the Uprising",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase, when a friendly KILLER unit is selected to attack.",
+     "target": "That <b>KILLER</b> unit.",
+     "effect": "Attacks made by <b>KILLER</b> models in your unit have [DEVASTATING WOUNDS].",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Host of Ascension",
+   "stratagems": [
+    {
+     "id": "000009068007",
+     "name": "A DEADLY SNARE",
+     "flavor": "An enemy's fervour to strike down the faithful of the cult can be turned against them, luring the foe into a region laced with hidden traps and primed explosives.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "oppTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your opponent’s Charge phase, just after an enemy unit declares a charge.",
+     "target": "One Genestealer Cults Infantry unit from your army that was selected as a target of that charge.",
+     "effect": "Roll one D6: on a 2-4, that enemy unit suffers D3 mortal wounds; on a 5+, that enemy unit suffers 3 mortal wounds.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009068002",
+     "name": "COORDINATED TRAP",
+     "flavor": "A tenet of guerrilla warfare is the concentration of even inferior firepower to inflict maximum harm.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "The start of your Shooting phase or the start of the Fight phase.",
+     "target": "Two <b>GENESTEALER CULTS</b> units from your army that have not been selected to shoot or fight this phase.",
+     "effect": "Select one enemy unit (if this Stratagem is used in the Fight phase, that enemy unit must be within Engagement Range of both of your units). Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target for that attack), and when resolving that attack, add 1 to the Wound roll.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009068005",
+     "name": "LYING IN WAIT",
+     "flavor": "The brood lurks invisibly as the enemy approaches. Not until the last second do they burst from cover to strike.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase.",
+     "target": "One Genestealer Cults Battleline unit from your army in Cult Ambush.",
+     "effect": "Until the end of the phase, when setting your unit up using a Cult Ambush marker, set your unit up anywhere on the battlefield wholly within 6\" of that Cult Ambush marker and not within Engagement Range of one or more enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009068003",
+     "name": "PRIMED AND READIED",
+     "flavor": "The broodkin have been trained and equipped for this moment, with weapons readied for Ascension.",
+     "cp": 2,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your Shooting phase or the Fight phase.",
+     "target": "One <b>GENESTEALER CULTS</b> units from your army that has not been selected to shoot or fight this phase.",
+     "effect": "Until the end of the phase, each time a model in your unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009068006",
+     "name": "RETURN TO THE SHADOWS",
+     "flavor": "With their task of drawing the oppressors' fire complete, the surviving cultists melt away, ready to strike again.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One Genestealer Cults Infantry unit from your army that is not within Engagement Range of one or more enemy units.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009068004",
+     "name": "TUNNEL CRAWLERS",
+     "flavor": "The cult can expertly assail seemingly impregnable enemy positions.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Host of Ascension",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase.",
+     "target": "One <b>GENESTEALER CULTS</b> unit from your army that is arriving using the Deep Strike ability this phase.",
+     "effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.",
+     "restrictions": "A unit targeted by this Stratagem is not eligible to declare a charge in the same turn."
+    }
+   ]
+  },
+  {
+   "name": "Infestation Swarm",
+   "stratagems": [
+    {
+     "id": "000009477004",
+     "name": "HUNTING GROUNDS",
+     "flavor": "Genestealers on the hunt are relentless, squirming through hatches before they have even half opened.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Infestation Swarm",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, just after a GREAT DEVOURER unit from your army opens a Hatchway.",
+     "target": "That <b>GREAT DEVOURER</b> unit.",
+     "effect": "Your unit can make a Normal move of up to 3\", provided at least one of its models ends that move on the opposite side of that Hatchway from when your unit opened it.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009477002",
+     "name": "HYPERADRENAL REFLEXES",
+     "flavor": "Goaded by the biostimulants surging through their bodies, these warrior organisms evade their enemies'attacks with unbelievable swiftness.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Infestation Swarm",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One GREAT DEVOURER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009477005",
+     "name": "OUTFLANK",
+     "flavor": "Swarms of Genestealers crawl through vents and ducts as they seek to outflank their prey.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Infestation Swarm",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent’s Fight phase.",
+     "target": "One GENESTEALERs or PURESTRAIN GENESTEALERS unit from your army that is wholly within an Entry Zone.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves. It will arrive back on the battlefield in the Reinforcements step of your next Movement phase. When doing so, if it was within one of your Entry Zones when it was removed, it must be set up wholly within another one of your Entry Zones. If it was within one of your opponent’s Entry Zones when it was removed, it must be set up wholly within another one of your opponent’s Entry Zones instead. If this is not possible, your unit is destroyed.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009477003",
+     "name": "PERVASIVE DREAD",
+     "flavor": "With the death of their leader, the surviving prey feel an ominous sense of doom press down upon them, heightened by subtle psionic assault.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Infestation Swarm",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase, just after the enemy <b>WARLORD</b> is destroyed (and is not returned to the battlefield) by a GREAT DEVOURER unit from your army.",
+     "target": "That <b>GREAT DEVOURER</b> unit.",
+     "effect": "In your opponent’s next Command phase, each enemy unit on the battlefield must take a Battle-shock test, subtracting 1 from the result. This Stratagem cannot cause a unit to take two Battle-shock tests in the same phase.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Outlander Claw",
+   "stratagems": [
+    {
+     "id": "000009080002",
+     "name": "ALONG SHADOWED TRAILS",
+     "flavor": "With raw speed and subtle misdirection, Atalan Jackals outflank those who believe them trapped.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "anyTurn",
+     "phases": [
+      "any"
+     ],
+     "when": "Any phase, just after an enemy unit ends a move within 8\" of one or more of your Cult Ambush markers.",
+     "target": "Select one of those Cult Ambush markers.",
+     "effect": "You can set up that Cult Ambush marker anywhere on the battlefield that is more than 8\" horizontally away from all enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009080004",
+     "name": "CLOSE-RANGE SHOOT-OUT",
+     "flavor": "A cult’s experienced outriders are experts in hit-and-run attacks and close-range firefights. These skills are deadly when combined.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Genestealer Cults Mounted or Genestealer Cults Vehicle unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability while targeting an enemy unit within 18\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000009080006",
+     "name": "DEFT MANOEUVRING",
+     "flavor": "Serpent-fast, jinking and swerving with incredible skill, the cult’s light vehicles appear to slide through the oppressors' gunfire.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent's Shooting phase, just after an enemy unit has selected its targets.",
+     "target": "One Achilles Ridgerunners or Atalan Jackals unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009080003",
+     "name": "DEVOTED CREW",
+     "flavor": "With evasive manoeuvres and split-second repairs, Outlander Claws marshal their rugged vehicles through the worst the foe can throw at them.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
+     "target": "One Goliath Rockgrinder or Goliath Truck unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
+     "effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Damage characteristic of that attack.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009080007",
+     "name": "ENCIRCLING THE PREY",
+     "flavor": "Skirting the edge of battle, an Outlander Claw's raiders watch keenly forvulnerabilities, ready to throw themselves back into the fight to exploit any weaknesses in the enemy.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "oppTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "End of your opponent's Fight phase.",
+     "target": "One Genestealer Cults Mounted or Genestealer Cults Vehicle unit from your army that is not within Engagement Range of one or more enemy units and is wholly within 9\" of one or more battlefield edges.",
+     "effect": "Remove your unit from the battlefield and place it into Strategic Reserves.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009080005",
+     "name": "RAPID FEINT",
+     "flavor": "An Outlander Claw’s skilled riders and crews can use their enhanced hybrid reactions to rapidly alter speed and course, roaring after fleeing prey or luring enemy out of position and leaving them flat-footed.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Outlander Claw",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
+     "target": "One Achilles Ridgerunners or Atalan Jackals unit from your army that is within 8\" of that enemy unit.",
+     "effect": "Your unit can make a Normal move of up to 6\".",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Purestrain Broodswarm",
+   "stratagems": [
+    {
+     "id": "000010905003",
+     "name": "CRAWLING HORROR",
+     "flavor": "Genestealers can constrict themselves into grotesquely narrow spaces, can crawl across vertical surfaces and hang from ceilings in utter silence, and are rarely seen by their prey before it is altogether too late.",
+     "cp": 1,
+     "type": "Purestrain Broodswarm Stratagem",
+     "group": "GENESTEALER CULTS - Purestrain Broodswarm",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Start of your opponent’s Movement phase.",
+     "target": "One friendly PURESTRAIN GENESTEALERS unit.",
+     "effect": "Your unit has -6\" detection range until the end of the turn.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010905004",
+     "name": "INHUMAN REACTIONS",
+     "flavor": "Purestrain Genestealers think and move with horrifying swiftness, darting through the smoke and shadow of the battlefield, remaining always a few steps ahead of their prey.",
+     "cp": 1,
+     "type": "Purestrain Broodswarm Stratagem",
+     "group": "GENESTEALER CULTS - Purestrain Broodswarm",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PURESTRAIN GENESTEALERS unit.",
+     "target": "That <b>PURESTRAIN GENESTEALERS</b> unit.",
+     "effect": "Your unit can make a normal move of up to D3+3\".",
+     "restrictions": ""
+    },
+    {
+     "id": "000010905002",
+     "name": "LURK AND STRIKE",
+     "flavor": "Any sign these vicious aliens are trying to flee is but misdirection as they slip away from their attackers only to pounce once again upon unsuspecting prey.",
+     "cp": 1,
+     "type": "Purestrain Broodswarm Stratagem",
+     "group": "GENESTEALER CULTS - Purestrain Broodswarm",
+     "timing": "yourTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "Your Movement phase, when a friendly PURESTRAIN GENESTEALERS unit is selected to make a fall-back move.",
+     "target": "That <b>PURESTRAIN GENESTEALERS</b> unit.",
+     "effect": "That move does not prevent your unit from being eligible to declare a charge.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Xenocreed Congregation",
+   "stratagems": [
+    {
+     "id": "000009072003",
+     "name": "FRENZIED DEVOTION",
+     "flavor": "The faithful will gladly hurl themselves into harm's way.frenziedly dragging the foe down.",
+     "cp": 1,
+     "type": "Battle Tactic Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "anyTurn",
+     "phases": [
+      "fight"
+     ],
+     "when": "Fight phase.",
+     "target": "One Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit from your army that has not been selected to fight this phase.",
+     "effect": "Until the end of the phase, improve the Attacks and Weapon Skill characteristics of melee weapons equipped by models (excluding Characters) in your unit by 1 and those weapons have the [HAZARDOUS] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009072006",
+     "name": "THE DOWNTRODDEN RISE",
+     "flavor": "Such is the creed's inspirational call to arms that as the foe foil one incursion, another rises for the cause.",
+     "cp": 2,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "oppTurn",
+     "phases": [
+      "movement"
+     ],
+     "when": "End of your opponent’s Movement phase.",
+     "target": "One ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS unit from your army in Cult Ambush.",
+     "effect": "Until the end of the phase, you can set up your unit on the battlefield without using a Cult Ambush marker. When doing so, set up your unit anywhere on the battlefield that is more than 6\" horizontally away from all enemy units.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009072007",
+     "name": "THE PATH OF ANGUISH",
+     "flavor": "Bloody persecution by the oppressors is grist for the mill of the cult's violent and zealous creed.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
+     "target": "One Acolyte Hybrids or Neophyte Hybrids unit from your army that had one or more of its models destroyed as a result of the attacking unit's attacks.",
+     "effect": "Your unit can make a move of up to D6\", but it unit must end that move as close as possible to the closest enemy unit (excluding <b>AIRCRAFT</b>), When doing so, models in your unit can be moved within Engagement Range of that enemy unit.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009072004",
+     "name": "TIRELESS FERVOUR",
+     "flavor": "When the cult's leaders demand devotion, danger and exhaustion are forgotten in the rush to serve.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "yourTurn",
+     "phases": [
+      "charge"
+     ],
+     "when": "Your Charge phase.",
+     "target": "One ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS unit from your army that has not declared a charge this phase.",
+     "effect": "<ul><li>If your unit made an advance/fall-back move this turn, that <b>advance/fall-back move</b> does not prevent your unit from being eligible to declare a charge.</li><li>When your unit declares a charge, you can use this part of this stratagem. If you do:<ul><li>Your unit can re-roll charge rolls.</li><li>Your unit must end that charge move engaged with an enemy unit <b>engaged</b> with a friendly CHARACTER unit.</li></ul></li></ul>",
+     "restrictions": ""
+    },
+    {
+     "id": "000009072005",
+     "name": "TRANSCENDENT CELERITY",
+     "flavor": "Owing to their hypersensory reactions, the cult’s rate of fire increases.",
+     "cp": 1,
+     "type": "Strategic Ploy Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase.",
+     "target": "One Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids unit from your army that has not been selected to shoot this phase.",
+     "effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [ASSAULT] ability.",
+     "restrictions": ""
+    },
+    {
+     "id": "000009072002",
+     "name": "VENGEANCE FOR THE MARTYR!",
+     "flavor": "Should one of the Patriarch's inner coven fall, those that remain are swift to call for lethal retribution.",
+     "cp": 1,
+     "type": "Epic Deed Stratagem",
+     "group": "GENESTEALER CULTS - Xenocreed Congregation",
+     "timing": "anyTurn",
+     "phases": [
+      "shooting",
+      "fight"
+     ],
+     "when": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit destroys a Genestealer Cults Character model from your army.",
+     "target": "One other <b>GENESTEALER CULTS CHARACTER</b> model from your army.",
+     "effect": "Until the end of the battle, each time a friendly Acolyte Hybrids, Hybrid Metamorphs or Neophyte Hybrids model makes an attack that targets that enemy unit, re-roll a Hit roll of 1. If the destroyed model was a Magus, Primus or Acolyte Iconward, you can re-roll the Hit roll instead.",
+     "restrictions": ""
+    }
+   ]
+  },
+  {
+   "name": "Xenocult Masses",
+   "stratagems": [
+    {
+     "id": "000010909002",
+     "name": "EYES OF THE CULT",
+     "flavor": "Equipped with a wealth of local knowledge, it is no great task for these Neophytes to make out the positions of the unbelievers and report their presence to the cult.",
+     "cp": 1,
+     "type": "Xenocult Masses Stratagem",
+     "group": "GENESTEALER CULTS - Xenocult Masses",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Start of your Shooting phase.",
+     "target": "One friendly NEOPHYTE HYBRIDS unit within a terrain area.",
+     "effect": "Enemy units within that <b>terrain area</b> have +6\" detection range",
+     "restrictions": ""
+    },
+    {
+     "id": "000010909003",
+     "name": "FANATICAL HAIL",
+     "flavor": "Driven wild with hate and fervour, the hybrids unleash a veritable storm of criss-crossing fire into their loathed foe.",
+     "cp": 1,
+     "type": "Xenocult Masses Stratagem",
+     "group": "GENESTEALER CULTS - Xenocult Masses",
+     "timing": "yourTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your Shooting phase, when a friendly NEOPHYTE HYBRIDS unit is selected to shoot.",
+     "target": "That <b>NEOPHYTE HYBRIDS</b> unit.",
+     "effect": "Select one enemy unit. Your unit’s ranged attacks that target that enemy unit can re-roll hit rolls.",
+     "restrictions": ""
+    },
+    {
+     "id": "000010909004",
+     "name": "SLUNK FROM THE UNDERBELLY",
+     "flavor": "Used to being downtrodden, to creeping secretively through the shadows and hiding from authority, these Neophyte Hybrids are almost preternaturally skilled at making use of battlefield cover.",
+     "cp": 1,
+     "type": "Xenocult Masses Stratagem",
+     "group": "GENESTEALER CULTS - Xenocult Masses",
+     "timing": "oppTurn",
+     "phases": [
+      "shooting"
+     ],
+     "when": "Your opponent’s Shooting phase, when an enemy unit targets a friendly NEOPHYTE HYBRIDS unit with every model within a terrain area.",
+     "target": "That <b>NEOPHYTE HYBRIDS</b> unit.",
+     "effect": "Ranged attacks that target your unit have -1 <b>AP</b> until that unit has attacked",
+     "restrictions": ""
+    }
+   ]
+  }
+ ]
+}
