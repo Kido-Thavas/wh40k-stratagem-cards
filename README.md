@@ -12,7 +12,7 @@ data/factions.json        every faction (+ detachments as you add them), expecte
 sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases)
 decks/<faction>/          TTS deck sheets (10x7), back, <faction>.tts.json
-backs/<faction>.png       card backs, one per faction (accent colour by group)
+backs/<faction>.png       card backs, one per faction (black and white line art)
 scripts/                  extract_cards, make_backs, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
 ```

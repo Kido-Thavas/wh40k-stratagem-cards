@@ -1,2 +1,4 @@
 pypdfium2
 pillow
+numpy
+scipy

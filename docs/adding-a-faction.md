@@ -12,3 +12,6 @@
    (`scripts/make_backs.py <slug>` regenerates a back; all 24 already exist in `backs/`.)
 5. Set the faction's `"status"` to `"cards-done"` in `data/factions.json`, run `python scripts/status.py` and update the README table.
 6. Commit `sources/`, `decks/`, `backs/`, `data/`. Do not commit `cards/*.png` (git-ignored).
+## Card back styles
+- Generic emblem or faction icon: `python scripts/make_backs.py <slug>` (uses `assets/icons/<slug>.png` when present).
+  After changing a back, re-run `build_deck.py` or resize it to `decks/<slug>/back.jpg`.
