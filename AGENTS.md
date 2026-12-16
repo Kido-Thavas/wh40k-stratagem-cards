@@ -6,8 +6,7 @@ and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted 
 
 ## Setup
 - Python 3.10+, `pip install -r requirements.txt` (pypdfium2, pillow, numpy).
-- Fonts are referenced by Linux paths in `scripts/rules_lib.py`:
-  DejaVu Sans (Bold, Condensed Bold), Liberation Sans/Mono, Archivo Black. On Windows/macOS change the path constants at the top of that file.
+- `scripts/rules_lib.py` uses available system fonts, with fallbacks if Archivo Black or the configured Linux fonts are missing.
 
 ## Commands (run from repo root)
 - Stratagem cards from a print-tool PDF: `python scripts/extract_cards.py sources/<group>/<faction>/<faction>.pdf cards/<faction>`
@@ -32,4 +31,4 @@ See `.ai/handoffs/` (latest record + resume brief in `.ai/briefs/`) and "Open it
 The chat sandbox has no network, GitHub/DeepSeek block fetching, and web_fetch can return huge pages. Supply assets as uploads (PDFs, CSV exports, SVG zips) instead of links.
 
 ## Card folder layout
-`cards/<faction>/army-rule/` and `cards/<faction>/<detachment>/{detachment-rule,stratagems,enhancements}/`. `extract_cards.py` files each stratagem by looking its title up in `data/stratagems/<faction>.json`; cards it cannot match land in `_unsorted/stratagems/` (printed as a warning). Old flat or `rules/...` layouts are moved into place on the next run. One detachment as a TTS deck: `build_deck.py <faction>-<det> --cards cards/<faction> --detachment <det> --kinds all --back <faction>`.
+`cards/<faction>/army-rule/` and `cards/<faction>/<detachment>/{detachment-rule,stratagems,enhancements}/`. `extract_cards.py` files each stratagem by matching its title against `data/stratagems/<faction>.json`; unmatched PDF cards are skipped with a warning. Old flat or `rules/...` layouts are moved into place on the next run. One detachment as a TTS deck: `build_deck.py <faction>-<det> --cards cards/<faction> --detachment <det> --kinds all --back <faction>`.

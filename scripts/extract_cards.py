@@ -5,7 +5,8 @@ Text is vector, so cards are re-rendered (not upscaled) and stay sharp.
   python scripts/extract_cards.py sources/xenos/necrons/necrons.pdf cards/necrons
 Options: --pages 1-3   only some pages        --height 4096   output height
 Cards are filed per detachment: <out>/<detachment>/stratagems/NN_name.png (detachment looked up by card title in
-data/stratagems/<faction>.json, faction = name of the out folder, or --faction). Unmatched cards go to <out>/_unsorted/stratagems/.
+data/stratagems/<faction>.json, faction = name of the out folder, or --faction).
+Only cards matched to the faction stratagem data are rendered; unmatched PDF cards are reported and skipped.
 Resumable: existing files are skipped; cards left flat by older versions are moved into place instead of re-rendered.
 Needs: pip install pypdfium2 pillow"""
 import argparse, json, re, pathlib
@@ -50,7 +51,7 @@ def main():
         p = [int(x) for x in a.pages.split("-")]; lo, hi = p[0], p[-1]
     scale = a.height / CH
     width = round(a.height * CW / CH)
-    seen, n, index = {}, 0, []
+    seen, n, source_n, index = {}, 0, 0, []
     for pg in range(lo, hi + 1):
         page = pdf[pg - 1]; _, ph = page.get_size(); tp = page.get_textpage()
         for cell in range(9):
@@ -58,15 +59,17 @@ def main():
             if len(cell_text(tp, ph, r, c)) < 20: continue      # empty slot
             title = cell_text(tp, ph, r, c, height=26, left_pad=3, right_pad=46).replace("\r", " ").replace("\n", " ").strip()
             if not title: continue                                  # stray text, not a card
-            n += 1
-            slug = slugify(title.replace("…", "")).replace("-", "_").title() or f"card{n}"
-            seen[slug] = seen.get(slug, 0) + 1
-            if seen[slug] > 1: slug += f"_{seen[slug]}"
-            old = out / f"{n:02d}_{slug}.png"                      # flat layout of earlier versions (truncated-title name)
+            source_n += 1
+            old_slug = slugify(title.replace("…", "")).replace("-", "_").title() or f"card{source_n}"
+            seen[old_slug] = seen.get(old_slug, 0) + 1
+            if seen[old_slug] > 1: old_slug += f"_{seen[old_slug]}"
+            old = out / f"{source_n:02d}_{old_slug}.png"
             det, full = pick(title, names, used)
-            det = det or "_unsorted"
-            if full: title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
-            if det == "_unsorted": unsorted.append(title)
+            if not full:
+                unsorted.append(title)
+                continue
+            n += 1
+            title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
             index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "page": pg, "cell": cell})
@@ -80,5 +83,5 @@ def main():
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
     print({d: c for d, c in per.items()})
-    if unsorted: print(f"! {len(unsorted)} card(s) not matched to a detachment (in _unsorted): {unsorted}")
+    if unsorted: print(f"! skipped {len(unsorted)} PDF card(s) not found in the faction stratagem data: {unsorted}")
 if __name__ == "__main__": main()

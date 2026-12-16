@@ -29,6 +29,12 @@ def main():
         if k in kinds or (d == "" and "army-rule" in kinds):
             if a.detachment is None or d == a.detachment: found.append((d != "", d, ORDER.get(k, 0), f.name, f))
     files = [x[-1] for x in sorted(found)]
+    if not files:
+        selection = f" for detachment '{a.detachment}'" if a.detachment else ""
+        raise SystemExit(
+            f"no cards found in {cdir}{selection} for kinds {','.join(sorted(kinds))}; "
+            "generate the cards first or check the faction slug and card folders"
+        )
     idx = {}
     for jf in cdir.glob("index*.json"): idx.update({e["file"]: e["title"] for e in json.load(open(jf))})
     out = ROOT / "decks" / a.slug; out.mkdir(parents=True, exist_ok=True)
@@ -48,7 +54,8 @@ def main():
         print("sheet", name, len(chunk), "cards", flush=True)
     back = ROOT / "backs" / f"{a.back or a.slug}.png"
     if back.exists(): Image.open(back).convert("RGB").resize((cw, ch), Image.LANCZOS).save(out / f"back.{a.format}", quality=92)
-    obj = {"ObjectStates": [{"Name": "DeckCustom", "Nickname": f"{a.slug} stratagems", "Transform": {"posX": 0, "posY": 1, "posZ": 0, "rotX": 0, "rotY": 180, "rotZ": 180, "scaleX": 1, "scaleY": 1, "scaleZ": 1},
+    deck_kind = "rules" if a.slug.endswith("-rules") else "stratagems"
+    obj = {"ObjectStates": [{"Name": "DeckCustom", "Nickname": f"{a.slug.removesuffix('-rules')} {deck_kind}", "Transform": {"posX": 0, "posY": 1, "posZ": 0, "rotX": 0, "rotY": 180, "rotZ": 180, "scaleX": 1, "scaleY": 1, "scaleZ": 1},
                              "DeckIDs": deck_ids, "CustomDeck": custom, "ContainedObjects": cards}]}
     json.dump(obj, open(out / f"{a.slug}.tts.json", "w"), indent=1)
     print(f"{len(files)} cards, {len(custom)} sheet(s) -> {out}")
