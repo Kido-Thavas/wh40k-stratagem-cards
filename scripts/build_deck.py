@@ -329,6 +329,7 @@ def build_deck(
                 "Name": "CardCustom",
                 "Nickname": nickname,
                 "CardID": card_id,
+                "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 0, "posZ": 0,
                     "rotX": 0, "rotY": 180, "rotZ": 180,
@@ -380,6 +381,7 @@ def build_deck(
             "ObjectStates": [{
                 "Name": "DeckCustom",
                 "Nickname": f"{faction_name} {deck_kind}",
+                "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 1, "posZ": 0,
                     "rotX": 0, "rotY": 180, "rotZ": 180,
