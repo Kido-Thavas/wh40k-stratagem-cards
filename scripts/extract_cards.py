@@ -19,16 +19,20 @@ def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 def load_names(faction):
     p = ROOT / "data" / "stratagems" / f"{faction}.json"
     if not p.exists(): return []
-    return [(slugify(d["name"]), norm(s["name"]), s["name"]) for d in json.load(open(p))["detachments"] for s in d["stratagems"]]
+    return [
+        (slugify(d["name"]), d["name"], norm(s["name"]), s["name"])
+        for d in json.load(open(p, encoding="utf-8"))["detachments"]
+        for s in d["stratagems"]
+    ]
 
 def pick(title, names, used):
     t = norm(title.replace("…", ""))
     if not t: return None, None
     for exact in (True, False):          # exact name first, then the truncated-title prefix match
-        for i, (det, name, full) in enumerate(names):
+        for i, (det, detachment_name, name, full) in enumerate(names):
             if i in used: continue
             if (name == t) if exact else (name.startswith(t) or t.startswith(name)):
-                used.add(i); return det, full
+                used.add(i); return det, detachment_name, full
     return None, None
 
 def cell_text(tp, ph, r, c, top_off=0, height=CH, left_pad=0, right_pad=0):
@@ -41,6 +45,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("pdf"); ap.add_argument("out")
     ap.add_argument("--pages", default=None); ap.add_argument("--faction", default=None); ap.add_argument("--height", type=int, default=OUT_H)
+    ap.add_argument("--strict", action="store_true", help="fail instead of silently omitting unmatched PDF cards")
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     names = load_names(a.faction or out.resolve().name); used, per, unsorted = set(), {}, []
@@ -64,7 +69,7 @@ def main():
             seen[old_slug] = seen.get(old_slug, 0) + 1
             if seen[old_slug] > 1: old_slug += f"_{seen[old_slug]}"
             old = out / f"{source_n:02d}_{old_slug}.png"
-            det, full = pick(title, names, used)
+            det, detachment_name, full = pick(title, names, used)
             if not full:
                 unsorted.append(title)
                 continue
@@ -72,7 +77,7 @@ def main():
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
-            index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "page": pg, "cell": cell})
+            index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "detachment_name": detachment_name, "page": pg, "cell": cell})
             if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
             if fn.exists(): continue
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
@@ -83,5 +88,12 @@ def main():
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
     print({d: c for d, c in per.items()})
-    if unsorted: print(f"! skipped {len(unsorted)} PDF card(s) not found in the faction stratagem data: {unsorted}")
+    if unsorted:
+        message = (
+            f"{len(unsorted)} PDF card(s) could not be assigned to a detachment: "
+            + "; ".join(unsorted)
+        )
+        if a.strict:
+            raise SystemExit(message + ". Build stopped to prevent a partially sorted deck.")
+        print("! skipped " + message)
 if __name__ == "__main__": main()
