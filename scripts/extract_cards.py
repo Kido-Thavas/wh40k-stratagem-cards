@@ -11,10 +11,56 @@ Resumable: existing files are skipped; cards left flat by older versions are mov
 Needs: pip install pypdfium2 pillow"""
 import argparse, json, re, pathlib
 import pypdfium2 as pdfium
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 from common import ROOT, X0, Y0, CW, CH, OUT_W, OUT_H, slugify
 
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def title_font_size(title, font, max_width, min_size=1):
+    """Return the largest smaller font size that keeps a complete title on one line."""
+    size = font.size
+    measured_width = font.getlength(title)
+    if measured_width <= max_width:
+        return size
+    size = max(min_size, int(size * max_width / measured_width))
+    while size > min_size:
+        candidate = ImageFont.truetype(font.path, size)
+        if candidate.getlength(title) <= max_width:
+            return size
+        size -= 1
+    return min_size
+
+
+def restore_title(image, title):
+    """Replace the source PDF's ellipsized title with its full data-backed name.
+
+    The upstream print tool clips long titles with CSS text-overflow: ellipsis.
+    This redraws only the title bar, retaining the CP tab and the original card layout.
+    """
+    scale = image.width / 180.0
+    bar_width = round(140 * scale)       # right pane ends before the 40px CP rail
+    bar_height = round(36 * image.height / 252.0)
+    title_text_width = round(122 * scale)  # 8px left + 10px right title padding
+    draw = ImageDraw.Draw(image)
+    draw.polygon(
+        [(0, 0), (bar_width - round(12 * scale), 0),
+         (bar_width, round(10 * image.height / 252.0)),
+         (bar_width, bar_height), (0, bar_height)],
+        fill="#050505",
+    )
+
+    font_size = round(14 * scale)
+    font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
+    fitted_size = title_font_size(title, font, title_text_width, min_size=round(8 * scale))
+    if fitted_size != font_size:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", fitted_size)
+
+    bounds = draw.textbbox((0, 0), title, font=font)
+    text_height = bounds[3] - bounds[1]
+    text_y = max(0, (bar_height - text_height) // 2 - bounds[1])
+    draw.text((round(8 * scale), text_y), title, fill="#dcecd2", font=font)
+    return image
 
 def load_names(faction):
     p = ROOT / "data" / "stratagems" / f"{faction}.json"
@@ -83,7 +129,7 @@ def main():
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
             im = page.render(scale=scale, crop=(l, ph - b, page.get_size()[0] - rr, t)).to_pil().convert("RGB")
-            im.resize((width, a.height), Image.LANCZOS).save(fn, optimize=True)
+            im = im.resize((width, a.height), Image.LANCZOS)\n            restore_title(im, title)\n            im.save(fn, optimize=True)
             print(fn.name, flush=True)
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
