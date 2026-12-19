@@ -32,11 +32,11 @@ def title_lines(title, font, max_width):
     return lines
 
 
-def title_needs_repair(image, source_title, full_title):
+def title_needs_repair(source_title, full_title, image_width):
     """Detect PDF titles clipped by CSS even when PDF text extraction is complete."""
     if norm(source_title) != norm(full_title):
         return True
-    scale = image.width / 180.0
+    scale = image_width / 180.0
     font_size = round(14 * 0.75 * scale)
     max_width = round(178 * 0.75 * scale)
     font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
@@ -147,7 +147,7 @@ def main():
             n += 1
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
             title_needs_repair_flag = title_needs_repair(
-                Image.new("RGB", (width, a.height)), source_title, title
+                source_title, title, width
             )
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
