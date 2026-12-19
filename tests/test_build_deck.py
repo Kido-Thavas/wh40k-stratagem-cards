@@ -11,10 +11,24 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from build_deck import build_deck, card_parts, collect_card_files, deck_layout
+from build_deck import build_deck, card_parts, collect_card_files, deck_layout, deck_output_directory
 
 
 class DeckLayoutTests(unittest.TestCase):
+    def test_all_deck_types_use_nested_faction_directories(self):
+        decks_root = Path("/repo/decks")
+        self.assertEqual(
+            deck_output_directory("adeptus-custodes", decks_root),
+            decks_root / "adeptus-custodes" / "stratagems",
+        )
+        self.assertEqual(
+            deck_output_directory("adeptus-custodes-rules", decks_root),
+            decks_root / "adeptus-custodes" / "rules",
+        )
+        self.assertEqual(
+            deck_output_directory("adeptus-custodes-special-moves", decks_root),
+            decks_root / "adeptus-custodes" / "special-moves",
+        )
     def test_portrait_layout_keeps_existing_10_by_7_geometry(self):
         layout = deck_layout("portrait", 4096)
         self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (10, 7, 69))

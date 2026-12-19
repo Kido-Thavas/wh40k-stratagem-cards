@@ -60,6 +60,23 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     )
 
 
+def deck_output_directory(
+    deck_slug: str,
+    decks_root: pathlib.Path = ROOT / "decks",
+) -> pathlib.Path:
+    """Return the nested output folder for a faction's deck type."""
+    if deck_slug.endswith("-special-moves"):
+        faction_slug = deck_slug.removesuffix("-special-moves")
+        deck_type = "special-moves"
+    elif deck_slug.endswith("-rules"):
+        faction_slug = deck_slug.removesuffix("-rules")
+        deck_type = "rules"
+    else:
+        faction_slug = deck_slug
+        deck_type = "stratagems"
+    return pathlib.Path(decks_root) / faction_slug / deck_type
+
+
 def card_parts(card_path: pathlib.Path, cards_dir: pathlib.Path) -> tuple[str, str, str]:
     """Return (detachment, kind, filename) for a supported card path."""
     relative = card_path.relative_to(cards_dir)
@@ -391,7 +408,7 @@ def main() -> None:
 
     cards_dir = pathlib.Path(args.cards) if args.cards else ROOT / "cards" / args.slug
     back_path = ROOT / "backs" / f"{args.back or args.slug}.png"
-    output_dir = ROOT / "decks" / args.slug
+    output_dir = deck_output_directory(args.slug)
     kinds = (
         {"army-rule", "special-move-types", "detachment-rule", "stratagems", "enhancements"}
         if args.kinds == "all"

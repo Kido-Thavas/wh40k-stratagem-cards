@@ -51,6 +51,16 @@ class SectionLayout:
     required_heights: tuple[int, ...]
 
 
+@dataclass(frozen=True)
+class IntroLayout:
+    font_size: int
+    line_height: int
+    block_heights: tuple[int, ...]
+    padding: int
+    block_gap: int
+    required_height: int
+
+
 def _font(candidates: tuple[str, ...], size: int) -> ImageFont.FreeTypeFont:
     for candidate in candidates:
         try:
@@ -230,6 +240,46 @@ def calculate_section_layout(
     raise ValueError(
         "Special Move Types text is too long to fit legibly on one landscape card; "
         "split this move into two cards instead of allowing text to overlap."
+    )
+
+
+def calculate_intro_layout(
+    intro: Iterable[str],
+    available_height: int,
+    text_width: int,
+    card_height: int,
+    draw: ImageDraw.ImageDraw,
+) -> IntroLayout | None:
+    """Measure shared introductory text without overlap with the rule sections."""
+    blocks = tuple(block for block in intro if block.strip())
+    if not blocks:
+        return None
+
+    for scale in (1.0, 0.94, 0.88, 0.82, 0.76, 0.70):
+        font_size = max(15, round(card_height * 0.030 * scale))
+        line_height = max(font_size + 2, round(card_height * 0.038 * scale))
+        padding = max(5, round(card_height * 0.012 * scale))
+        block_gap = max(3, round(card_height * 0.006 * scale))
+        regular = _font(REGULAR, font_size)
+        bold = _font(BOLD, font_size)
+        block_heights = tuple(
+            max(1, len(_wrap(block, regular, bold, text_width, draw))) * line_height
+            for block in blocks
+        )
+        required_height = padding * 2 + sum(block_heights) + block_gap * max(0, len(blocks) - 1)
+        if required_height <= available_height:
+            return IntroLayout(
+                font_size=font_size,
+                line_height=line_height,
+                block_heights=block_heights,
+                padding=padding,
+                block_gap=block_gap,
+                required_height=required_height,
+            )
+
+    raise ValueError(
+        "Special Move Types introduction is too long for the landscape card; "
+        "shorten or split the introduction rather than dropping its text."
     )
 
 
@@ -415,8 +465,32 @@ def render_special_move_card(move, output: str | Path, *, height: int = 4096) ->
         fill=DIVIDER,
     )
 
+    intro_blocks = tuple(block for block in move.intro if block.strip())
+    intro_layout = calculate_intro_layout(
+        intro_blocks, round(body_height * 0.28), text_width, height, draw,
+    )
+    sections_top = body_top
+    if intro_layout is not None:
+        intro_regular = _font(REGULAR, intro_layout.font_size)
+        intro_bold = _font(BOLD, intro_layout.font_size)
+        intro_y = body_top + intro_layout.padding
+        for block, block_height in zip(intro_blocks, intro_layout.block_heights):
+            _draw_inline(
+                draw, block, left_x + body_margin, intro_y, text_width,
+                intro_regular, intro_bold, PANEL_TEXT, intro_layout.line_height,
+                bullet=block.startswith("• "),
+            )
+            intro_y += block_height + intro_layout.block_gap
+        sections_top = body_top + intro_layout.required_height + round(height * 0.006)
+        separator_y = sections_top - round(height * 0.003)
+        draw.line(
+            (left_x + body_margin, separator_y, left_right - body_margin, separator_y),
+            fill=DIVIDER, width=max(1, round(height * 0.001)),
+        )
+
+    section_height = body_bottom - sections_top
     plan = calculate_section_layout(
-        move.sections, body_height, text_width, height, draw,
+        move.sections, section_height, text_width, height, draw,
     )
     regular = _font(REGULAR, plan.font_size)
     bold = _font(BOLD, plan.font_size)
@@ -424,7 +498,7 @@ def render_special_move_card(move, output: str | Path, *, height: int = 4096) ->
     top_pad = round(height * 0.018)
     heading_gap = round(height * 0.014)
     block_gap = round(height * 0.010)
-    y = body_top
+    y = sections_top
 
     for index, (label, content) in enumerate(move.sections):
         row_top = y

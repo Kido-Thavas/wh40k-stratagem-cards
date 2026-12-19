@@ -89,6 +89,24 @@ class SpecialMoveParsingTests(unittest.TestCase):
         self.assertIn("WHEN", " ".join(panels[0].blocks))
         self.assertIn("EFFECT", " ".join(panels[1].blocks))
 
+    def test_special_move_renderer_draws_the_shared_intro_above_rule_sections(self):
+        _intro, moves = parse_special_move_types(SHOCK_MOVE)
+        self.assertTrue(moves[0].intro)
+        with tempfile.TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir) / "special-move.png"
+            render_special_move_card(moves[0], output, height=1024)
+            with Image.open(output) as image:
+                body_top = round(image.height * 0.128)
+                intro_region = image.crop((
+                    10, body_top + 3,
+                    round(image.width * 0.82) - 5,
+                    round(image.height * 0.24),
+                ))
+                self.assertTrue(
+                    any(pixel != (40, 40, 40) for pixel in intro_region.getdata()),
+                    "the shared Special Move introduction should be visible in the card body",
+                )
+
     def test_special_move_renderer_writes_landscape_tts_card_png(self):
         _intro, moves = parse_special_move_types(SHOCK_MOVE)
         with tempfile.TemporaryDirectory() as temp_dir:

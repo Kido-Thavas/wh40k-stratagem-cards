@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from scripts.special_move_cards import parse_special_move_types, render_special_move_card
-from scripts.special_move_style import _draw_rail, calculate_section_layout
+from scripts.special_move_style import _draw_rail, calculate_intro_layout, calculate_section_layout
 
 
 REFERENCE_MOVE = '''
@@ -53,14 +53,23 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
         canvas = Image.new("RGB", (4096, 4096), (0, 0, 0))
         draw = ImageDraw.Draw(canvas)
         body_height = round(4096 * (0.992 - 0.128))
-        layout = calculate_section_layout(
-            moves[0].sections,
-            body_height=body_height,
-            text_width=round(4096 * 1.4 * 0.74),
+        text_width = round(4096 * 1.4 * 0.74)
+        intro = calculate_intro_layout(
+            moves[0].intro,
+            available_height=round(body_height * 0.28),
+            text_width=text_width,
             card_height=4096,
             draw=draw,
         )
-        self.assertEqual(sum(layout.row_heights), body_height)
+        section_height = body_height - (intro.required_height + round(4096 * 0.006) if intro else 0)
+        layout = calculate_section_layout(
+            moves[0].sections,
+            body_height=section_height,
+            text_width=text_width,
+            card_height=4096,
+            draw=draw,
+        )
+        self.assertEqual(sum(layout.row_heights), section_height)
         self.assertEqual(len(layout.row_heights), len(moves[0].sections))
         self.assertTrue(
             all(actual >= required for actual, required in zip(layout.row_heights, layout.required_heights))
