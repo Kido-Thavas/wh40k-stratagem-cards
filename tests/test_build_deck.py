@@ -105,7 +105,7 @@ class DeckLayoutTests(unittest.TestCase):
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
                 self.assertEqual(sheet.size, (700, 588))
                 # The landscape source is rotated into a portrait texture cell.
-                self.assertEqual(sheet.getpixel((5, 560)), (255, 0, 0))
+                self.assertEqual(sheet.getpixel((5, 180)), (255, 0, 0))
             with Image.open(output_dir / "back.png") as landscape_back:
                 self.assertEqual(landscape_back.size, (140, 196))
 
@@ -114,8 +114,9 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertEqual(saved_object["Nickname"], "Shock Disembark Move (Special Move Type)")
             self.assertEqual(saved_object["CardID"], 100)
             self.assertTrue(saved_object["SidewaysCard"])
+            self.assertEqual(saved_object["Transform"]["rotY"], 90)
             custom = saved_object["CustomDeck"]["1"]
-            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
+            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 3))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
 
 
