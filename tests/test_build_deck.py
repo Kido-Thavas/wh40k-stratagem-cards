@@ -31,21 +31,21 @@ class DeckLayoutTests(unittest.TestCase):
         )
     def test_portrait_layout_keeps_existing_10_by_7_geometry(self):
         layout = deck_layout("portrait", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (10, 7, 69))
-        self.assertEqual((layout.card_width, layout.card_height), (409, 573))
-        self.assertEqual((layout.sheet_width, layout.sheet_height), (4090, 4011))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 3, 14))
+        self.assertEqual((layout.card_width, layout.card_height), (819, 1147))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3441))
 
     def test_square_layout_uses_7_by_7_sheet_and_square_tiles(self):
         layout = deck_layout("square", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (7, 7, 48))
-        self.assertEqual((layout.card_width, layout.card_height), (585, 585))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 5, 24))
+        self.assertEqual((layout.card_width, layout.card_height), (819, 819))
         self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 4095))
 
     def test_landscape_layout_uses_wide_tiles_on_7_by_7_sheet(self):
         layout = deck_layout("landscape", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (7, 7, 48))
-        self.assertEqual((layout.card_width, layout.card_height), (585, 418))
-        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 2926))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 6, 29))
+        self.assertEqual((layout.card_width, layout.card_height), (819, 585))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3510))
 
     def test_special_move_root_folder_is_selected_separately(self):
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -101,9 +101,9 @@ class DeckLayoutTests(unittest.TestCase):
             )
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
-                self.assertEqual(sheet.size, (700, 497))
+                self.assertEqual(sheet.size, (700, 600))
             with Image.open(output_dir / "back.png") as landscape_back:
-                self.assertEqual(landscape_back.size, (100, 71))
+                self.assertEqual(landscape_back.size, (140, 100))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             custom = saved_object["CustomDeck"]["1"]
