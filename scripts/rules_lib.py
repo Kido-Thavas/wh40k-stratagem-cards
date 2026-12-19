@@ -41,7 +41,7 @@ def html_to_blocks(s,keep_examples=False):
     s=re.sub(r"<table.*?</table>",table,s,flags=re.S)
     s=re.sub(r'<span class="kwb[^"]*">(.*?)</span>',lambda m:"**"+m.group(1).strip().upper()+"**",s,flags=re.S)
     s=re.sub(r"</?(b|strong)>","**",s)
-    s=re.sub(r"<li[^>]*>","\n• ",s);s=re.sub(r"<br\s*/?>","\n",s);s=re.sub(r"</(ul|ol|div|p|tr)>","\n",s)
+    s=re.sub(r"<li[^>]*>","\n• ",s);s=re.sub(r"<br\s*/?>","\n",s);s=re.sub(r"</(ul|ol|div|p|tr|h[1-6])>","\n",s)
     s=re.sub(r"<[^>]+>","",s);s=html.unescape(s);s=re.sub(r"\*\*\s*\*\*"," ",s)
     out=[]
     for ln in s.split("\n"):
