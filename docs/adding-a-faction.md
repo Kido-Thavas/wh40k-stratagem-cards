@@ -8,14 +8,16 @@
    ```bash
    python scripts/build_faction.py <faction-slug>
    ```
-   This creates a stratagem deck in `decks/<faction-slug>/` and a separate army-rules, detachment-rules and enhancements deck in `decks/<faction-slug>-rules/`. Check the build output for generated card counts; an empty selection now stops with an error instead of creating an empty deck. All faction backs are in `backs/`.
+   This creates all outputs under one faction folder: `decks/<faction-slug>/stratagems/` for stratagems,
+`decks/<faction-slug>/rules/` for army rules, detachment rules and enhancements, and
+`decks/<faction-slug>/special-moves/` for square Special Move Type cards when present. Check the build output for generated card counts; an empty selection now stops with an error instead of creating an empty deck. All faction backs are in `backs/`.
 5. Set the faction's `"status"` to `"cards-done"` in `data/factions.json`, run `python scripts/status.py` and update the README table.
 6. Commit `sources/`, `decks/`, `backs/`, `data/`. Do not commit `cards/*.png` (git-ignored).
 
 ## Data files
 - `data/source/cards_11e.json`: full 11th Edition stratagem export (flavour text, when/target/effect, detachment).
 - `data/stratagems/<faction>.json`: the same data split per faction and detachment.
-- Deck JSON (`decks/<faction>/<faction>.tts.json`) cards carry the full rules text in their Description, so hovering a card in TTS shows it.
+- Deck JSON (`decks/<faction>/stratagems/<faction>.tts.json`) cards carry the full rules text in their Description, so hovering a card in TTS shows it.
 `scripts/scaffold.py` now builds `cards/<faction>/<detachment>/` folders for every detachment.
 
 ## Card folders
@@ -36,8 +38,8 @@ python scripts/make_rules_cards.py --all --height 2048               # everythin
 python scripts/build_deck.py necrons-rules --cards cards/necrons --kinds army-rule,detachment-rule,enhancements --back necrons
 ```
 Card styles: army rule (teal, ARMY tag), detachment rule (purple, DP cost + force disposition footer),
-enhancement (gold, points cost, UPGRADE / LEADER info). `build_faction.py` runs this step and packages those cards separately in `decks/<faction>-rules/`. Add `--include-boarding` for Boarding Actions items.
+enhancement (gold, points cost, UPGRADE / LEADER info). `build_faction.py` runs this step and packages those cards in `decks/<faction>/rules/`. Add `--include-boarding` for Boarding Actions items.
 Update the CSVs from https://wahapedia.ru/wh40k11ed/the-rules/data-export/ whenever rules change.
 
 ## Card backs
-Final coloured backs are in `backs/<slug>.png`. To change one, replace the PNG (about 1512x2112) and re-run `build_deck.py <slug>`, or resize it to `decks/<slug>/back.jpg` (409x573).
+Final coloured backs are in `backs/<slug>.png`. To change one, replace the PNG (about 1512x2112) and re-run `build_deck.py <slug>`, or resize it to `decks/<slug>/stratagems/back.png` (409x573).
