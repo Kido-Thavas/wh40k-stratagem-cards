@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build TTS decks from rendered faction cards.
 
-Portrait decks use a 10x7 sheet (69 cards; the last slot is reserved).
-Square decks use a 7x7 sheet (48 cards; the last slot is reserved), producing
-a 4095x4095 sheet at the default 4096px width. Landscape decks use 7x7 tiles.
+High-detail sheets keep every texture within TTS's recommended 4096px limit.
+Portrait decks use 5x3 tiles (14 cards), square decks use 5x5 (24 cards),
+and landscape decks use 5x6 (29 cards), reserving the final slot on each sheet.
 """
 from __future__ import annotations
 
@@ -40,12 +40,14 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     """Return exact TTS tile and sheet geometry for supported card shapes."""
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
+    # Fewer cards per sheet give each card roughly twice the pixel width
+    # while keeping both sheet dimensions at or below 4096px.
     if shape == "portrait":
-        columns, rows, ratio = 10, 7, 252 / 180
+        columns, rows, ratio = 5, 3, 252 / 180
     elif shape == "square":
-        columns, rows, ratio = 7, 7, 1.0
+        columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
-        columns, rows, ratio = 7, 7, 180 / 252
+        columns, rows, ratio = 5, 6, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -402,7 +404,7 @@ def main() -> None:
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
         default="portrait", choices=["portrait", "square", "landscape"],
-        help="portrait 10x7, or square/landscape 7x7 deck",
+        help="high-detail portrait 5x3, square 5x5, or landscape 5x6 deck",
     )
     args = parser.parse_args()
 
