@@ -1,7 +1,7 @@
 # Warhammer 40,000 11th Edition Stratagem Cards for Tabletop Simulator
 
-4K portrait stratagem and rules cards (2.5:3.5), square Special Move Type cards, faction backs and TTS deck sheets.
-Card text is rendered at high resolution rather than upscaled.
+4K portrait stratagem and rules cards (2.5:3.5), square Special Move Type cards, faction backs and **lossless PNG TTS deck sheets**.
+Card text is rendered at high resolution rather than upscaled; PNG is the default sheet format to avoid JPEG compression blur.
 
 > Unofficial fan project. Warhammer 40,000 and all associated rules text are (c) Games Workshop.
 > Not endorsed by Games Workshop. Scripts are MIT; card content remains GW's IP.
@@ -52,11 +52,13 @@ Every push and pull request runs the CI workflow: unit tests, Python compilation
 JSON validation, and a 2048 px Core smoke build.
 
 Use **Actions > Build faction > Run workflow** for an on-demand faction build.
-Choose a faction slug from `data/factions.json`, a card height, and whether to
+Choose a faction slug from `data/factions.json`, a card height, the image format (PNG is recommended), and whether to
 include rules, enhancements and special moves. The workflow uploads the generated deck folders
 as an artifact and opens a deck-publication pull request. Merge that pull request to publish the
-TTS sheets, backs and saved-object JSON to the main branch; the JSON's raw image URLs only work
-after publication. Full-resolution source card PNGs remain git-ignored.
+TTS PNG sheets, backs and saved-object JSON to the main branch; the JSON's raw image URLs only work
+after publication. JPG remains available as a smaller optional format. Cards are filed by their
+Wahapedia detachment and the generated TTS card names include the detachment in brackets.
+Full-resolution source card PNGs remain git-ignored.
 
 ## Status
 Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 2026-10-21). Every faction's detachments and stratagems are listed in `data/factions.json` and `data/stratagems/<faction>.json`.

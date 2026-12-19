@@ -15,6 +15,14 @@ on:
         options:
           - "4096"
           - "2048"
+      image_format:
+        description: TTS sheet format (PNG is lossless; JPG is smaller)
+        required: true
+        default: "png"
+        type: choice
+        options:
+          - "png"
+          - "jpg"
       include_rules:
         description: Build rules and enhancement cards
         required: true
@@ -75,9 +83,10 @@ jobs:
         env:
           FACTION: ${{ steps.validate.outputs.slug }}
           HEIGHT: ${{ inputs.height }}
+          IMAGE_FORMAT: ${{ inputs.image_format }}
           INCLUDE_RULES: ${{ inputs.include_rules }}
         run: |
-          args=( "$FACTION" --height "$HEIGHT" )
+          args=( "$FACTION" --height "$HEIGHT" --format "$IMAGE_FORMAT" )
           if [ "$INCLUDE_RULES" != "true" ]; then
             args+=( --no-rules )
           fi

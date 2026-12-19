@@ -21,10 +21,19 @@ def index_rendered_files(
         indexed_title = title
         if len(paths) > 1:
             indexed_title = f"{title} (Part {index}/{len(paths)})"
-        entries.append({
+        entry = {
             "file": path.relative_to(root).as_posix(),
             "kind": kind,
             "title": indexed_title,
             "context": context,
-        })
+        }
+        if kind == "detachment":
+            prefix = "Detachment Rule – "
+            if context.startswith(prefix):
+                entry["detachment_name"] = context[len(prefix):].strip()
+        elif kind == "enhancement":
+            prefix = "Enhancement – "
+            if context.startswith(prefix):
+                entry["detachment_name"] = context[len(prefix):].strip()
+        entries.append(entry)
     return entries

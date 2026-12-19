@@ -19,6 +19,7 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("slug")
     parser.add_argument("--height", default="4096")
+    parser.add_argument("--format", choices=("png", "jpg"), default="png")
     parser.add_argument("--user", default="Kido-Thavas")
     parser.add_argument("--repo", default="wh40k-stratagem-cards")
     parser.add_argument(
@@ -44,11 +45,12 @@ def main(argv: list[str] | None = None) -> None:
     if source_pdf:
         run(
             "extract_cards.py", str(source_pdf), f"../cards/{args.slug}",
-            "--height", args.height,
+            "--height", args.height, "--strict",
         )
         run(
             "build_deck.py", args.slug,
             "--base-url", f"{base_url}/{args.slug}",
+            "--format", args.format,
         )
     else:
         group = factions[args.slug]["group"].lower()
@@ -68,6 +70,7 @@ def main(argv: list[str] | None = None) -> None:
         "--kinds", "army-rule,detachment-rule,enhancements",
         "--back", args.slug,
         "--base-url", f"{base_url}/{args.slug}-rules",
+        "--format", args.format,
     )
 
     special_move_dir = ROOT / "cards" / args.slug / "special-move-types"
@@ -80,6 +83,7 @@ def main(argv: list[str] | None = None) -> None:
             "--back", args.slug,
             "--shape", "square",
             "--base-url", f"{base_url}/{args.slug}-special-moves",
+            "--format", args.format,
         )
 
     print("done:", args.slug)

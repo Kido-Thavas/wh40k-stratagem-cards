@@ -10,12 +10,13 @@ from __future__ import annotations
 import argparse
 import json
 import pathlib
+import re
 import statistics
 from dataclasses import dataclass
 
 from PIL import Image, ImageOps
 
-from common import ROOT
+from common import ROOT, slugify
 
 
 @dataclass(frozen=True)
@@ -76,15 +77,17 @@ def collect_card_files(
     cards_dir: pathlib.Path,
     kinds: set[str],
     detachment: str | None = None,
+    detachment_order: dict[str, int] | None = None,
 ) -> list[pathlib.Path]:
-    """Find and consistently order PNGs matching the requested deck kinds."""
-    order = {
+    """Find cards, grouped by the faction export's detachment order."""
+    kind_order = {
         "army-rule": 0,
         "special-move-types": 1,
         "detachment-rule": 2,
         "stratagems": 3,
         "enhancements": 4,
     }
+    detachment_order = detachment_order or {}
     found = []
     for path in cards_dir.rglob("*.png"):
         group, kind, filename = card_parts(path, cards_dir)
@@ -92,8 +95,90 @@ def collect_card_files(
             continue
         if detachment is not None and group != detachment:
             continue
-        found.append((group != "", group, order.get(kind, 99), filename, path))
+        found.append((
+            group != "",
+            detachment_order.get(group, len(detachment_order)),
+            group,
+            kind_order.get(kind, 99),
+            filename.casefold(),
+            path,
+        ))
     return [item[-1] for item in sorted(found)]
+
+
+def load_detachment_catalog(deck_slug: str) -> tuple[dict[str, str], dict[str, int]]:
+    """Read canonical detachment display names and ordering from the faction export."""
+    faction_slug = deck_slug
+    for suffix in ("-special-moves", "-rules"):
+        if faction_slug.endswith(suffix):
+            faction_slug = faction_slug[:-len(suffix)]
+            break
+    source = ROOT / "data" / "stratagems" / f"{faction_slug}.json"
+    if not source.is_file():
+        return {}, {}
+    with source.open(encoding="utf-8") as handle:
+        data = json.load(handle)
+    names: dict[str, str] = {}
+    order: dict[str, int] = {}
+    for index, detachment in enumerate(data.get("detachments", [])):
+        name = str(detachment.get("name", "")).strip()
+        if not name:
+            continue
+        key = slugify(name)
+        names[key] = name
+        order[key] = index
+    return names, order
+
+
+def load_card_detachment_names(
+    cards_dir: pathlib.Path,
+    detachment_names: dict[str, str],
+) -> dict[str, str]:
+    """Load a display detachment name for each indexed rendered card."""
+    result: dict[str, str] = {}
+    context_pattern = re.compile(
+        r"^(?:Detachment Rule|Enhancement)\s*[–—-]\s*(.+)$",
+        flags=re.IGNORECASE,
+    )
+    for index_file in cards_dir.glob("index*.json"):
+        with index_file.open(encoding="utf-8") as handle:
+            entries = json.load(handle)
+        for entry in entries:
+            relative = entry.get("file")
+            if not relative:
+                continue
+            name = entry.get("detachment_name")
+            if not name and entry.get("detachment"):
+                detachment_key = str(entry["detachment"])
+                name = detachment_names.get(
+                    detachment_key,
+                    detachment_key.replace("-", " ").title(),
+                )
+            if not name:
+                context = str(entry.get("context", "")).strip()
+                match = context_pattern.match(context)
+                if match:
+                    name = match.group(1).strip()
+            if name:
+                result[relative] = str(name)
+    return result
+
+
+def remove_stale_deck_outputs(output_dir: pathlib.Path, slug: str) -> None:
+    """Remove obsolete JPEG/PNG sheets and backs before writing a fresh deck."""
+    if not output_dir.exists():
+        return
+    for path in output_dir.iterdir():
+        if not path.is_file():
+            continue
+        is_sheet = (
+            path.stem.startswith(f"{slug}_")
+            and path.suffix.lower() in {".jpg", ".png"}
+        )
+        if is_sheet or path.name in {
+            "back.jpg", "back.png", f"{slug}.tts.json",
+        }:
+            path.unlink()
 
 
 def load_card_titles(cards_dir: pathlib.Path) -> dict[str, str]:
@@ -159,15 +244,22 @@ def build_deck(
     base_url: str,
     *,
     sheet_width: int = 4096,
-    image_format: str = "jpg",
+    image_format: str = "png",
     shape: str = "portrait",
     detachment: str | None = None,
+    detachment_order: dict[str, int] | None = None,
 ) -> pathlib.Path:
     """Build all image sheets, the correctly shaped back, and saved-object JSON."""
     if image_format not in {"jpg", "png"}:
         raise ValueError("image format must be jpg or png")
     layout = deck_layout(shape, sheet_width)
-    files = collect_card_files(cards_dir, kinds, detachment)
+    detachment_names, canonical_order = load_detachment_catalog(slug)
+    files = collect_card_files(
+        cards_dir,
+        kinds,
+        detachment,
+        detachment_order if detachment_order is not None else canonical_order,
+    )
     if not files:
         selection = f" for detachment '{detachment}'" if detachment else ""
         raise SystemExit(
@@ -176,7 +268,9 @@ def build_deck(
         )
 
     titles = load_card_titles(cards_dir)
+    card_detachments = load_card_detachment_names(cards_dir, detachment_names)
     output_dir.mkdir(parents=True, exist_ok=True)
+    remove_stale_deck_outputs(output_dir, slug)
     deck_ids: list[int] = []
     contained_objects: list[dict] = []
     custom_decks: dict[str, dict] = {}
@@ -199,9 +293,20 @@ def build_deck(
             card_id = sheet_number * 100 + index
             deck_ids.append(card_id)
             relative = card_path.relative_to(cards_dir).as_posix()
+            nickname = titles.get(relative, card_path.stem)
+            detachment_name = card_detachments.get(relative)
+            if not detachment_name:
+                detachment_slug, _, _ = card_parts(card_path, cards_dir)
+                if detachment_slug:
+                    detachment_name = detachment_names.get(
+                        detachment_slug,
+                        detachment_slug.replace("-", " ").title(),
+                    )
+            if detachment_name:
+                nickname = f"{nickname} [{detachment_name}]"
             contained_objects.append({
                 "Name": "CardCustom",
-                "Nickname": titles.get(relative, card_path.stem),
+                "Nickname": nickname,
                 "CardID": card_id,
                 "Transform": {
                     "posX": 0, "posY": 0, "posZ": 0,
@@ -270,7 +375,7 @@ def main() -> None:
     parser.add_argument("slug")
     parser.add_argument("--base-url", default="https://CHANGE.ME/decks")
     parser.add_argument("--sheet-width", type=int, default=4096)
-    parser.add_argument("--format", default="jpg", choices=["jpg", "png"])
+    parser.add_argument("--format", default="png", choices=["png", "jpg"])
     parser.add_argument("--cards", default=None)
     parser.add_argument("--back", default=None)
     parser.add_argument("--kinds", default="stratagems")
