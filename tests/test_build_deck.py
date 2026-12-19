@@ -135,6 +135,10 @@ class DeckLayoutTests(unittest.TestCase):
             Image.new("RGB", (180, 252), (28, 24, 13)).save(back_path)
 
             output_dir = root / "decks" / "test-faction"
+            output_dir.mkdir(parents=True)
+            Image.new("RGB", (80, 80), (0, 0, 0)).save(output_dir / "test-faction_01.jpg")
+            Image.new("RGB", (80, 80), (0, 0, 0)).save(output_dir / "back.jpg")
+            (output_dir / "test-faction.tts.json").write_text("stale", encoding="utf-8")
             json_path = build_deck(
                 "test-faction",
                 cards_dir,
@@ -152,6 +156,8 @@ class DeckLayoutTests(unittest.TestCase):
                 self.assertEqual(sheet.format, "PNG")
                 self.assertEqual(sheet.size, (700, 686))
             self.assertTrue((output_dir / "back.png").is_file())
+            self.assertFalse((output_dir / "test-faction_01.jpg").exists())
+            self.assertFalse((output_dir / "back.jpg").exists())
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             self.assertEqual(
