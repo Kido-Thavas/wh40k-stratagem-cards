@@ -2,7 +2,7 @@
  "ObjectStates": [
   {
    "Name": "DeckCustom",
-   "Nickname": "adeptus-custodes stratagems",
+   "Nickname": "adeptus-custodes rules",
    "Transform": {
     "posX": 0,
     "posY": 1,
@@ -63,12 +63,16 @@
     145,
     146,
     147,
-    148
+    148,
+    149,
+    150,
+    151,
+    152
    ],
    "CustomDeck": {
     "1": {
-     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/adeptus-custodes_01.png",
-     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/back.png",
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/rules/adeptus-custodes-rules_01.png",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/rules/back.png",
      "NumWidth": 10,
      "NumHeight": 7,
      "BackIsHidden": true,
@@ -79,7 +83,7 @@
    "ContainedObjects": [
     {
      "Name": "CardCustom",
-     "Nickname": "MANOEUVRE AND FIRE [Aquilan Shield]",
+     "Nickname": "Martial Ka\u2019tah",
      "CardID": 100,
      "Transform": {
       "posX": 0,
@@ -95,7 +99,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "RAPID REACTIONS [Aquilan Shield]",
+     "Nickname": "CONSERVAI",
      "CardID": 101,
      "Transform": {
       "posX": 0,
@@ -111,7 +115,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "TIP OF THE TALON [Aquilan Shield]",
+     "Nickname": "CALISTUS",
      "CardID": 102,
      "Transform": {
       "posX": 0,
@@ -127,7 +131,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "DUTY UNTO DEATH [Auric Champions]",
+     "Nickname": "SALVUS",
      "CardID": 103,
      "Transform": {
       "posX": 0,
@@ -143,7 +147,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "GILDED CHAMPION [Auric Champions]",
+     "Nickname": "DACATARAI",
      "CardID": 104,
      "Transform": {
       "posX": 0,
@@ -159,7 +163,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "BLADES OF THE VIGILATORS [Black Ship Guardians]",
+     "Nickname": "KAPTARIS",
      "CardID": 105,
      "Transform": {
       "posX": 0,
@@ -175,7 +179,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "CORNERED PREY [Black Ship Guardians]",
+     "Nickname": "RENDAX",
      "CardID": 106,
      "Transform": {
       "posX": 0,
@@ -191,7 +195,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "FOCUSED FEAR [Black Ship Guardians]",
+     "Nickname": "Daughters of the Abyss",
      "CardID": 107,
      "Transform": {
       "posX": 0,
@@ -207,7 +211,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PUNISHMENT OF THE PROSECUTORS [Black Ship Guardians]",
+     "Nickname": "Anathema Psykana",
      "CardID": 108,
      "Transform": {
       "posX": 0,
@@ -223,7 +227,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "GOLDEN LIGHT OF THE MOIRAIDES [Dread Host]",
+     "Nickname": "Aquila Commander",
      "CardID": 109,
      "Transform": {
       "posX": 0,
@@ -239,7 +243,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "LIGHTNING WRATH [Dread Host]",
+     "Nickname": "Aegis of the Emperor",
      "CardID": 110,
      "Transform": {
       "posX": 0,
@@ -255,7 +259,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PRETERNATURAL RAPIDITY [Dread Host]",
+     "Nickname": "Gilded Guardians [Aquilan Shield]",
      "CardID": 111,
      "Transform": {
       "posX": 0,
@@ -271,7 +275,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "BEARERS OF HIS LIGHT [Emissaries Imperatus]",
+     "Nickname": "Not a Shell Wasted [Aquilan Shield]",
      "CardID": 112,
      "Transform": {
       "posX": 0,
@@ -287,7 +291,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SELFLESS SERVICE [Emissaries Imperatus]",
+     "Nickname": "Pareldor's Caducatrix [Aquilan Shield]",
      "CardID": 113,
      "Transform": {
       "posX": 0,
@@ -303,7 +307,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SLAYERS OF NIGHTMARES [Emissaries Imperatus]",
+     "Nickname": "Assemblage of Might [Auric Champions]",
      "CardID": 114,
      "Transform": {
       "posX": 0,
@@ -319,7 +323,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IMPENETRABLE BASTION [Emperor\u2019s Chosen]",
+     "Nickname": "Shroud of the Hidden Blade [Auric Champions]",
      "CardID": 115,
      "Transform": {
       "posX": 0,
@@ -335,7 +339,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IN AURAMITE CLAD [Emperor\u2019s Chosen]",
+     "Nickname": "Superior Creation [Auric Champions]",
      "CardID": 116,
      "Transform": {
       "posX": 0,
@@ -351,7 +355,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUPERHUMAN FOCUS [Emperor\u2019s Chosen]",
+     "Nickname": "Inspirational Exemplar [Auric Champions]",
      "CardID": 117,
      "Transform": {
       "posX": 0,
@@ -367,7 +371,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ADVANCED STABILISERS [Grav-Assault Force]",
+     "Nickname": "Instruments of the Emperor\u2019s Wrath [Dread Host]",
      "CardID": 118,
      "Transform": {
       "posX": 0,
@@ -383,7 +387,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INEVITABLE ANNIHILATION [Grav-Assault Force]",
+     "Nickname": "Flawless Bladework [Dread Host]",
      "CardID": 119,
      "Transform": {
       "posX": 0,
@@ -399,7 +403,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "VICTORY BEFORE DEATH [Grav-Assault Force]",
+     "Nickname": "Auric Exemplar [Dread Host]",
      "CardID": 120,
      "Transform": {
       "posX": 0,
@@ -415,7 +419,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IN AURAMITE CLAD [Guardians of the Throne]",
+     "Nickname": "Heralds of the Throne [Emissaries Imperatus]",
      "CardID": 121,
      "Transform": {
       "posX": 0,
@@ -431,7 +435,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PRIME TARGET [Guardians of the Throne]",
+     "Nickname": "Edge of the Blade [Emissaries Imperatus]",
      "CardID": 122,
      "Transform": {
       "posX": 0,
@@ -447,7 +451,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SHIELD OF HONOUR [Guardians of the Throne]",
+     "Nickname": "Auriferous Orb [Emissaries Imperatus]",
      "CardID": 123,
      "Transform": {
       "posX": 0,
@@ -463,7 +467,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUPERHUMAN FOCUS [Guardians of the Throne]",
+     "Nickname": "Magna Imperator [Emperor\u2019s Chosen]",
      "CardID": 124,
      "Transform": {
       "posX": 0,
@@ -479,7 +483,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SWIFT AS THE EAGLE [Guardians of the Throne]",
+     "Nickname": "From the Hall of Armouries [Emperor\u2019s Chosen]",
      "CardID": 125,
      "Transform": {
       "posX": 0,
@@ -495,7 +499,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNLIMITED ENDURANCE [Guardians of the Throne]",
+     "Nickname": "Radiant Mantle [Emperor\u2019s Chosen]",
      "CardID": 126,
      "Transform": {
       "posX": 0,
@@ -511,7 +515,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "AVENGE THE FALLEN [Honoured Companions]",
+     "Nickname": "Flare Shields [Grav-Assault Force]",
      "CardID": 127,
      "Transform": {
       "posX": 0,
@@ -527,7 +531,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "EMPEROR'S DOMAIN [Honoured Companions]",
+     "Nickname": "Anti-gravitic Mobility [Grav-Assault Force]",
      "CardID": 128,
      "Transform": {
       "posX": 0,
@@ -543,7 +547,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SWIFT AS THE EAGLE [Honoured Companions]",
+     "Nickname": "Combat Deployment [Grav-Assault Force]",
      "CardID": 129,
      "Transform": {
       "posX": 0,
@@ -559,7 +563,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "FURY OF THE EMPEROR [Lions of the Emperor]",
+     "Nickname": "Martial Mastery [Guardians of the Throne]",
      "CardID": 130,
      "Transform": {
       "posX": 0,
@@ -575,7 +579,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNLEASH THE LIONS [Lions of the Emperor]",
+     "Nickname": "Bane of Abominations [Guardians of the Throne]",
      "CardID": 131,
      "Transform": {
       "posX": 0,
@@ -591,7 +595,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "VIGIL UNENDING [Lions of the Emperor]",
+     "Nickname": "Emperor's Light [Guardians of the Throne]",
      "CardID": 132,
      "Transform": {
       "posX": 0,
@@ -607,7 +611,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "HONOURED INTERRED [Might of the Moritoi]",
+     "Nickname": "Castellan's Mark [Guardians of the Throne]",
      "CardID": 133,
      "Transform": {
       "posX": 0,
@@ -623,7 +627,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNCEASING ONSLAUGHT [Might of the Moritoi]",
+     "Nickname": "Eagle's Eye [Guardians of the Throne]",
      "CardID": 134,
      "Transform": {
       "posX": 0,
@@ -639,7 +643,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "UNSTOPPABLE MOMENTUM [Might of the Moritoi]",
+     "Nickname": "Companion\u2019s Watch [Honoured Companions]",
      "CardID": 135,
      "Transform": {
       "posX": 0,
@@ -655,7 +659,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ANATHEMA BLADEMASTERY [Null Maiden Vigil]",
+     "Nickname": "Arae-Shrike [Honoured Companions]",
      "CardID": 136,
      "Transform": {
       "posX": 0,
@@ -671,7 +675,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PSY-CHAFF VOLLEY [Null Maiden Vigil]",
+     "Nickname": "Celeritous Sentries [Honoured Companions]",
      "CardID": 137,
      "Transform": {
       "posX": 0,
@@ -687,7 +691,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "PURGATION SWEEP [Null Maiden Vigil]",
+     "Nickname": "On Gilded Wings [Lions of the Emperor]",
      "CardID": 138,
      "Transform": {
       "posX": 0,
@@ -703,7 +707,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "GRIM RESPONSIBILITY [Shadowkeepers]",
+     "Nickname": "Lightning Descent [Lions of the Emperor]",
      "CardID": 139,
      "Transform": {
       "posX": 0,
@@ -719,7 +723,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INDOMITABLE GUARDIANS [Shadowkeepers]",
+     "Nickname": "Leonine Ferocity [Lions of the Emperor]",
      "CardID": 140,
      "Transform": {
       "posX": 0,
@@ -735,7 +739,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "NO ESCAPE [Shadowkeepers]",
+     "Nickname": "Moritoi Ancients [Might of the Moritoi]",
      "CardID": 141,
      "Transform": {
       "posX": 0,
@@ -751,7 +755,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "AT SPEAR'S LENGTH [Solar Watch]",
+     "Nickname": "Memento Moritoi (one per army) [Might of the Moritoi]",
      "CardID": 142,
      "Transform": {
       "posX": 0,
@@ -767,7 +771,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "GRAVIMETRIC GRENADE [Solar Watch]",
+     "Nickname": "Augury Uplink (one per army) [Might of the Moritoi]",
      "CardID": 143,
      "Transform": {
       "posX": 0,
@@ -783,7 +787,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INEXORABLE [Solar Watch]",
+     "Nickname": "Silent Sisterhood [Null Maiden Vigil]",
      "CardID": 144,
      "Transform": {
       "posX": 0,
@@ -799,7 +803,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "ARTIFICER ROUNDS [Voyagers in Darkness]",
+     "Nickname": "Oblivion Knight [Null Maiden Vigil]",
      "CardID": 145,
      "Transform": {
       "posX": 0,
@@ -815,7 +819,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "AURIC STORM [Voyagers in Darkness]",
+     "Nickname": "Huntress' Eye [Null Maiden Vigil]",
      "CardID": 146,
      "Transform": {
       "posX": 0,
@@ -831,7 +835,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "BREACHING BEHEMOTHS [Voyagers in Darkness]",
+     "Nickname": "Wardens of the Dark Cells [Shadowkeepers]",
      "CardID": 147,
      "Transform": {
       "posX": 0,
@@ -847,8 +851,72 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "INESCAPABLE VENGEANCE [Voyagers in Darkness]",
+     "Nickname": "Unstoppable Destroyer [Shadowkeepers]",
      "CardID": 148,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "Genalchemic Warding [Shadowkeepers]",
+     "CardID": 149,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "Talon Sortie [Solar Watch]",
+     "CardID": 150,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "Sally Forth [Solar Watch]",
+     "CardID": 151,
+     "Transform": {
+      "posX": 0,
+      "posY": 0,
+      "posZ": 0,
+      "rotX": 0,
+      "rotY": 180,
+      "rotZ": 180,
+      "scaleX": 1,
+      "scaleY": 1,
+      "scaleZ": 1
+     }
+    },
+    {
+     "Name": "CardCustom",
+     "Nickname": "Auric Eagle [Solar Watch]",
+     "CardID": 152,
      "Transform": {
       "posX": 0,
       "posY": 0,

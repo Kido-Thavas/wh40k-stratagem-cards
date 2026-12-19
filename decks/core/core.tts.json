@@ -71,7 +71,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 1CP\nWHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight .\nTARGET: That CHARACTER unit.\nEFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability."
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight .\nTARGET: That CHARACTER unit.\nEFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model\u2019s melee weapons have the [PRECISION] ability."
     },
     {
      "Name": "CardCustom",
@@ -139,7 +139,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Movement phase.\nTARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT ).\nEFFECT: Your unit makes an ingress move (20.04).\nRESTRICTIONS: You cannot use this stratagem during the first battle round."
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent\u2019s Movement phase.\nTARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT ).\nEFFECT: Your unit makes an ingress move (20.04).\nRESTRICTIONS: You cannot use this stratagem during the first battle round."
     },
     {
      "Name": "CardCustom",
@@ -156,7 +156,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Movement phase.\nTARGET: One friendly unengaged unit (excluding TITANIC units).\nEFFECT: Your unit shoots using snap shooting ."
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent\u2019s Movement phase.\nTARGET: One friendly unengaged unit (excluding TITANIC units).\nEFFECT: Your unit shoots using snap shooting ."
     },
     {
      "Name": "CardCustom",
@@ -190,7 +190,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 1CP\nWHEN: Start of your opponent’s Shooting phase.\nTARGET: One friendly SMOKE unit.\nEFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08)."
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: Start of your opponent\u2019s Shooting phase.\nTARGET: One friendly SMOKE unit.\nEFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08)."
     },
     {
      "Name": "CardCustom",
@@ -207,7 +207,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent’s Charge phase.\nTARGET: One friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER / WALKER unit.\nEFFECT: Resolve a charge with your unit (11.02). While doing so, before making the charge roll , you must select one of the following modes:"
+     "Description": "Core | Core Stratagem | 1CP\nWHEN: End of your opponent\u2019s Charge phase.\nTARGET: One friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER / WALKER unit.\nEFFECT: Resolve a charge with your unit (11.02). While doing so, before making the charge roll , you must select one of the following modes:"
     },
     {
      "Name": "CardCustom",
@@ -224,7 +224,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Core | Core Stratagem | 2CP\nWHEN: Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One friendly unit that is eligible to fight .\nEFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04)."
+     "Description": "Core | Core Stratagem | 2CP\nWHEN: Fight step of your opponent\u2019s Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One friendly unit that is eligible to fight .\nEFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04)."
     }
    ]
   }
