@@ -6,6 +6,7 @@
   "scripts": {
     "setup": "playwright install chromium",
     "cards": "node build-cards.mjs",
+    "build": "vite build",
     "dev": "vite"
   },
   "dependencies": {
