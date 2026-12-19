@@ -9,6 +9,7 @@ army and detachment abilities readable instead of flattening every sub-rule.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import pathlib
 import re
@@ -28,7 +29,13 @@ ALIAS = {"imperial-agents": "agents-of-the-imperium"}
 
 
 def rd(filename: str) -> list[dict[str, str]]:
-    return read_pipe_csv(SRC / f"{filename}.csv")
+    path = SRC / f"{filename}.csv"
+    if filename in {"Abilities", "Detachment_abilities", "Detachments"}:
+        return read_pipe_csv(path)
+    # Enhancements.csv and Factions.csv use different ID layouts, so their
+    # rows do not match the nine-digit record-start marker used above.
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="|"))
 
 
 def main() -> None:
