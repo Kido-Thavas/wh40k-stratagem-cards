@@ -7,14 +7,14 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 REGULAR = (
+    "/usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-Regular.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
-    "/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/RobotoCondensed-Regular.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed.ttf",
     "C:/Windows/Fonts/arial.ttf",
 )
 BOLD = (
+    "/usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-    "/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/RobotoCondensed-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
     "C:/Windows/Fonts/arialbd.ttf",
 )
@@ -171,7 +171,7 @@ def render_special_move_card(move, output: str | Path, *, height: int = 4096) ->
     rail_left, rail_right = round(width * 0.835), round(width * 0.992)
     margin = round(width * 0.020)
     intro_y = round(height * 0.128)
-    intro_size = round(height * 0.0205)
+    intro_size = round(height * 0.0225)
     intro_regular, intro_bold = _font(REGULAR, intro_size), _font(BOLD, intro_size)
     for block in move.intro:
         intro_y = _draw_inline(draw, block, left_x, intro_y, left_right - left_x - margin,
@@ -213,11 +213,11 @@ def render_special_move_card(move, output: str | Path, *, height: int = 4096) ->
     draw = ImageDraw.Draw(image)
     draw.rectangle((left_right, body_top, rail_left - 1, body_bottom), fill=DIVIDER)
 
-    body_size = round(height * 0.0235)
+    body_size = round(height * 0.0258)
     regular, bold = _font(REGULAR, body_size), _font(BOLD, body_size)
     label_font = _font(BOLD, round(body_size * 1.08))
     line_height = round(height * 0.043)
-    text_width = left_right - left_x - margin * 2 - round(width * 0.014)
+    text_width = round((left_right - left_x - margin * 2 - round(width * 0.014)) * 0.95)
     body_height = body_bottom - body_top
     weights = {
         "SET-UP DISTANCE": 0.072, "MAXIMUM DISTANCE": 0.072,
