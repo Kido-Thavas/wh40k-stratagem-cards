@@ -19,8 +19,8 @@
    ],
    "CustomDeck": {
     "1": {
-     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.jpg",
-     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes-special-moves/back.jpg",
+     "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png",
+     "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes-special-moves/back.png",
      "NumWidth": 7,
      "NumHeight": 7,
      "BackIsHidden": true,
