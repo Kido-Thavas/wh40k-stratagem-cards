@@ -131,7 +131,7 @@ def main():
             old = out / f"{source_n:02d}_{old_slug}.png"
             det, detachment_name, full = pick(source_title, names, used)
             if not full:
-                unsorted.append(title)
+                unsorted.append(source_title)
                 continue
             n += 1
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
@@ -150,7 +150,10 @@ def main():
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
             im = page.render(scale=scale, crop=(l, ph - b, page.get_size()[0] - rr, t)).to_pil().convert("RGB")
-            im = im.resize((width, a.height), Image.LANCZOS)\n            restore_title(im, title)\n            im.save(fn, optimize=True)
+            im = im.resize((width, a.height), Image.LANCZOS)
+            if title_was_truncated:
+                restore_title(im, title)
+            im.save(fn, optimize=True)
             print(fn.name, flush=True)
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
