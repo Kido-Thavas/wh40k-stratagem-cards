@@ -1,71 +1,275 @@
 #!/usr/bin/env python3
-"""Army rule, detachment rule and enhancement cards from the Wahapedia CSV export in data/source/wahapedia/.
-  python scripts/make_rules_cards.py necrons emperors-children      # chosen factions
-  python scripts/make_rules_cards.py --all --height 2048            # everything, smaller
-Options: --kinds army,detachment,enhancement   --include-boarding   --height 4096
-Output: cards/<faction>/army-rule/ and cards/<faction>/<detachment>/{detachment-rule,enhancements}/NN_name.png (+ index-rules.json).
-Resumable; cards from the old cards/<faction>/rules/... layout are moved into place."""
-import argparse, csv, io, json, re, pathlib
+"""Generate army, detachment, enhancement, and special-move rule cards.
+
+Wahapedia's pipe-delimited export can contain unquoted line breaks inside HTML
+fields. Use wahapedia_csv.read_pipe_csv so a logical record is never truncated.
+Named str11Wrap panels are emitted as their own cards, which keeps complex
+army and detachment abilities readable instead of flattening every sub-rule.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import pathlib
+import re
+
 import rules_lib as rc
 from common import ROOT, load_factions, slugify
+from rules_index import index_rendered_files
+from special_move_cards import (
+    extract_rule_panels,
+    parse_special_move_types,
+    render_special_move_card,
+)
+from wahapedia_csv import read_pipe_csv
+
 SRC = ROOT / "data/source/wahapedia"
 ALIAS = {"imperial-agents": "agents-of-the-imperium"}
-def rd(f): return list(csv.DictReader(io.StringIO((SRC / f"{f}.csv").read_text(encoding="utf-8-sig")), delimiter="|"))
-def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("slugs", nargs="*"); ap.add_argument("--all", action="store_true")
-    ap.add_argument("--kinds", default="army,detachment,enhancement"); ap.add_argument("--include-boarding", action="store_true")
+
+
+def rd(filename: str) -> list[dict[str, str]]:
+    return read_pipe_csv(SRC / f"{filename}.csv")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slugs", nargs="*")
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--kinds", default="army,detachment,enhancement")
+    ap.add_argument("--include-boarding", action="store_true")
     ap.add_argument("--height", type=int, default=4096)
-    ap.add_argument("--template-pdf", default=str(ROOT / "sources/xenos/necrons/necrons.pdf")); a = ap.parse_args()
-    kinds = set(a.kinds.split(","))
+    ap.add_argument("--template-pdf", default=str(ROOT / "sources/xenos/necrons/necrons.pdf"))
+    args = ap.parse_args()
+
+    kinds = {kind.strip() for kind in args.kinds.split(",") if kind.strip()}
     invalid_kinds = kinds - {"army", "detachment", "enhancement"}
     if invalid_kinds:
         ap.error(f"unknown rule kind(s): {', '.join(sorted(invalid_kinds))}")
-    known_slugs = {f["slug"] for f in load_factions()}
-    unknown_slugs = set(a.slugs) - known_slugs
+    known_slugs = {faction["slug"] for faction in load_factions()}
+    unknown_slugs = set(args.slugs) - known_slugs
     if unknown_slugs:
         ap.error(f"unknown faction slug(s): {', '.join(sorted(unknown_slugs))}")
-    if not a.all and not a.slugs:
+    if not args.all and not args.slugs:
         ap.error("provide one or more faction slugs, or use --all")
-    D, DA, A, E, F = (rd(x) for x in ["Detachments", "Detachment_abilities", "Abilities", "Enhancements", "Factions"])
-    det = {d["id"]: d for d in D}; fslug = {f["id"]: ALIAS.get(slugify(f["name"].replace("’", "'")), slugify(f["name"].replace("’", "'"))) for f in F}
-    fname = {f["id"]: f["name"] for f in F}
-    wanted = {fid for fid, s in fslug.items() if a.all or s in a.slugs}
-    tpl = rc.template(a.template_pdf, 8, 4, a.height)
-    def boarding(did): return det.get(did, {}).get("type") == "Boarding Actions" and not a.include_boarding
-    def leader(e):
-        t = re.sub(r"<[^>]+>", "", e["support_leader"] or "").replace("LEADER:", "").strip(); return [f"**LEADER:** {t}"] if t else []
-    jobs = []   # (faction_id, subdir, kind, title, sub, legend, html, box, footer, chips, extra)
-    for fid in sorted(wanted):
+
+    detachments, detachment_abilities, abilities, enhancements, factions = (
+        rd(name) for name in (
+            "Detachments", "Detachment_abilities", "Abilities", "Enhancements", "Factions"
+        )
+    )
+    detachment_by_id = {item["id"]: item for item in detachments}
+    faction_slug = {
+        item["id"]: ALIAS.get(
+            slugify(item["name"].replace("’", "'")),
+            slugify(item["name"].replace("’", "'")),
+        )
+        for item in factions
+    }
+    faction_name = {item["id"]: item["name"] for item in factions}
+    wanted_ids = {
+        faction_id for faction_id, slug in faction_slug.items()
+        if args.all or slug in args.slugs
+    }
+    template = rc.template(args.template_pdf, 8, 4, args.height)
+
+    def is_boarding(detachment_id: str) -> bool:
+        return (
+            detachment_by_id.get(detachment_id, {}).get("type") == "Boarding Actions"
+            and not args.include_boarding
+        )
+
+    def leader_restriction(enhancement: dict[str, str]) -> list[str]:
+        value = re.sub(
+            r"<[^>]+>", "", enhancement.get("support_leader", "") or ""
+        ).replace("LEADER:", "").strip()
+        return [f"**LEADER:** {value}"] if value else []
+
+    # (faction ID, relative directory, kind, title, subtitle, legend, HTML,
+    #  point box, footer, chips, extra blocks)
+    jobs: list[tuple] = []
+    special_move_jobs: list[tuple] = []
+
+    for faction_id in sorted(wanted_ids):
         if "army" in kinds:
-            for x in A:
-                if x["faction_id"] == fid:
-                    jobs.append((fid, "army-rule", "army", x["name"], "Army Rule – " + fname[fid], x["legend"], x["description"], ("ARMY", ""), None, (), []))
+            for ability in abilities:
+                if ability["faction_id"] != faction_id:
+                    continue
+                if ability["name"].casefold() == "special move types":
+                    intro, moves = parse_special_move_types(ability["description"])
+                    if not moves:
+                        raise SystemExit(
+                            f"{faction_name[faction_id]} Special Move Types has no parsed moves; "
+                            "check that the complete Wahapedia Abilities.csv export was imported"
+                        )
+                    special_move_jobs.extend((faction_id, intro, move) for move in moves)
+                    continue
+
+                intro_html, panels = extract_rule_panels(ability["description"])
+                intro_has_text = bool(rc.html_to_blocks(intro_html))
+                if panels:
+                    if intro_has_text:
+                        jobs.append((
+                            faction_id, "army-rule", "army", ability["name"],
+                            "Army Rule – " + faction_name[faction_id], ability["legend"],
+                            intro_html, ("ARMY", ""), None, (), [],
+                        ))
+                    for panel in panels:
+                        jobs.append((
+                            faction_id, "army-rule", "army", panel.title,
+                            "Army Rule – " + ability["name"], "", panel.html,
+                            ("ARMY", ""), None, (), [],
+                        ))
+                else:
+                    jobs.append((
+                        faction_id, "army-rule", "army", ability["name"],
+                        "Army Rule – " + faction_name[faction_id], ability["legend"],
+                        ability["description"], ("ARMY", ""), None, (), [],
+                    ))
+
         if "detachment" in kinds:
-            for x in DA:
-                if x["faction_id"] == fid and not boarding(x["detachment_id"]):
-                    d = det.get(x["detachment_id"], {}); ch = [c.strip() for c in (d.get("force_disposition") or "").split(",") if c.strip()]
-                    jobs.append((fid, f"{slugify(x['detachment'])}/detachment-rule", "detachment", x["name"], "Detachment Rule – " + x["detachment"], x["legend"], x["description"], (d.get("dp") or "BA", "DP"), fname[fid], ch, []))
+            for ability in detachment_abilities:
+                if ability["faction_id"] != faction_id or is_boarding(ability["detachment_id"]):
+                    continue
+                detachment = detachment_by_id.get(ability["detachment_id"], {})
+                chips = [
+                    part.strip()
+                    for part in (detachment.get("force_disposition") or "").split(",")
+                    if part.strip()
+                ]
+                directory = f"{slugify(ability['detachment'])}/detachment-rule"
+                intro_html, panels = extract_rule_panels(ability["description"])
+                if panels:
+                    if rc.html_to_blocks(intro_html):
+                        jobs.append((
+                            faction_id, directory, "detachment", ability["name"],
+                            "Detachment Rule – " + ability["detachment"], ability["legend"],
+                            intro_html, (detachment.get("dp") or "BA", "DP"),
+                            faction_name[faction_id], chips, [],
+                        ))
+                    for panel in panels:
+                        jobs.append((
+                            faction_id, directory, "detachment", panel.title,
+                            "Detachment Rule – " + ability["detachment"], "", panel.html,
+                            (detachment.get("dp") or "BA", "DP"),
+                            faction_name[faction_id], chips, [],
+                        ))
+                else:
+                    jobs.append((
+                        faction_id, directory, "detachment", ability["name"],
+                        "Detachment Rule – " + ability["detachment"], ability["legend"],
+                        ability["description"], (detachment.get("dp") or "BA", "DP"),
+                        faction_name[faction_id], chips, [],
+                    ))
+
         if "enhancement" in kinds:
-            for x in E:
-                if x["faction_id"] == fid and not boarding(x["detachment_id"]):
-                    jobs.append((fid, f"{slugify(x['detachment'])}/enhancements", "enhancement", x["name"], "Enhancement – " + x["detachment"], x["legend"], x["description"], (x["cost"], "PTS"), fname[fid], ["Upgrade"] if x["upgrade"] == "true" else [], leader(x)))
-    if not jobs:
-        requested = "all factions" if a.all else ", ".join(a.slugs)
+            for enhancement in enhancements:
+                if enhancement["faction_id"] != faction_id or is_boarding(enhancement["detachment_id"]):
+                    continue
+                directory = f"{slugify(enhancement['detachment'])}/enhancements"
+                jobs.append((
+                    faction_id, directory, "enhancement", enhancement["name"],
+                    "Enhancement – " + enhancement["detachment"], enhancement["legend"],
+                    enhancement["description"], (enhancement["cost"], "PTS"),
+                    faction_name[faction_id],
+                    ["Upgrade"] if enhancement["upgrade"] == "true" else [],
+                    leader_restriction(enhancement),
+                ))
+
+    if not jobs and not special_move_jobs:
+        requested = "all factions" if args.all else ", ".join(args.slugs)
         raise SystemExit(
             f"no army rules, detachment rules, or enhancements found for {requested}; "
             "check data/source/wahapedia CSVs and faction-name mappings"
         )
-    index = {}; n = {}
-    for fid, sub, kind, title, banner, legend, desc, box, foot, chips, extra in jobs:
-        s = fslug[fid]; out = ROOT / "cards" / s / sub; out.mkdir(parents=True, exist_ok=True)
-        d = sub.split("/")[0]; oldsub = "army" if kind == "army" else (f"detachments/{d}" if kind == "detachment" else f"enhancements/{d}")
-        n[(s, sub)] = n.get((s, sub), 0) + 1; fn = out / f"{n[(s, sub)]:02d}_{slugify(title)}.png"
-        index.setdefault(s, []).append({"file": fn.relative_to(ROOT / "cards" / s).as_posix(), "kind": kind, "title": title, "context": banner})
-        old = ROOT / "cards" / s / "rules" / oldsub / fn.name          # layout of earlier versions
-        if old.exists() and not fn.exists(): old.rename(fn); print("moved", old.name, flush=True)
-        if fn.exists() or fn.with_name(fn.stem + "_1.png").exists(): continue
-        rc.build(tpl, kind, title.upper(), banner, legend, desc, fn, box, foot, chips, extra, H=a.height); print(fn.name, flush=True)
-    for s, v in index.items(): json.dump(v, open(ROOT / "cards" / s / "index-rules.json", "w"), indent=1, ensure_ascii=False)
-    print(f"{len(jobs)} rules cards indexed across {len(index)} faction(s): "
-          f"{', '.join(f'{s}={len(v)}' for s, v in sorted(index.items()))}")
-if __name__ == "__main__": main()
+
+    index: dict[str, list[dict[str, str]]] = {}
+    counters: dict[tuple[str, str], int] = {}
+
+    def add_index(slug: str, paths: list[pathlib.Path], kind: str, title: str, context: str) -> None:
+        index.setdefault(slug, []).extend(index_rendered_files(
+            ROOT / "cards" / slug,
+            paths,
+            kind=kind,
+            title=title,
+            context=context,
+        ))
+
+    for (faction_id, subdir, kind, title, subtitle, legend, description,
+         point_box, footer, chips, extra) in jobs:
+        slug = faction_slug[faction_id]
+        output_dir = ROOT / "cards" / slug / subdir
+        output_dir.mkdir(parents=True, exist_ok=True)
+        counter_key = (slug, subdir)
+        counters[counter_key] = counters.get(counter_key, 0) + 1
+        output_file = output_dir / f"{counters[counter_key]:02d}_{slugify(title)}.png"
+
+        old_subdir = (
+            "army" if kind == "army" else
+            f"detachments/{subdir.split('/')[0]}" if kind == "detachment" else
+            f"enhancements/{subdir.split('/')[0]}"
+        )
+        old_file = ROOT / "cards" / slug / "rules" / old_subdir / output_file.name
+        if old_file.exists() and not output_file.exists():
+            output_file.parent.mkdir(parents=True, exist_ok=True)
+            old_file.rename(output_file)
+            print("moved", old_file.name, flush=True)
+
+        split_files = [
+            output_file.with_name(output_file.stem + "_1.png"),
+            output_file.with_name(output_file.stem + "_2.png"),
+        ]
+        if output_file.exists():
+            rendered_files = [output_file]
+        elif all(path.exists() for path in split_files):
+            rendered_files = split_files
+        else:
+            for path in split_files:
+                if path.exists():
+                    path.unlink()
+            generated, _images = rc.build(
+                template, kind, title.upper(), subtitle, legend, description,
+                output_file, point_box, footer, chips, extra, H=args.height,
+            )
+            rendered_files = [pathlib.Path(path) for path in generated]
+            print(", ".join(path.name for path in rendered_files), flush=True)
+
+        add_index(slug, rendered_files, kind, title, subtitle)
+
+    # Special moves are a separate visual card type but live in the army-rule
+    # deck folder so the existing faction rules-deck command includes them.
+    special_counts: dict[str, int] = {}
+    for faction_id, _intro, move in special_move_jobs:
+        slug = faction_slug[faction_id]
+        subdir = "army-rule/special-move-types"
+        special_dir = ROOT / "cards" / slug / subdir
+        special_dir.mkdir(parents=True, exist_ok=True)
+        special_counts[slug] = special_counts.get(slug, 0) + 1
+        output_file = special_dir / f"{special_counts[slug]:02d}_{slugify(move.title)}.png"
+        if not output_file.exists():
+            render_special_move_card(move, output_file, height=args.height)
+            print(output_file.name, flush=True)
+        add_index(
+            slug,
+            [output_file],
+            "army",
+            f"{move.title.title()} (Special Move Type)",
+            "Army Rule – Special Move Types",
+        )
+
+    for slug, entries in index.items():
+        index_path = ROOT / "cards" / slug / "index-rules.json"
+        index_path.parent.mkdir(parents=True, exist_ok=True)
+        index_path.write_text(
+            json.dumps(entries, indent=1, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
+    print(
+        f"{sum(len(entries) for entries in index.values())} rules cards indexed across "
+        f"{len(index)} faction(s): "
+        + ", ".join(f"{slug}={len(entries)}" for slug, entries in sorted(index.items()))
+    )
+
+
+if __name__ == "__main__":
+    main()
