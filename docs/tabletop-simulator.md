@@ -13,7 +13,7 @@ Each deck folder contains its card sheet(s), a matching back.png, and a saved-ob
 ## Build and publish a faction
 
 1. Open Actions → Build faction → Run workflow in the GitHub repository.
-2. Choose the faction, use 4096 for card height, and leave Include rules enabled.
+2. Choose the faction, use 4096 for card height, select PNG for image format, and leave Include rules enabled.
 3. When the workflow completes, download its artifact if you want a local copy.
 4. Open the Deck publication pull request linked in the workflow run summary and merge it.
 
