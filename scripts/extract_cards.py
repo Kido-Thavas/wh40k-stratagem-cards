@@ -125,7 +125,13 @@ def main():
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
             index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "detachment_name": detachment_name, "page": pg, "cell": cell})
             if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
-            if fn.exists(): continue
+            if fn.exists():
+                # Existing card PNGs also need the title repair; otherwise the resumable
+                # path would preserve the old ellipsis forever.
+                with Image.open(fn) as existing:
+                    repaired = restore_title(existing.convert("RGB"), title)
+                repaired.save(fn, optimize=True)
+                continue
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
             im = page.render(scale=scale, crop=(l, ph - b, page.get_size()[0] - rr, t)).to_pil().convert("RGB")
