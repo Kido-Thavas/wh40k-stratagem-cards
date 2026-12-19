@@ -8,7 +8,7 @@ A faction build can produce up to three separate decks:
 | decks/<faction>-rules/ | Portrait | Army rules, detachment rules, enhancements |
 | decks/<faction>-special-moves/ | Square | Special Move Types (only for factions with these rules) |
 
-Each deck folder contains its card sheet(s), a matching back.jpg, and a saved-object JSON file.
+Each deck folder contains its card sheet(s), a matching back.png, and a saved-object JSON file. PNG is the default lossless format; JPG remains an optional smaller-file setting.
 
 ## Build and publish a faction
 
@@ -34,15 +34,15 @@ The saved-object JSON is generated in TTS format. The saved-object load path has
 Choose Objects → Components → Cards → Custom Deck.
 
 For the ordinary portrait decks:
-- Face: the raw URL of the faction sheet, for example adeptus-custodes_01.jpg.
-- Back: the raw URL of back.jpg.
+- Face: the raw URL of the faction sheet, for example adeptus-custodes_01.png.
+- Back: the raw URL of back.png.
 - Width: 10; Height: 7.
 - Set the card count to the number of cards on that sheet, using the saved-object JSON CustomDeck and ContainedObjects entries.
 - Enable Back is hidden.
 
 For a Special Move Types deck:
-- Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.jpg.
-- Back: the raw URL of the square deck's back.jpg.
+- Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.png.
+- Back: the raw URL of the square deck's back.png.
 - Width: 7; Height: 7.
 - Set the card count to the number of special-move cards on the sheet.
 - Enable Back is hidden.
@@ -55,4 +55,8 @@ Sheets default to a 4096 px maximum dimension:
 - Portrait sheets use a 10×7 grid; each card is about 409×573 px.
 - Square special-move sheets use a 7×7 grid; each card is about 585×585 px and the complete sheet is 4095×4095 px.
 
-The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/.
+The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/. PNG sheets avoid JPEG compression artifacts. The sheet grid still determines the per-card pixel area (about 409×573 px for portrait cards and 585×585 px for square cards).
+
+## Detachment sorting
+
+Stratagems, detachment rules and enhancements are filed under their detachment from the Wahapedia export. TTS sheets are ordered in the faction export's detachment order, with cards for each detachment kept together. Generated TTS card names append the detachment in brackets, so the origin remains visible when inspecting cards. Army-wide rules remain separate and appear before detachment-specific cards.
