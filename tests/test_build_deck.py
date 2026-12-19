@@ -106,13 +106,12 @@ class DeckLayoutTests(unittest.TestCase):
                 self.assertEqual(landscape_back.size, (140, 100))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
+            self.assertEqual(saved_object["Name"], "CardCustom")
+            self.assertEqual(saved_object["Nickname"], "Shock Disembark Move (Special Move Type)")
+            self.assertEqual(saved_object["CardID"], 100)
             custom = saved_object["CustomDeck"]["1"]
             self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
-            self.assertEqual(
-                saved_object["ContainedObjects"][0]["Nickname"],
-                "Shock Disembark Move (Special Move Type)",
-            )
 
 
     def test_collect_card_files_uses_explicit_detachment_order(self):
