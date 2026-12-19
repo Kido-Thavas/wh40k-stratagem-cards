@@ -4,6 +4,7 @@
    "Name": "CardCustom",
    "Nickname": "Shock Disembark Move (Special Move Type)",
    "CardID": 100,
+   "SidewaysCard": true,
    "Transform": {
     "posX": 0,
     "posY": 0,

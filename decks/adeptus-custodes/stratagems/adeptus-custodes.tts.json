@@ -3,6 +3,7 @@
   {
    "Name": "DeckCustom",
    "Nickname": "adeptus-custodes stratagems",
+   "SidewaysCard": false,
    "Transform": {
     "posX": 0,
     "posY": 1,
@@ -108,6 +109,7 @@
      "Name": "CardCustom",
      "Nickname": "MANOEUVRE AND FIRE [Aquilan Shield]",
      "CardID": 100,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -124,6 +126,7 @@
      "Name": "CardCustom",
      "Nickname": "RAPID REACTIONS [Aquilan Shield]",
      "CardID": 101,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -140,6 +143,7 @@
      "Name": "CardCustom",
      "Nickname": "TIP OF THE TALON [Aquilan Shield]",
      "CardID": 102,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -156,6 +160,7 @@
      "Name": "CardCustom",
      "Nickname": "DUTY UNTO DEATH [Auric Champions]",
      "CardID": 103,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -172,6 +177,7 @@
      "Name": "CardCustom",
      "Nickname": "GILDED CHAMPION [Auric Champions]",
      "CardID": 104,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -188,6 +194,7 @@
      "Name": "CardCustom",
      "Nickname": "BLADES OF THE VIGILATORS [Black Ship Guardians]",
      "CardID": 105,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -204,6 +211,7 @@
      "Name": "CardCustom",
      "Nickname": "CORNERED PREY [Black Ship Guardians]",
      "CardID": 106,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -220,6 +228,7 @@
      "Name": "CardCustom",
      "Nickname": "FOCUSED FEAR [Black Ship Guardians]",
      "CardID": 107,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -236,6 +245,7 @@
      "Name": "CardCustom",
      "Nickname": "PUNISHMENT OF THE PROSECUTORS [Black Ship Guardians]",
      "CardID": 108,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -252,6 +262,7 @@
      "Name": "CardCustom",
      "Nickname": "GOLDEN LIGHT OF THE MOIRAIDES [Dread Host]",
      "CardID": 109,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -268,6 +279,7 @@
      "Name": "CardCustom",
      "Nickname": "LIGHTNING WRATH [Dread Host]",
      "CardID": 110,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -284,6 +296,7 @@
      "Name": "CardCustom",
      "Nickname": "PRETERNATURAL RAPIDITY [Dread Host]",
      "CardID": 111,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -300,6 +313,7 @@
      "Name": "CardCustom",
      "Nickname": "BEARERS OF HIS LIGHT [Emissaries Imperatus]",
      "CardID": 112,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -316,6 +330,7 @@
      "Name": "CardCustom",
      "Nickname": "SELFLESS SERVICE [Emissaries Imperatus]",
      "CardID": 113,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -332,6 +347,7 @@
      "Name": "CardCustom",
      "Nickname": "SLAYERS OF NIGHTMARES [Emissaries Imperatus]",
      "CardID": 200,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -348,6 +364,7 @@
      "Name": "CardCustom",
      "Nickname": "IMPENETRABLE BASTION [Emperor\u2019s Chosen]",
      "CardID": 201,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -364,6 +381,7 @@
      "Name": "CardCustom",
      "Nickname": "IN AURAMITE CLAD [Emperor\u2019s Chosen]",
      "CardID": 202,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -380,6 +398,7 @@
      "Name": "CardCustom",
      "Nickname": "SUPERHUMAN FOCUS [Emperor\u2019s Chosen]",
      "CardID": 203,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -396,6 +415,7 @@
      "Name": "CardCustom",
      "Nickname": "ADVANCED STABILISERS [Grav-Assault Force]",
      "CardID": 204,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -412,6 +432,7 @@
      "Name": "CardCustom",
      "Nickname": "INEVITABLE ANNIHILATION [Grav-Assault Force]",
      "CardID": 205,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -428,6 +449,7 @@
      "Name": "CardCustom",
      "Nickname": "VICTORY BEFORE DEATH [Grav-Assault Force]",
      "CardID": 206,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -444,6 +466,7 @@
      "Name": "CardCustom",
      "Nickname": "IN AURAMITE CLAD [Guardians of the Throne]",
      "CardID": 207,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -460,6 +483,7 @@
      "Name": "CardCustom",
      "Nickname": "PRIME TARGET [Guardians of the Throne]",
      "CardID": 208,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -476,6 +500,7 @@
      "Name": "CardCustom",
      "Nickname": "SHIELD OF HONOUR [Guardians of the Throne]",
      "CardID": 209,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -492,6 +517,7 @@
      "Name": "CardCustom",
      "Nickname": "SUPERHUMAN FOCUS [Guardians of the Throne]",
      "CardID": 210,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -508,6 +534,7 @@
      "Name": "CardCustom",
      "Nickname": "SWIFT AS THE EAGLE [Guardians of the Throne]",
      "CardID": 211,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -524,6 +551,7 @@
      "Name": "CardCustom",
      "Nickname": "UNLIMITED ENDURANCE [Guardians of the Throne]",
      "CardID": 212,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -540,6 +568,7 @@
      "Name": "CardCustom",
      "Nickname": "AVENGE THE FALLEN [Honoured Companions]",
      "CardID": 213,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -556,6 +585,7 @@
      "Name": "CardCustom",
      "Nickname": "EMPEROR'S DOMAIN [Honoured Companions]",
      "CardID": 300,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -572,6 +602,7 @@
      "Name": "CardCustom",
      "Nickname": "SWIFT AS THE EAGLE [Honoured Companions]",
      "CardID": 301,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -588,6 +619,7 @@
      "Name": "CardCustom",
      "Nickname": "FURY OF THE EMPEROR [Lions of the Emperor]",
      "CardID": 302,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -604,6 +636,7 @@
      "Name": "CardCustom",
      "Nickname": "UNLEASH THE LIONS [Lions of the Emperor]",
      "CardID": 303,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -620,6 +653,7 @@
      "Name": "CardCustom",
      "Nickname": "VIGIL UNENDING [Lions of the Emperor]",
      "CardID": 304,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -636,6 +670,7 @@
      "Name": "CardCustom",
      "Nickname": "HONOURED INTERRED [Might of the Moritoi]",
      "CardID": 305,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -652,6 +687,7 @@
      "Name": "CardCustom",
      "Nickname": "UNCEASING ONSLAUGHT [Might of the Moritoi]",
      "CardID": 306,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -668,6 +704,7 @@
      "Name": "CardCustom",
      "Nickname": "UNSTOPPABLE MOMENTUM [Might of the Moritoi]",
      "CardID": 307,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -684,6 +721,7 @@
      "Name": "CardCustom",
      "Nickname": "ANATHEMA BLADEMASTERY [Null Maiden Vigil]",
      "CardID": 308,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -700,6 +738,7 @@
      "Name": "CardCustom",
      "Nickname": "PSY-CHAFF VOLLEY [Null Maiden Vigil]",
      "CardID": 309,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -716,6 +755,7 @@
      "Name": "CardCustom",
      "Nickname": "PURGATION SWEEP [Null Maiden Vigil]",
      "CardID": 310,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -732,6 +772,7 @@
      "Name": "CardCustom",
      "Nickname": "GRIM RESPONSIBILITY [Shadowkeepers]",
      "CardID": 311,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -748,6 +789,7 @@
      "Name": "CardCustom",
      "Nickname": "INDOMITABLE GUARDIANS [Shadowkeepers]",
      "CardID": 312,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -764,6 +806,7 @@
      "Name": "CardCustom",
      "Nickname": "NO ESCAPE [Shadowkeepers]",
      "CardID": 313,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -780,6 +823,7 @@
      "Name": "CardCustom",
      "Nickname": "AT SPEAR'S LENGTH [Solar Watch]",
      "CardID": 400,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -796,6 +840,7 @@
      "Name": "CardCustom",
      "Nickname": "GRAVIMETRIC GRENADE [Solar Watch]",
      "CardID": 401,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -812,6 +857,7 @@
      "Name": "CardCustom",
      "Nickname": "INEXORABLE [Solar Watch]",
      "CardID": 402,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -828,6 +874,7 @@
      "Name": "CardCustom",
      "Nickname": "ARTIFICER ROUNDS [Voyagers in Darkness]",
      "CardID": 403,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -844,6 +891,7 @@
      "Name": "CardCustom",
      "Nickname": "AURIC STORM [Voyagers in Darkness]",
      "CardID": 404,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -860,6 +908,7 @@
      "Name": "CardCustom",
      "Nickname": "BREACHING BEHEMOTHS [Voyagers in Darkness]",
      "CardID": 405,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
@@ -876,6 +925,7 @@
      "Name": "CardCustom",
      "Nickname": "INESCAPABLE VENGEANCE [Voyagers in Darkness]",
      "CardID": 406,
+     "SidewaysCard": false,
      "Transform": {
       "posX": 0,
       "posY": 0,
