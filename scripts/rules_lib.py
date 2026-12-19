@@ -22,12 +22,35 @@ PALE=(214,232,200)
 KINDS={"army":dict(color=(6,118,100),label="ARMY RULE"),
        "detachment":dict(color=(86,52,128),label="DETACHMENT RULE"),
        "enhancement":dict(color=(160,112,12),label="ENHANCEMENT")}
+BOLD_TERMS=["Starting Strength","Below Half-strength","Battle-shocked","Miracle dice"]
+SCALES=(1.3,1.2,1.1,1.0,.93,.87,.82)
+_TERM=re.compile(r"\[[A-Z][^\]\n]{0,40}\]|"+"|".join(re.escape(x) for x in BOLD_TERMS),re.I)
+
+def is_head(block):
+    return block.startswith("**") and block.endswith("**") and block.count("**")==2
+
+def is_open(block):
+    return is_head(block) or block.rstrip().endswith(":")
+
+def head_pad(block,index,height):
+    return int(.010*height) if index>0 and is_head(block) else 0
+
+def gap(height):
+    return int(.016*height)
+
+def bold_terms(line):
+    parts=re.split(r"(\*\*)",line);out=[];bold=False
+    for part in parts:
+        if part=="**": bold=not bold;out.append(part)
+        else: out.append(part if bold else _TERM.sub(lambda match:"**"+match.group(0)+"**",part))
+    return "".join(out)
+
 def template(pdf,pg,cell,H):
     page=pdfium.PdfDocument(pdf)[pg-1];pw,ph=page.get_size();r,c=divmod(cell,3)
     l,t=X0+c*CW+0.6,Y0+r*CH+0.6;rr,b=X0+(c+1)*CW-0.6,Y0+(r+1)*CH-1.45
     return page.render(scale=H/CH,crop=(l,ph-b,pw-rr,t)).to_pil().convert("RGB").resize((round(H*CW/CH),H),Image.LANCZOS)
 def html_to_blocks(s,keep_examples=False):
-    s=html.unescape(s or "") if False else (s or "")
+    s=s or ""
     if not keep_examples: s=re.sub(r'<div class="redExample">.*?</div>',"",s,flags=re.S)
     def table(m):
         rows=[]
@@ -39,14 +62,17 @@ def html_to_blocks(s,keep_examples=False):
         if rows and rows[0].isupper() or (rows and rows[0].replace("**","").replace("• ","").upper()==rows[0].replace("**","").replace("• ","")): rows=rows[1:]
         return "\n"+"\n".join(rows)+"\n"
     s=re.sub(r"<table.*?</table>",table,s,flags=re.S)
+    s=re.sub(r'<div class="[^"]*str11Name[^"]*">(.*?)</div>',lambda m:"<br>**"+m.group(1).strip()+"**<br>",s,flags=re.S)
+    s=re.sub(r"\$[A-Z]+\$","",s)
+    s=re.sub(r'<span class="hi_custom">(.*?)</span>',lambda m:"<br>**"+m.group(1).strip()+"**<br>",s,flags=re.S)
     s=re.sub(r'<span class="kwb[^"]*">(.*?)</span>',lambda m:"**"+m.group(1).strip().upper()+"**",s,flags=re.S)
     s=re.sub(r"</?(b|strong)>","**",s)
     s=re.sub(r"<li[^>]*>","\n• ",s);s=re.sub(r"<br\s*/?>","\n",s);s=re.sub(r"<h[1-6][^>]*>","\n",s);s=re.sub(r"</(ul|ol|div|p|tr|h[1-6])>","\n",s)
-    s=re.sub(r"<[^>]+>","",s);s=html.unescape(s);s=re.sub(r"\*\*\s*\*\*"," ",s)
+    s=re.sub(r"<[^>]+>","",s);s=html.unescape(s);s=re.sub(r"\*\*[ \t\xa0]*\*\*"," ",s);s=re.sub(r"[ \t\xa0]+([.,;:])",r"\1",s)
     out=[]
     for ln in s.split("\n"):
         ln=re.sub(r"[ \t\xa0]+"," ",ln).strip()
-        if ln: out.append(ln)
+        if ln: out.append(bold_terms(ln))
     return out
 def runs(s):
     out=[];bold=False
@@ -98,9 +124,9 @@ def text_end(d,blocks,flavor,H,W,scale,has_flavor):
     if has_flavor and flavor:
         y+=len(wrap(d,flavor,fm,fm,R-L))*int(.0225*H)+int(.008*H)+int(.022*H)
     else: y+=int(.004*H)
-    for blk in blocks:
+    for j,blk in enumerate(blocks):
         bullet=blk.startswith("• ");ind=int(.03*W) if bullet else 0
-        y+=len(wrap(d,blk[2:] if bullet else blk,fr,fb,R-L-ind))*lh+int(.012*H)
+        y+=head_pad(blk,j,H)+len(wrap(d,blk[2:] if bullet else blk,fr,fb,R-L-ind))*lh+gap(H)
     return y
 def draw_card(tpl,kind,title,sub,legend,blocks,out,box=("",""),footer=None,chips=(),H=2048,scale=1.0,part=None):
     im=tpl.copy();W=im.size[0];d=ImageDraw.Draw(im);u=H/1000;L,R=int(.062*W),int(.80*W);acc=KINDS[kind]["color"]
@@ -131,14 +157,14 @@ def draw_card(tpl,kind,title,sub,legend,blocks,out,box=("",""),footer=None,chips
         for ln in wrap(d,legend,fm,fm,R-L): d.text((L,y),"".join(w for w,_ in ln).strip(),font=fm,fill=(95,95,95));y+=int(.0225*H)
         y+=int(.008*H);d.line([(L,y),(R,y)],fill=(15,15,15),width=int(2.5*u));y+=int(.022*H)
     else: y+=int(.004*H)
-    for blk in blocks:
-        bullet=blk.startswith("• ");s=blk[2:] if bullet else blk;ind=int(.03*W) if bullet else 0
+    for j,blk in enumerate(blocks):
+        bullet=blk.startswith("• ");s=blk[2:] if bullet else blk;ind=int(.03*W) if bullet else 0;y+=head_pad(blk,j,H)
         for i,ln in enumerate(wrap(d,s,fr,fbd,R-L-ind)):
             x=L+ind
             if bullet and i==0: d.text((L+int(.006*W),y),"▪",font=fr,fill=(30,30,30))
             for w,b in ln: f_=fbd if b else fr;d.text((x,y),w,font=f_,fill=(28,28,28));x+=d.textlength(w,font=f_)
             y+=lh
-        y+=int(.012*H)
+        y+=gap(H)
     if footer is not None:   # footer band: faction left, chips right
         fy0,fy1=int(.947*H),int(.984*H);d.rectangle([int(.008*W),fy0,int(.832*W),fy1],fill=(14,14,12));d.rectangle([int(.008*W),fy0-int(.003*H),int(.832*W),fy0],fill=acc)
         ff=font(FSB,int(.0138*H));d.text((L,(fy0+fy1)/2),footer.upper(),font=ff,fill=PALE,anchor="lm")
@@ -148,14 +174,32 @@ def draw_card(tpl,kind,title,sub,legend,blocks,out,box=("",""),footer=None,chips
 def build(tpl,kind,title,sub,legend,html_desc,out,box,footer=None,chips=(),extra=(),H=2048,stem=None):
     W=tpl.size[0];dm=ImageDraw.Draw(Image.new("RGB",(10,10)));blocks=html_to_blocks(html_desc)+list(extra)
     limit=int((.935 if footer is not None else .975)*H)
-    for sc in (1.0,.93,.87,.82):
+    for sc in SCALES:
         if text_end(dm,blocks,legend,H,W,sc,True)<=limit: return [out],[draw_card(tpl,kind,title,sub,legend,blocks,out,box,footer,chips,H,sc)]
-    # split in two cards at paragraph boundary near the middle
-    hs=[text_end(dm,[b],"",H,W,.87,False)-int(.195*H) for b in blocks];tot=sum(hs);acc=0;k=1
-    for i,h in enumerate(hs):
-        acc+=h
-        if acc>=tot/2: k=max(1,i+(0 if i>0 else 1)); break
-    o1=str(out).replace(".png","_1.png");o2=str(out).replace(".png","_2.png")
-    draw_card(tpl,kind,title,sub,legend,blocks[:k],o1,box,footer,chips,H,.87,"1/2")
-    draw_card(tpl,kind,title,sub,legend,blocks[k:],o2,box,footer,chips,H,.87,"2/2")
-    return [o1,o2],[]
+    def pages_for(scale):
+        pages,cur=[],[]
+        for block in blocks:
+            if cur and text_end(dm,cur+[block],legend if not pages else "",H,W,scale,not pages)>limit:
+                cut=len(cur)
+                while cut>1 and is_open(cur[cut-1]):
+                    cut-=1
+                titles=[i for i in range(1,cut) if is_head(cur[i]) and i+1<len(cur) and is_head(cur[i+1])]
+                if titles and cut==len(cur):
+                    cut=titles[-1]
+                pages.append(cur[:cut]);cur=cur[cut:]
+            cur.append(block)
+        pages.append(cur)
+        return pages
+    best=None
+    for scale in SCALES:
+        pages=pages_for(scale)
+        if best is None or len(pages)<len(best[1]):
+            best=(scale,pages)
+        if len(pages)<=len(best[1]) and scale<=1.0:
+            break
+    scale,pages=best;outputs=[];total=len(pages)
+    for number,page_blocks in enumerate(pages,1):
+        output=str(out).replace(".png",f"_{number}.png")
+        draw_card(tpl,kind,title,sub,legend,page_blocks,output,box,footer,chips,H,scale,f"{number}/{total}")
+        outputs.append(output)
+    return outputs,[]

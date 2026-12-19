@@ -1,6 +1,6 @@
 # Warhammer 40,000 11th Edition Stratagem Cards for Tabletop Simulator
 
-4K portrait stratagem and rules cards (2.5:3.5), square Special Move Type cards, faction backs and **lossless PNG TTS deck sheets**.
+4K portrait stratagem and rules cards (2.5:3.5), landscape Special Move Type cards, faction backs and **lossless PNG TTS deck sheets**.
 Card text is rendered at high resolution rather than upscaled; PNG is the default sheet format to avoid JPEG compression blur.
 
 > Unofficial fan project. Warhammer 40,000 and all associated rules text are (c) Games Workshop.
@@ -18,10 +18,11 @@ data/factions.json        every faction (+ detachments as you add them), expecte
 sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full-resolution PNGs (git-ignored): army-rule/, special-move-types/,
                           and <detachment>/{detachment-rule,stratagems,enhancements}/
-decks/<faction>/
-  stratagems/             portrait stratagem TTS deck sheets (10x7), back and saved-object JSON
-  rules/                  portrait army/detachment rules and enhancement TTS deck
-  special-moves/          square 7x7 Special Move Types TTS deck (when present)
+decks/<faction>/          faction deck folders:
+  stratagems/             portrait stratagem sheets (10x7)
+  rules/                  portrait army/detachment rules and enhancement sheets
+  special-moves/          landscape 7x7 Special Move Types sheets (when present)
+Each deck-type folder contains its sheets, back and saved-object JSON.
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
@@ -32,9 +33,9 @@ Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (
 ```bash
 python scripts/build_faction.py orks
 ```
-That builds all generated decks beneath one faction folder:
-`decks/<faction>/stratagems/`, `decks/<faction>/rules/`, and—when the export contains
-Special Move Types—`decks/<faction>/special-moves/`.
+That builds stratagems under `decks/<faction>/stratagems/`, rules and enhancements under
+`decks/<faction>/rules/`, and—when present—Special Move Types under
+`decks/<faction>/special-moves/` as landscape cards.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
 ## Quick start
@@ -46,6 +47,19 @@ python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.co
 See [docs/tabletop-simulator.md](docs/tabletop-simulator.md) and [docs/adding-a-faction.md](docs/adding-a-faction.md).
 For a reusable guide to creating and maintaining GitHub projects, see
 [docs/repository-creation-playbook.md](docs/repository-creation-playbook.md).
+
+## Vue rules-card renderer
+
+The optional `render/` Vue renderer produces army-rule, detachment-rule and enhancement cards from the Wahapedia CSVs:
+```bash
+cd render
+npm install
+npm run setup
+npm run cards -- adeptus-custodes --height 2048
+```
+It writes PNGs into `cards/<faction>/` and replaces existing rule-card PNGs in the folders it generates; it does not touch
+stratagem cards. Special Move Types remain on the Python path and are packaged as their own landscape deck. The Vue renderer is
+not yet wired into `scripts/build_faction.py`; see [render/README.md](render/README.md). See [CREDITS.md](CREDITS.md) for attribution.
 
 ## GitHub Actions
 
@@ -59,7 +73,7 @@ as an artifact and opens a deck-publication pull request. Merge that pull reques
 TTS PNG sheets, backs and saved-object JSON to the main branch; the JSON's raw image URLs only work
 after publication. JPG remains available as a smaller optional format. Cards are filed by their
 Wahapedia detachment and the generated TTS card names include the detachment in brackets.
-All generated files for one faction live under a single `decks/<faction>/` folder, with stratagems, rules and special moves separated into subfolders. Legacy sibling folders are removed when that faction is rebuilt. Full-resolution source card PNGs remain git-ignored.
+Full-resolution source card PNGs remain git-ignored.
 
 ## Status
 Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 2026-10-21). Every faction's detachments and stratagems are listed in `data/factions.json` and `data/stratagems/<faction>.json`.
@@ -68,7 +82,7 @@ Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 20
 |---|---|---|---|---|
 | Core | Core | 47 | 5 | partial (Core only; Boarding Actions, Challenger, etc. todo) |
 | Imperium | Adepta Sororitas | 44 | 9 | cards-done |
-| Imperium | Adeptus Custodes | 49 | 15 | todo |
+| Imperium | Adeptus Custodes | 49 | 15 | cards-done |
 | Imperium | Adeptus Mechanicus | 63 | 13 | todo |
 | Imperium | Astra Militarum | 65 | 13 | todo |
 | Imperium | Grey Knights | 53 | 11 | todo |

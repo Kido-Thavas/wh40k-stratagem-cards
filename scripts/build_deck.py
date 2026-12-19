@@ -3,7 +3,7 @@
 
 Portrait decks use a 10x7 sheet (69 cards; the last slot is reserved).
 Square decks use a 7x7 sheet (48 cards; the last slot is reserved), producing
-a 4095x4095 sheet at the default 4096px width.
+a 4095x4095 sheet at the default 4096px width. Landscape decks use 7x7 tiles.
 """
 from __future__ import annotations
 
@@ -37,13 +37,15 @@ class DeckLayout:
 
 
 def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
-    """Return exact TTS tile and sheet geometry for portrait or square cards."""
+    """Return exact TTS tile and sheet geometry for supported card shapes."""
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
     if shape == "portrait":
         columns, rows, ratio = 10, 7, 252 / 180
     elif shape == "square":
         columns, rows, ratio = 7, 7, 1.0
+    elif shape == "landscape":
+        columns, rows, ratio = 7, 7, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -228,7 +230,7 @@ def save_card_back(
     with Image.open(source_path) as source:
         back = source.convert("RGB")
         target = (layout.card_width, layout.card_height)
-        if shape == "square":
+        if shape in {"square", "landscape"}:
             sample_points = [
                 (0, 0), (back.width - 1, 0),
                 (0, back.height - 1), (back.width - 1, back.height - 1),
@@ -399,8 +401,8 @@ def main() -> None:
     parser.add_argument("--detachment", default=None)
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
-        default="portrait", choices=["portrait", "square"],
-        help="portrait 10x7 deck or square 7x7 deck",
+        default="portrait", choices=["portrait", "square", "landscape"],
+        help="portrait 10x7, or square/landscape 7x7 deck",
     )
     args = parser.parse_args()
 

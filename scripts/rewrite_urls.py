@@ -15,20 +15,20 @@ except ImportError:
 def rewrite_deck_urls(root, user, repo, branch="main"):
     root = pathlib.Path(root)
     updated = []
-    for name in glob.glob(str(root / "decks" / "**" / "*.tts.json"), recursive=True):
+    for name in glob.glob(str(root / "decks" / "*" / "*.tts.json")):
         path = pathlib.Path(name)
-        with path.open(encoding="utf-8") as handle:
+        with path.open() as handle:
             deck = json.load(handle)
-        relative_deck_dir = path.parent.relative_to(root / "decks").as_posix()
+        slug = path.parent.name
         for state in deck["ObjectStates"]:
             for custom_deck in state["CustomDeck"].values():
                 for key in ("FaceURL", "BackURL"):
                     filename = custom_deck[key].rsplit("/", 1)[-1]
                     custom_deck[key] = (
                         f"https://raw.githubusercontent.com/{user}/{repo}/{branch}"
-                        f"/decks/{relative_deck_dir}/{filename}"
+                        f"/decks/{slug}/{filename}"
                     )
-        with path.open("w", encoding="utf-8") as handle:
+        with path.open("w") as handle:
             json.dump(deck, handle, indent=1)
         updated.append(path)
         print("updated", path)
