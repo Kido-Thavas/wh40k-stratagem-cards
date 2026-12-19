@@ -10,7 +10,7 @@ class RewriteDeckUrlsTests(unittest.TestCase):
     def test_rewrites_all_custom_deck_urls(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
-            deck_dir = root / "decks" / "necrons"
+            deck_dir = root / "decks" / "necrons" / "stratagems"
             deck_dir.mkdir(parents=True)
             deck_path = deck_dir / "necrons.tts.json"
             deck_path.write_text(json.dumps({
@@ -36,7 +36,7 @@ class RewriteDeckUrlsTests(unittest.TestCase):
             custom = deck["ObjectStates"][0]["CustomDeck"]["1"]
             prefix = (
                 "https://raw.githubusercontent.com/ExampleOwner/example-repo/main"
-                "/decks/necrons"
+                "/decks/necrons/stratagems"
             )
             self.assertEqual(custom["FaceURL"], f"{prefix}/necrons_01.jpg")
             self.assertEqual(custom["BackURL"], f"{prefix}/back.jpg")
