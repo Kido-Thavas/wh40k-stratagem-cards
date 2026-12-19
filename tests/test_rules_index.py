@@ -25,6 +25,8 @@ class RuleIndexTests(unittest.TestCase):
         )
         self.assertEqual(entries[0]["title"], "The Rule (Part 1/2)")
         self.assertEqual(entries[1]["title"], "The Rule (Part 2/2)")
+        self.assertEqual(entries[0]["detachment_name"], "Annihilation Legion")
+        self.assertEqual(entries[1]["detachment_name"], "Annihilation Legion")
 
     def test_indexes_single_card_without_part_suffix(self):
         entries = index_rendered_files(
