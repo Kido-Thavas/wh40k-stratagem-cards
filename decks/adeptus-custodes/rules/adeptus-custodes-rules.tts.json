@@ -461,7 +461,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "Instruments of the Emperor’s Wrath [Dread Host]",
+     "Nickname": "Instruments of the Emperor\u2019s Wrath [Dread Host]",
      "CardID": 207,
      "Transform": {
       "posX": 0,
@@ -557,7 +557,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "Magna Imperator [Emperor’s Chosen]",
+     "Nickname": "Magna Imperator [Emperor\u2019s Chosen]",
      "CardID": 213,
      "Transform": {
       "posX": 0,
@@ -573,7 +573,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "From the Hall of Armouries [Emperor’s Chosen]",
+     "Nickname": "From the Hall of Armouries [Emperor\u2019s Chosen]",
      "CardID": 300,
      "Transform": {
       "posX": 0,
@@ -589,7 +589,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "Radiant Mantle [Emperor’s Chosen]",
+     "Nickname": "Radiant Mantle [Emperor\u2019s Chosen]",
      "CardID": 301,
      "Transform": {
       "posX": 0,
@@ -733,7 +733,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "Companion’s Watch [Honoured Companions]",
+     "Nickname": "Companion\u2019s Watch [Honoured Companions]",
      "CardID": 310,
      "Transform": {
       "posX": 0,

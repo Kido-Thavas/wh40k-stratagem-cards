@@ -346,7 +346,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IMPENETRABLE BASTION [Emperor’s Chosen]",
+     "Nickname": "IMPENETRABLE BASTION [Emperor\u2019s Chosen]",
      "CardID": 201,
      "Transform": {
       "posX": 0,
@@ -362,7 +362,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "IN AURAMITE CLAD [Emperor’s Chosen]",
+     "Nickname": "IN AURAMITE CLAD [Emperor\u2019s Chosen]",
      "CardID": 202,
      "Transform": {
       "posX": 0,
@@ -378,7 +378,7 @@
     },
     {
      "Name": "CardCustom",
-     "Nickname": "SUPERHUMAN FOCUS [Emperor’s Chosen]",
+     "Nickname": "SUPERHUMAN FOCUS [Emperor\u2019s Chosen]",
      "CardID": 203,
      "Transform": {
       "posX": 0,

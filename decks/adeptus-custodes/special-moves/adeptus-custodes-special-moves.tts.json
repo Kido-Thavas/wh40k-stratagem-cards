@@ -1,11 +1,12 @@
 {
  "ObjectStates": [
   {
-   "Name": "DeckCustom",
-   "Nickname": "adeptus-custodes special moves",
+   "Name": "CardCustom",
+   "Nickname": "Shock Disembark Move (Special Move Type)",
+   "CardID": 100,
    "Transform": {
     "posX": 0,
-    "posY": 1,
+    "posY": 0,
     "posZ": 0,
     "rotX": 0,
     "rotY": 180,
@@ -14,9 +15,6 @@
     "scaleY": 1,
     "scaleZ": 1
    },
-   "DeckIDs": [
-    100
-   ],
    "CustomDeck": {
     "1": {
      "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/special-moves/adeptus-custodes-special-moves_01.png",
@@ -27,25 +25,7 @@
      "UniqueBack": false,
      "Type": 0
     }
-   },
-   "ContainedObjects": [
-    {
-     "Name": "CardCustom",
-     "Nickname": "Shock Disembark Move (Special Move Type)",
-     "CardID": 100,
-     "Transform": {
-      "posX": 0,
-      "posY": 0,
-      "posZ": 0,
-      "rotX": 0,
-      "rotY": 180,
-      "rotZ": 180,
-      "scaleX": 1,
-      "scaleY": 1,
-      "scaleZ": 1
-     }
-    }
-   ]
+   }
   }
  ]
 }
