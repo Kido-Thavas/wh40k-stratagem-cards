@@ -109,6 +109,7 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertEqual(saved_object["Name"], "CardCustom")
             self.assertEqual(saved_object["Nickname"], "Shock Disembark Move (Special Move Type)")
             self.assertEqual(saved_object["CardID"], 100)
+            self.assertTrue(saved_object["SidewaysCard"])
             custom = saved_object["CustomDeck"]["1"]
             self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
