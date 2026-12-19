@@ -2,8 +2,8 @@
 """Build TTS decks from rendered faction cards.
 
 High-detail sheets keep every texture within TTS's recommended 4096px limit.
-Portrait decks use 5x3 tiles (14 cards), square decks use 5x5 (24 cards),
-and landscape decks use 5x6 (29 cards), reserving the final slot on each sheet.
+Portrait and sideways-landscape cards use portrait 5x3 texture cells (14 cards);
+square decks use 5x5 (24 cards), reserving the final slot on each sheet.
 """
 from __future__ import annotations
 
@@ -224,9 +224,9 @@ def save_card_back(
 ) -> None:
     """Create a correctly shaped derivative of the approved faction back.
 
-    The original backs/<faction>.png is never modified. Square move decks
-    contain the complete portrait artwork centered on a sampled background,
-    avoiding distortion or cropping of the emblem, frame, or faction name.
+    The original backs/<faction>.png is never modified. Square backs are padded
+    without distortion. Landscape backs are first composed at landscape ratio,
+    then rotated into the portrait texture cell used by TTS.
     """
     if not source_path.is_file():
         raise FileNotFoundError(f"faction back not found: {source_path}")
@@ -433,7 +433,7 @@ def main() -> None:
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
         default="portrait", choices=["portrait", "square", "landscape"],
-        help="high-detail portrait 5x3, square 5x5, or landscape 5x6 deck",
+        help="high-detail portrait/sideways 5x3, square 5x5, or sideways-landscape deck",
     )
     args = parser.parse_args()
 
