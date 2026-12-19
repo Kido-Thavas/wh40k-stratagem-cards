@@ -8,7 +8,7 @@
    ```bash
    python scripts/build_faction.py <faction-slug>
    ```
-   This creates a stratagem deck in `decks/<faction-slug>/` and a separate army-rules, detachment-rules and enhancements deck in `decks/<faction-slug>-rules/`. Check the build output for generated card counts; an empty selection now stops with an error instead of creating an empty deck. All faction backs are in `backs/`.
+   This creates stratagem sheets in `decks/<faction-slug>/stratagems/` and a separate army-rules, detachment-rules and enhancements deck in `decks/<faction-slug>/rules/`. When Special Move Types are present, their landscape deck is in `decks/<faction-slug>/special-moves/`. Check the build output for generated card counts; an empty selection now stops with an error instead of creating an empty deck. All faction backs are in `backs/`.
 5. Set the faction's `"status"` to `"cards-done"` in `data/factions.json`, run `python scripts/status.py` and update the README table.
 6. Commit `sources/`, `decks/`, `backs/`, `data/`. Do not commit `cards/*.png` (git-ignored).
 

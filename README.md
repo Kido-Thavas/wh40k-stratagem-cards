@@ -18,9 +18,11 @@ data/factions.json        every faction (+ detachments as you add them), expecte
 sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full-resolution PNGs (git-ignored): army-rule/, special-move-types/,
                           and <detachment>/{detachment-rule,stratagems,enhancements}/
-decks/<faction>/          portrait stratagem TTS deck sheets (10x7), back and saved-object JSON
-decks/<faction>-rules/    portrait army/detachment rules and enhancement TTS deck
-decks/<faction>-special-moves/ landscape 7x7 Special Move Types TTS deck (when present)
+decks/<faction>/          faction deck folders:
+  stratagems/             portrait stratagem sheets (10x7)
+  rules/                  portrait army/detachment rules and enhancement sheets
+  special-moves/          landscape 7x7 Special Move Types sheets (when present)
+Each deck-type folder contains its sheets, back and saved-object JSON.
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
@@ -31,16 +33,16 @@ Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (
 ```bash
 python scripts/build_faction.py orks
 ```
-That builds the stratagem deck under `decks/<faction>/`, a rules/enhancements deck under
-`decks/<faction>-rules/`, and—when the export contains Special Move Types—a separate landscape deck
-`decks/<faction>-special-moves/` with landscape cards.
+That builds stratagems under `decks/<faction>/stratagems/`, rules and enhancements under
+`decks/<faction>/rules/`, and—when present—Special Move Types under
+`decks/<faction>/special-moves/` as landscape cards.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
 ## Quick start
 ```bash
 pip install -r requirements.txt
 python scripts/extract_cards.py sources/xenos/necrons/necrons.pdf cards/necrons      # 4K PNGs
-python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons
+python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/necrons/stratagems
 ```
 See [docs/tabletop-simulator.md](docs/tabletop-simulator.md) and [docs/adding-a-faction.md](docs/adding-a-faction.md).
 For a reusable guide to creating and maintaining GitHub projects, see

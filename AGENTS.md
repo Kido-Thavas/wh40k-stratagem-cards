@@ -12,9 +12,9 @@ and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted 
 ## Commands (run from repo root)
 - Stratagem cards from a print-tool PDF: `python scripts/extract_cards.py sources/<group>/<faction>/<faction>.pdf cards/<faction>`
 - Rules/enhancement cards from CSVs: `python scripts/make_rules_cards.py necrons emperors-children [--height 2048] [--include-boarding]`
-- Backs: final coloured designs live in `backs/<slug>.png` (one per faction, 1512x2112). There is no generator script; `build_deck.py` resizes them to `decks/<slug>/back.jpg`. Replace a PNG and re-run `build_deck.py` to change a back.
-- TTS decks: `python scripts/build_deck.py <slug> --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<slug>`
-  (rules decks: `build_deck.py <slug>-rules --cards cards/<slug> --kinds army-rule,detachment-rule,enhancements --back <slug>`)
+- Backs: final coloured designs live in `backs/<slug>.png` (one per faction, 1512x2112). There is no generator script; `build_deck.py` resizes them into `decks/<slug>/stratagems/back.png` by default. Replace a PNG and re-run `build_deck.py` to change a back.
+- TTS decks: `python scripts/build_deck.py <slug> --base-url https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<slug>/stratagems`
+  (rules use `decks/<slug>/rules/`; Special Move Types use `decks/<slug>/special-moves/` with the landscape shape.)
 - After changing deck output: `python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards`; `python scripts/status.py` for the README table.
 
 ## Conventions / gotchas
@@ -37,6 +37,6 @@ The chat sandbox has no network, GitHub/DeepSeek block fetching, and web_fetch c
 ## Vue rules-card renderer
 `render/` is a Node project that renders army rules, detachment rules and enhancements into the same `cards/<faction>/` folders.
 Run `npm run cards -- <slug>` from `render/`; it clears PNGs only in the rule-card folders it regenerates and leaves `stratagems/` untouched.
-Special Move Types remain on the Python path and are packaged as a separate square deck. The Vue renderer is not yet wired into
+Special Move Types remain on the Python path and are packaged as a separate landscape deck. The Vue renderer is not yet wired into
 `scripts/build_faction.py`; see `render/README.md`. Templates are in `render/src/cards/*.vue` and `render/src/style.css`, planning/splitting
 in `render/src/plan.js`, and HTML cleanup in `render/src/clean.js`.

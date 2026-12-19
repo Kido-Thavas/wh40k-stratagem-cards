@@ -4,7 +4,7 @@ Draws **army rules, detachment rules and enhancements** as 2.5×3.5 portrait PNG
 from the Wahapedia export (`data/source/wahapedia/*.csv`). The card look is a Vue 3 + Vite template
 (`src/`), so changing the design means editing `src/style.css` and `src/cards/*.vue`.
 The Python/Pillow path (`scripts/make_rules_cards.py`) remains available as a fallback. Special Move Types
-are left to that path, which creates the separate square-card deck.
+are left to that path, which creates the separate landscape-card deck.
 
 ## Use
 ```
@@ -39,3 +39,10 @@ mixed in with the new ones. `stratagems/` is not touched. Then build decks as be
 * The renderer is not wired into `scripts/build_faction.py`; Special Move Types remain a separate landscape deck from the Python path.
 * `CHROMIUM_PATH` can point Playwright at an existing Chromium; `CHROMIUM_NO_SANDBOX=1` for containers.
 * Fonts: Barlow and Barlow Condensed (SIL Open Font Licence) via @fontsource.
+
+
+## CI build check
+
+Repository CI installs this package from `package-lock.json` and runs `npm run build`.
+This verifies Vue component compilation and the Vite production bundle. The optional Vue
+renderer still does not replace the Python faction workflow.

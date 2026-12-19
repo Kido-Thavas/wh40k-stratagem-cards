@@ -4,9 +4,9 @@ A faction build can produce up to three separate decks:
 
 | Folder | Card shape | Contents |
 |---|---|---|
-| decks/<faction>/ | Portrait | Stratagems |
-| decks/<faction>-rules/ | Portrait | Army rules, detachment rules, enhancements |
-| decks/<faction>-special-moves/ | Landscape | Special Move Types (only for factions with these rules) |
+| decks/<faction>/stratagems/ | Portrait | Stratagems |
+| decks/<faction>/rules/ | Portrait | Army rules, detachment rules, enhancements |
+| decks/<faction>/special-moves/ | Landscape | Special Move Types (only for factions with these rules) |
 
 Each deck folder contains its card sheet(s), a matching back.png, and a saved-object JSON file. PNG is the default lossless format; JPG remains an optional smaller-file setting.
 
@@ -34,14 +34,14 @@ The saved-object JSON is generated in TTS format. The saved-object load path has
 Choose Objects → Components → Cards → Custom Deck.
 
 For the ordinary portrait decks:
-- Face: the raw URL of the faction sheet, for example adeptus-custodes_01.png.
+- Face: the raw URL of the faction sheet inside `decks/<faction>/stratagems/` or `decks/<faction>/rules/`, for example adeptus-custodes_01.png.
 - Back: the raw URL of back.png.
 - Width: 10; Height: 7.
 - Set the card count to the number of cards on that sheet, using the saved-object JSON CustomDeck and ContainedObjects entries.
 - Enable Back is hidden.
 
 For a Special Move Types deck:
-- Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.png.
+- Face: the raw URL of the faction special-moves sheet inside `decks/<faction>/special-moves/`, for example adeptus-custodes-special-moves_01.png.
 - Back: the raw URL of the landscape deck's back.png.
 - Width: 7; Height: 7.
 - Set the card count to the number of special-move cards on the sheet.
