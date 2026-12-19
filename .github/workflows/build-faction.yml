@@ -119,7 +119,9 @@ jobs:
             ## Generated TTS deck assets
 
             This pull request contains the deck sheets, faction backs, and saved-object JSON
-            produced by the Build faction workflow.
+            produced by the Build faction workflow. All generated decks are grouped under
+            decks/<faction>/stratagems, decks/<faction>/rules and, when present,
+            decks/<faction>/special-moves.
 
             The saved-object JSON uses raw URLs on main. Merge this pull request before
             loading the JSON in Tabletop Simulator so those image URLs resolve.
