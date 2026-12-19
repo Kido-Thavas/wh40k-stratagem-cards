@@ -131,11 +131,11 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit.\nEFFECT: Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a Normal move, but must end that move as close as possible to that enemy unit."
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, just after an enemy unit ends a Fall Back move.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit.\nEFFECT: Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a Normal move, but must end that move as close as possible to that enemy unit."
     },
     {
      "Name": "CardCustom",
-     "Nickname": "Insanity’S Ire",
+     "Nickname": "Insanity\u2019S Ire",
      "CardID": 101,
      "Transform": {
       "posX": 0,
@@ -148,7 +148,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot.\nTARGET: That DESTROYER CULT/FLAYED ONES unit.\nEFFECT: Your unit can make a surge move of up to D6\"."
+     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot.\nTARGET: That DESTROYER CULT/FLAYED ONES unit.\nEFFECT: Your unit can make a surge move of up to D6\"."
     },
     {
      "Name": "CardCustom",
@@ -165,7 +165,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Annihilation Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -182,7 +182,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength.\nEFFECT: Your unit’s Reanimation Protocols activate."
+     "Description": "Annihilation Legion | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength.\nEFFECT: Your unit\u2019s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
@@ -301,7 +301,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One NECRONS unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.\nEFFECT: Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit]."
+     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\nTARGET: One NECRONS unit from your army that had one or more of its models destroyed as a result of the attacking unit\u2019s attacks.\nEFFECT: Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit]."
     },
     {
      "Name": "CardCustom",
@@ -318,7 +318,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit destroys a NECRONS unit from your army.\nTARGET: One NECRONS CHARACTER unit from your army that was within 6\" of that NECRONS unit when it was destroyed.\nEFFECT: After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
+     "Description": "Awakened Dynasty | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit destroys a NECRONS unit from your army.\nTARGET: One NECRONS CHARACTER unit from your army that was within 6\" of that NECRONS unit when it was destroyed.\nEFFECT: After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
     },
     {
      "Name": "CardCustom",
@@ -335,7 +335,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
     },
     {
      "Name": "CardCustom",
@@ -352,7 +352,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Court | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly CANOPTEK model makes an attack that targets the attacking unit, add 1 to the Hit roll and add 1 to the Wound roll."
+     "Description": "Canoptek Court | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One CRYPTEK model from your army that was destroyed by one of the attacking unit\u2019s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly CANOPTEK model makes an attack that targets the attacking unit, add 1 to the Hit roll and add 1 to the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -369,7 +369,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Court | Battle Tactic Stratagem | 2CP\nWHEN: The start of your Shooting phase or the start of the Fight phase.\nTARGET: One CRYPTEK or CANOPTEK unit from your army that is wholly within your army’s Power Matrix.\nEFFECT: Until the end of the phase, weapons equipped by CRYPTEK or CANOPTEK models in your unit have the [DEVASTATING WOUNDS] ability."
+     "Description": "Canoptek Court | Battle Tactic Stratagem | 2CP\nWHEN: The start of your Shooting phase or the start of the Fight phase.\nTARGET: One CRYPTEK or CANOPTEK unit from your army that is wholly within your army\u2019s Power Matrix.\nEFFECT: Until the end of the phase, weapons equipped by CRYPTEK or CANOPTEK models in your unit have the [DEVASTATING WOUNDS] ability."
     },
     {
      "Name": "CardCustom",
@@ -386,7 +386,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\nTARGET: One CANOPTEK unit from your army that is within 8\" of that enemy unit.\nEFFECT: Your unit can make a Normal move of up to 6\"."
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\nTARGET: One CANOPTEK unit from your army that is within 8\" of that enemy unit.\nEFFECT: Your unit can make a Normal move of up to 6\"."
     },
     {
      "Name": "CardCustom",
@@ -420,7 +420,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.\nEFFECT: Your unit’s Reanimation Protocols activate."
+     "Description": "Canoptek Court | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Charge phase, just after an enemy unit has declared a charge.\nTARGET: One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army\u2019s Power Matrix.\nEFFECT: Your unit\u2019s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
@@ -471,7 +471,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Canoptek Harvesters | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One CRYPTEK model from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, your model has a 4+ invulnerable save."
+     "Description": "Canoptek Harvesters | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One CRYPTEK model from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, your model has a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
@@ -505,7 +505,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One Cryptek model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly NECRONS model makes an attack that targets the attacking unit, you can re-roll the Hit roll."
+     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One Cryptek model from your army that was destroyed by one of the attacking unit\u2019s attacks. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the battle, each time a friendly NECRONS model makes an attack that targets the attacking unit, you can re-roll the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -522,7 +522,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Cryptek Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: If your unit has the Necron Warriors keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the Immortals keyword, until the end of the phase, models in your unit have a 4+ invulnerable save."
+     "Description": "Cryptek Conclave | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Cryptek Infantry unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: If your unit has the Necron Warriors keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the Immortals keyword, until the end of the phase, models in your unit have a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
@@ -539,7 +539,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cryptek Conclave | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll. If your unit has the Cryptek keyword, you can also ignore any or all modifiers to the Wound roll."
+     "Description": "Cryptek Conclave | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase.\nTARGET: One NECRONS unit from your army that has not been selected to shoot or fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack\u2019s Ballistic Skill or Weapon Skill characteristic; the Hit roll. If your unit has the Cryptek keyword, you can also ignore any or all modifiers to the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -556,7 +556,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cryptek Conclave | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Command phase.\nTARGET: One NECRONS unit from your army within range of one or more objective markers.\nEFFECT: Your unit’s Reanimation Protocols activate. If it is a Cryptek unit, it reanimates an additional 1 wound."
+     "Description": "Cryptek Conclave | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Command phase.\nTARGET: One NECRONS unit from your army within range of one or more objective markers.\nEFFECT: Your unit\u2019s Reanimation Protocols activate. If it is a Cryptek unit, it reanimates an additional 1 wound."
     },
     {
      "Name": "CardCustom",
@@ -624,7 +624,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cursed Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Destroyer Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Cursed Legion | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Destroyer Cult unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -658,7 +658,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cursed Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after the first time a Destroyer Cult unit from your army destroys an enemy unit this turn.\nTARGET: One friendly NECRONS unit (excluding Monsters and Vehicles) within 9\" of that DESTROYER CULT unit.\nEFFECT: The friendly unit’s Reanimation Protocols activate."
+     "Description": "Cursed Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after the first time a Destroyer Cult unit from your army destroys an enemy unit this turn.\nTARGET: One friendly NECRONS unit (excluding Monsters and Vehicles) within 9\" of that DESTROYER CULT unit.\nEFFECT: The friendly unit\u2019s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
@@ -692,7 +692,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Cursed Legion | Strategic Ploy Stratagem | 2CP\nWHEN: End of your opponent’s Charge phase.\nTARGET: One NECRONS unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.\nEFFECT: Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge."
+     "Description": "Cursed Legion | Strategic Ploy Stratagem | 2CP\nWHEN: End of your opponent\u2019s Charge phase.\nTARGET: One NECRONS unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.\nEFFECT: Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge."
     },
     {
      "Name": "CardCustom",
@@ -794,7 +794,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Hand of the Dynasty | Hand of the Dynasty Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot.\nTARGET: That IMMORTALS/NECRON WARRIORS unit.\nEFFECT: Your unit shoots using snap shooting , but while doing so your unit can only target that enemy unit."
+     "Description": "Hand of the Dynasty | Hand of the Dynasty Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot.\nTARGET: That IMMORTALS/NECRON WARRIORS unit.\nEFFECT: Your unit shoots using snap shooting , but while doing so your unit can only target that enemy unit."
     },
     {
      "Name": "CardCustom",
@@ -930,7 +930,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One TITANIC model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit.\nEFFECT: Until the end of the phase, weapons equipped by models in the attacking unit have the [HAZARDOUS] ability."
+     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One TITANIC model from your army that was selected as the target of one or more of the attacking unit\u2019s attacks and is within 18\" of the attacking unit.\nEFFECT: Until the end of the phase, weapons equipped by models in the attacking unit have the [HAZARDOUS] ability."
     },
     {
      "Name": "CardCustom",
@@ -947,7 +947,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly MONOLITH model.\nEFFECT: Remove your INFANTRY unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your MONOLITH model and not within Engagement Range of one or more enemy units."
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\nTARGET: One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit\u2019s attacks and one friendly MONOLITH model.\nEFFECT: Remove your INFANTRY unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your MONOLITH model and not within Engagement Range of one or more enemy units."
     },
     {
      "Name": "CardCustom",
@@ -964,7 +964,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save."
+     "Description": "Hypercrypt Legion | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, models in your unit have a 4+ invulnerable save."
     },
     {
      "Name": "CardCustom",
@@ -981,7 +981,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: Your NECRONS WARLORD .\nEFFECT: For each of your NECRONS units in Reserves, that Reserves unit’s Reanimation Protocols activate."
+     "Description": "Hypercrypt Legion | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: Your NECRONS WARLORD .\nEFFECT: For each of your NECRONS units in Reserves, that Reserves unit\u2019s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
@@ -1015,7 +1015,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Obeisance Phalanx | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
+     "Description": "Obeisance Phalanx | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack."
     },
     {
      "Name": "CardCustom",
@@ -1032,7 +1032,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One LYCHGUARD or TRIARCH PRAETORIANS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making attacks, and is then removed from play."
+     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One LYCHGUARD or TRIARCH PRAETORIANS unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model\u2019s unit has finished making attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
@@ -1083,7 +1083,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after your opponent’s WARLORD is destroyed.\nTARGET: Your NECRONS WARLORD .\nEFFECT: Until the end of the battle, each time an enemy unit takes a Battle-shock or Leadership test, subtract 1 from the result."
+     "Description": "Obeisance Phalanx | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after your opponent\u2019s WARLORD is destroyed.\nTARGET: Your NECRONS WARLORD .\nEFFECT: Until the end of the battle, each time an enemy unit takes a Battle-shock or Leadership test, subtract 1 from the result."
     },
     {
      "Name": "CardCustom",
@@ -1100,7 +1100,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Pantheon of Woe | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+     "Description": "Pantheon of Woe | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One NECRONS unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
@@ -1117,7 +1117,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after a Necrons Monster model from your army is destroyed, before making its Deadly Demise roll.\nTARGET: That NECRONS MONSTER model. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the phase, your model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6."
+     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Any phase, just after a Necrons Monster model from your army is destroyed, before making its Deadly Demise roll.\nTARGET: That NECRONS MONSTER model. You can use this Stratagem on that model even though it was just destroyed.\nEFFECT: Until the end of the phase, your model\u2019s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6."
     },
     {
      "Name": "CardCustom",
@@ -1151,7 +1151,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after a Necrons Monster unit from your army destroys an enemy unit.\nTARGET: One friendly NECRONS unit (excluding Monsters) within 6\" of that MONSTER unit.\nEFFECT: If that enemy unit was unravelling at the start of the phase, your friendly unit’s Reanimation Protocols activate.\nRESTRICTIONS: You can only use this Stratagem once per turn."
+     "Description": "Pantheon of Woe | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after a Necrons Monster unit from your army destroys an enemy unit.\nTARGET: One friendly NECRONS unit (excluding Monsters) within 6\" of that MONSTER unit.\nEFFECT: If that enemy unit was unravelling at the start of the phase, your friendly unit\u2019s Reanimation Protocols activate.\nRESTRICTIONS: You can only use this Stratagem once per turn."
     },
     {
      "Name": "CardCustom",
@@ -1185,7 +1185,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Pantheon of Woe | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back.\nTARGET: One NECRONS unit from your army that is within Engagement Range of that enemy unit.\nEFFECT: When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
+     "Description": "Pantheon of Woe | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, when an unravelling enemy unit is selected to Fall Back.\nTARGET: One NECRONS unit from your army that is within Engagement Range of that enemy unit.\nEFFECT: When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
     },
     {
      "Name": "CardCustom",
@@ -1202,7 +1202,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
+     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Ranged attacks that target your unit with a S greater than your unit\u2019s T have -1 to wound rolls."
     },
     {
      "Name": "CardCustom",
@@ -1236,7 +1236,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Your unit can make a normal move of up to D3+3\"."
+     "Description": "Skyshroud Spearhead | Skyshroud Spearhead Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit.\nTARGET: That NECRONS MOUNTED unit.\nEFFECT: Your unit can make a normal move of up to D3+3\"."
     },
     {
      "Name": "CardCustom",
@@ -1287,7 +1287,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: End of your Fight phase.\nTARGET: One NECRONS unit (excluding Monster and Titanic units) from your army that is within range of one or more objective markers you control.\nEFFECT: Your unit’s Reanimation Protocols activate."
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: End of your Fight phase.\nTARGET: One NECRONS unit (excluding Monster and Titanic units) from your army that is within range of one or more objective markers you control.\nEFFECT: Your unit\u2019s Reanimation Protocols activate."
     },
     {
      "Name": "CardCustom",
@@ -1321,7 +1321,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One NECRONS unit from your army (excluding Monster and Titanic units) that was the target of one or more of the attacking unit’s attacks.\nEFFECT: Your unit can make a Normal move of up to D6\"."
+     "Description": "Starshatter Arsenal | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has shot.\nTARGET: One NECRONS unit from your army (excluding Monster and Titanic units) that was the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Your unit can make a Normal move of up to D6\"."
     },
     {
      "Name": "CardCustom",
@@ -1338,7 +1338,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Starshatter Arsenal | Battle Tactic Stratagem | 2CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll."
+     "Description": "Starshatter Arsenal | Battle Tactic Stratagem | 2CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -1355,7 +1355,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot.\nTARGET: That OBELISK/TESSERACT VAULT unit.\nEFFECT: Your unit’s Tesla Sphere weapons have +1 AP ."
+     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot.\nTARGET: That OBELISK/TESSERACT VAULT unit.\nEFFECT: Your unit\u2019s Tesla Sphere weapons have +1 AP ."
     },
     {
      "Name": "CardCustom",
@@ -1389,7 +1389,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit.\nTARGET: That NECRONS TITANIC FLY unit.\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
+     "Description": "The Phaeron's Armoury | The Phaeron's Armoury Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit.\nTARGET: That NECRONS TITANIC FLY unit.\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
     },
     {
      "Name": "CardCustom",

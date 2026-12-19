@@ -98,7 +98,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Carnival of Excess | Strategic Ploy Stratagem | 2CP\nWHEN: End of your opponent’s Fight phase.\nTARGET: One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly Emperor’s Children units."
+     "Description": "Carnival of Excess | Strategic Ploy Stratagem | 2CP\nWHEN: End of your opponent\u2019s Fight phase.\nTARGET: One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly Emperor\u2019s Children units."
     },
     {
      "Name": "CardCustom",
@@ -115,7 +115,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Carnival of Excess | Strategic Ploy Stratagem | 1CP\nWHEN: Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.\nTARGET: That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.\nEFFECT: Your EMPEROR’S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
+     "Description": "Carnival of Excess | Strategic Ploy Stratagem | 1CP\nWHEN: Fight phase, just after a LEGIONS OF EXCESS unit from your army destroys an enemy unit.\nTARGET: That Legions OF Excess unit and one friendly Emperor\u2019s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.\nEFFECT: Your EMPEROR\u2019S CHILDREN unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
     },
     {
      "Name": "CardCustom",
@@ -132,7 +132,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
+     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an Emperor\u2019s Children unit from your army destroys an enemy unit.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Select one friendly Legions of Excess unit within 6\" of your unit. One model in that LEGIONS OF EXCESS unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
     },
     {
      "Name": "CardCustom",
@@ -149,7 +149,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One LEGIONS OF EXCESS unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor’s Children units from your army."
+     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One LEGIONS OF EXCESS unit from your army.\nEFFECT: Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor\u2019s Children units from your army."
     },
     {
      "Name": "CardCustom",
@@ -166,7 +166,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Carnival of Excess | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -200,7 +200,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Wargear Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets a model in your unit, worsen the Armour Penetration characteristic of that attack by 1."
+     "Description": "Coterie of the Conceited | Wargear Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the attacking unit has finished making its attacks, each time an attack targets a model in your unit, worsen the Armour Penetration characteristic of that attack by 1."
     },
     {
      "Name": "CardCustom",
@@ -217,7 +217,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Strategic Ploy Stratagem | 1CP\nWHEN: Start of the Fight phase.\nTARGET: One Emperor’s Children Infantry unit from your army.\nEFFECT: Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks."
+     "Description": "Coterie of the Conceited | Strategic Ploy Stratagem | 1CP\nWHEN: Start of the Fight phase.\nTARGET: One Emperor\u2019s Children Infantry unit from your army.\nEFFECT: Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks."
     },
     {
      "Name": "CardCustom",
@@ -234,7 +234,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor’s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
+     "Description": "Coterie of the Conceited | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -251,7 +251,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Strategic Ploy Stratagem | 1CP\nWHEN: Any phase, just after a mortal wound or attack is allocated to a model in an Emperor’s Children unit from your army.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds."
+     "Description": "Coterie of the Conceited | Strategic Ploy Stratagem | 1CP\nWHEN: Any phase, just after a mortal wound or attack is allocated to a model in an Emperor\u2019s Children unit from your army.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds."
     },
     {
      "Name": "CardCustom",
@@ -268,7 +268,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Increase your pledge to Slaanesh by 1.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
+     "Description": "Coterie of the Conceited | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor\u2019s Children unit from your army destroys an enemy unit.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Increase your pledge to Slaanesh by 1.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
     },
     {
      "Name": "CardCustom",
@@ -285,7 +285,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Coterie of the Conceited | Epic Deed Stratagem | 1CP\nWHEN: Command phase.\nTARGET: One Emperor’s Children unit from your army.\nEFFECT: Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll."
+     "Description": "Coterie of the Conceited | Epic Deed Stratagem | 1CP\nWHEN: Command phase.\nTARGET: One Emperor\u2019s Children unit from your army.\nEFFECT: Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack\u2019s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -302,7 +302,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has shot.\nTARGET: One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.\nEFFECT: Your unit can make a surge move of up to D6\"."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has shot.\nTARGET: One EMPEROR\u2019S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.\nEFFECT: Your unit can make a surge move of up to D6\"."
     },
     {
      "Name": "CardCustom",
@@ -319,7 +319,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One Emperor’s Children unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time an EMPEROR’S CHILDREN model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Shooting phase.\nTARGET: One Emperor\u2019s Children unit from your army that has not been selected to shoot this phase.\nEFFECT: Until the end of the phase, each time an EMPEROR\u2019S CHILDREN model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1."
     },
     {
      "Name": "CardCustom",
@@ -336,7 +336,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase.\nTARGET: One Emperor’s Children unit from your army.\nEFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army.\nEFFECT: Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -353,7 +353,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One Emperor’s Children Daemon unit from your army.\nEFFECT: Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One Emperor\u2019s Children Daemon unit from your army.\nEFFECT: Until the end of the phase, you can re-roll Charge rolls for friendly Emperor\u2019s Children units within 6\" of your unit."
     },
     {
      "Name": "CardCustom",
@@ -370,7 +370,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 2CP\nWHEN: Fight phase.\nTARGET: One Emperor’s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 2CP\nWHEN: Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -387,7 +387,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Movement phase or your Charge phase.\nTARGET: One Emperor’s Children Daemon unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
+     "Description": "Court of the Phoenician | Court of the Phoenician Stratagem | 1CP\nWHEN: Your Movement phase or your Charge phase.\nTARGET: One Emperor\u2019s Children Daemon unit from your army that has not been selected to move or charge this phase.\nEFFECT: Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
     },
     {
      "Name": "CardCustom",
@@ -404,7 +404,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.\nTARGET: That EMPEROR’S CHILDREN TERMINATOR unit.\nEFFECT: Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
+     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR\u2019S CHILDREN TERMINATOR unit.\nTARGET: That EMPEROR\u2019S CHILDREN TERMINATOR unit.\nEFFECT: Attacks that target your unit with a S greater than your unit\u2019s T have -1 to wound rolls."
     },
     {
      "Name": "CardCustom",
@@ -421,7 +421,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.\nTARGET: That EMPEROR’S CHILDREN TERMINATOR unit\nEFFECT: Your unit’s attacks have +2 S ."
+     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, when a friendly EMPEROR\u2019S CHILDREN TERMINATOR unit is selected to attack.\nTARGET: That EMPEROR\u2019S CHILDREN TERMINATOR unit\nEFFECT: Your unit\u2019s attacks have +2 S ."
     },
     {
      "Name": "CardCustom",
@@ -438,7 +438,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: End of your opponent’s Fight phase.\nTARGET: One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit.\nEFFECT: Place your unit in strategic reserves."
+     "Description": "Elegant Brutes | Elegant Brutes Stratagem | 1CP\nWHEN: End of your opponent\u2019s Fight phase.\nTARGET: One friendly unengaged EMPEROR\u2019S CHILDREN TERMINATOR unit.\nEFFECT: Place your unit in strategic reserves."
     },
     {
      "Name": "CardCustom",
@@ -455,7 +455,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot.\nTARGET: That EMPEROR’S CHILDREN BATTLELINE unit.\nEFFECT: Those ranged attacks do not prevent your unit from being hidden."
+     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Your Shooting phase, when a friendly EMPEROR\u2019S CHILDREN BATTLELINE unit is selected to shoot.\nTARGET: That EMPEROR\u2019S CHILDREN BATTLELINE unit.\nEFFECT: Those ranged attacks do not prevent your unit from being hidden."
     },
     {
      "Name": "CardCustom",
@@ -472,7 +472,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Start of your Shooting phase.\nTARGET: One friendly EMPEROR’S CHILDREN BATTLELINE unit.\nEFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
+     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Start of your Shooting phase.\nTARGET: One friendly EMPEROR\u2019S CHILDREN BATTLELINE unit.\nEFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
     },
     {
      "Name": "CardCustom",
@@ -489,7 +489,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective.\nTARGET: That EMPEROR’S CHILDREN BATTLELINE unit.\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
+     "Description": "Frenzied Host | Frenzied Host Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR\u2019S CHILDREN BATTLELINE unit within range of an objective.\nTARGET: That EMPEROR\u2019S CHILDREN BATTLELINE unit.\nEFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
     },
     {
      "Name": "CardCustom",
@@ -506,7 +506,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -523,7 +523,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Battle Tactic Stratagem | 2CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children iNFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
+     "Description": "Mercurial Host | Battle Tactic Stratagem | 2CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children iNFANTRY unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
     },
     {
      "Name": "CardCustom",
@@ -540,7 +540,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Strategic Ploy Stratagem | 1CP\nWHEN: End of your opponent’s Fight phase.\nTARGET: One Emperor’s Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves."
+     "Description": "Mercurial Host | Strategic Ploy Stratagem | 1CP\nWHEN: End of your opponent\u2019s Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.\nEFFECT: Remove your unit from the battlefield and place it into Strategic Reserves."
     },
     {
      "Name": "CardCustom",
@@ -557,7 +557,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\nTARGET: One Emperor’s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.\nEFFECT: Your unit can make a Normal move of up to 6\"."
+     "Description": "Mercurial Host | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\nTARGET: One Emperor\u2019s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.\nEFFECT: Your unit can make a Normal move of up to 6\"."
     },
     {
      "Name": "CardCustom",
@@ -574,7 +574,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Emperor’s Children Infantry unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
+     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Emperor\u2019s Children Infantry unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
     },
     {
      "Name": "CardCustom",
@@ -591,7 +591,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor’s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
+     "Description": "Mercurial Host | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army that has not been selected to fight this phase.\nEFFECT: Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
     },
     {
      "Name": "CardCustom",
@@ -608,7 +608,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor’s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1."
+     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One Emperor\u2019s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.\nEFFECT: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1."
     },
     {
      "Name": "CardCustom",
@@ -625,7 +625,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit Falls Back.\nTARGET: One Emperor’s Children unit from your army (you can only select a Vehicle if it is a Walker) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.\nEFFECT: Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn."
+     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 2CP\nWHEN: Your opponent\u2019s Movement phase, just after an enemy unit Falls Back.\nTARGET: One Emperor\u2019s Children unit from your army (you can only select a Vehicle if it is a Walker) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.\nEFFECT: Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn."
     },
     {
      "Name": "CardCustom",
@@ -642,7 +642,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 2CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 2CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
@@ -659,7 +659,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -676,7 +676,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just before an Emperor’s Children unit from your army Consolidates.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units."
+     "Description": "Peerless Bladesmen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase, just before an Emperor\u2019s Children unit from your army Consolidates.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units."
     },
     {
      "Name": "CardCustom",
@@ -693,7 +693,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Command phase.\nTARGET: One Emperor’s Children unit from your army that made a Charge move in the previous turn and destroyed one or more enemy units in the previous Fight phase.\nEFFECT: Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase."
+     "Description": "Peerless Bladesmen | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Command phase.\nTARGET: One Emperor\u2019s Children unit from your army that made a Charge move in the previous turn and destroyed one or more enemy units in the previous Fight phase.\nEFFECT: Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase."
     },
     {
      "Name": "CardCustom",
@@ -710,7 +710,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).\nEFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your Command phase.\nTARGET: One Emperor\u2019s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).\nEFFECT: Select one objective marker you control that your TRANSPORT is within range of. That objective marker remains under your control until your opponent\u2019s Level of Control over that objective marker is greater than yours at the end of a phase."
     },
     {
      "Name": "CardCustom",
@@ -727,7 +727,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.\nEFFECT: Your EMPEROR’S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation."
+     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your Charge phase.\nTARGET: One Emperor\u2019s Children unit from your army that disembarked from a Transport that made a Normal move this turn.\nEFFECT: Your EMPEROR\u2019S CHILDREN unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation."
     },
     {
      "Name": "CardCustom",
@@ -744,7 +744,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Epic Deed Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Emperor’s Children Vehicle unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding MONSTERS and VEHICLES ). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
+     "Description": "Rapid Evisceration | Epic Deed Stratagem | 1CP\nWHEN: Your Movement phase.\nTARGET: One Emperor\u2019s Children Vehicle unit from your army that has not been selected to move this phase.\nEFFECT: Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding MONSTERS and VEHICLES ). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
     },
     {
      "Name": "CardCustom",
@@ -761,7 +761,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: End of the Fight phase.\nTARGET: One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.\nEFFECT: If your EMPEROR’S CHILDREN unit is wholly within 6\" of that TRANSPORT , it can embark within it. Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT ."
+     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: End of the Fight phase.\nTARGET: One EMPEROR\u2019S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.\nEFFECT: If your EMPEROR\u2019S CHILDREN unit is wholly within 6\" of that TRANSPORT , it can embark within it. Your unit can embark within that TRANSPORT in a turn it disembarked from a TRANSPORT ."
     },
     {
      "Name": "CardCustom",
@@ -778,7 +778,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: End of your opponent’s Fight phase.\nTARGET: One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.\nEFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves."
+     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: End of your opponent\u2019s Fight phase.\nTARGET: One Emperor\u2019s Children Transport from your army, or up to two Emperor\u2019s Children Dedicated Transports from your army.\nEFFECT: For each of those TRANSPORTS wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves."
     },
     {
      "Name": "CardCustom",
@@ -795,7 +795,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: One Emperor’s Children unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units."
+     "Description": "Rapid Evisceration | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children Transport from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: One Emperor\u2019s Children unit embarked within your TRANSPORT can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that TRANSPORT and not within Engagement Range of one or more enemy units."
     },
     {
      "Name": "CardCustom",
@@ -812,7 +812,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Strategic Ploy Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor’s Children Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
+     "Description": "Slaanesh\u2019s Chosen | Strategic Ploy Stratagem | 1CP\nWHEN: Fight phase, just after an enemy unit has selected its targets.\nTARGET: One Emperor\u2019s Children Character unit from your army that was selected as the target of one or more of the attacking unit\u2019s attacks.\nEFFECT: Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army\u2019s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
     },
     {
      "Name": "CardCustom",
@@ -829,7 +829,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One or more Emperor’s Children Character units from your army that have not been selected to fight this phase.\nEFFECT: Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those CHARACTER units have the [SUSTAINED HITS 1] ability while targeting that enemy unit."
+     "Description": "Slaanesh\u2019s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Fight phase.\nTARGET: One or more Emperor\u2019s Children Character units from your army that have not been selected to fight this phase.\nEFFECT: Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those CHARACTER units have the [SUSTAINED HITS 1] ability while targeting that enemy unit."
     },
     {
      "Name": "CardCustom",
@@ -846,7 +846,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
+     "Description": "Slaanesh\u2019s Chosen | Epic Deed Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor\u2019s Children Character unit becomes your army\u2019s Favoured Champions.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result.\nRESTRICTIONS: You can only use this Stratagem once per battle round."
     },
     {
      "Name": "CardCustom",
@@ -863,7 +863,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.\nTARGET: Your army’s Favoured Champions unit.\nEFFECT: Until the end of the phase, each time a model in an EMPEROR’S CHILDREN CHARACTER unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack."
+     "Description": "Slaanesh\u2019s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Your Shooting phase or the Fight phase, just after an Emperor\u2019s Children Character unit becomes your army\u2019s Favoured Champions, or just after your army\u2019s Favoured Champions unit destroys an enemy unit.\nTARGET: Your army\u2019s Favoured Champions unit.\nEFFECT: Until the end of the phase, each time a model in an EMPEROR\u2019S CHILDREN CHARACTER unit from your army that is not your army\u2019s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack."
     },
     {
      "Name": "CardCustom",
@@ -880,7 +880,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\nTARGET: That EMPEROR’S CHILDREN CHARACTER unit.\nEFFECT: Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
+     "Description": "Slaanesh\u2019s Chosen | Battle Tactic Stratagem | 1CP\nWHEN: Your Charge phase, when a friendly EMPEROR\u2019S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\nTARGET: That EMPEROR\u2019S CHILDREN CHARACTER unit.\nEFFECT: Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
     },
     {
      "Name": "CardCustom",
@@ -897,7 +897,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Slaanesh’s Chosen | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.\nTARGET: That EMPEROR’S CHILDREN CHARACTER unit.\nEFFECT: Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that surge move ."
+     "Description": "Slaanesh\u2019s Chosen | Strategic Ploy Stratagem | 1CP\nWHEN: Your opponent\u2019s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR\u2019S CHILDREN CHARACTER unit this phase has shot.\nTARGET: That EMPEROR\u2019S CHILDREN CHARACTER unit.\nEFFECT: Your unit can make a surge move of up to D6\". If your unit is not your army\u2019s Favoured Champions, you can re-roll the dice to determine the distance of that surge move ."
     },
     {
      "Name": "CardCustom",
@@ -914,7 +914,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Spectacle of Slaughter | Spectacle of Slaughter Stratagem | 1CP\nWHEN: Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.\nTARGET: That FLAWLESS BLADES unit.\nEFFECT: Your unit’s melee attacks have [PRECISION]."
+     "Description": "Spectacle of Slaughter | Spectacle of Slaughter Stratagem | 1CP\nWHEN: Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.\nTARGET: That FLAWLESS BLADES unit.\nEFFECT: Your unit\u2019s melee attacks have [PRECISION]."
     },
     {
      "Name": "CardCustom",
@@ -931,7 +931,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Spectacle of Slaughter | Spectacle of Slaughter Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.\nTARGET: That FLAWLESS BLADES unit.\nEFFECT: Your unit can make a normal move of up to D3+3\"."
+     "Description": "Spectacle of Slaughter | Spectacle of Slaughter Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that FLAWLESS BLADES unit is unengaged.\nTARGET: That FLAWLESS BLADES unit.\nEFFECT: Your unit can make a normal move of up to D3+3\"."
     },
     {
      "Name": "CardCustom",
@@ -965,7 +965,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Start of the Fight phase.\nTARGET: One EMPEROR’S CHILDREN unit from your army.\nEFFECT: Each enemy unit within Engagement Range of your unit must take a Battle-shock test. Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
+     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Start of the Fight phase.\nTARGET: One EMPEROR\u2019S CHILDREN unit from your army.\nEFFECT: Each enemy unit within Engagement Range of your unit must take a Battle-shock test. Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "Name": "CardCustom",
@@ -999,7 +999,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Your Movement phase, just after an EMPEROR’S CHILDREN unit from your army opens a Hatchway.\nTARGET: That EMPEROR’S CHILDREN unit.\nEFFECT: Your unit can make a Normal move of up to 3\"."
+     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Your Movement phase, just after an EMPEROR\u2019S CHILDREN unit from your army opens a Hatchway.\nTARGET: That EMPEROR\u2019S CHILDREN unit.\nEFFECT: Your unit can make a Normal move of up to 3\"."
     },
     {
      "Name": "CardCustom",
@@ -1016,7 +1016,7 @@
       "scaleY": 1,
       "scaleZ": 1
      },
-     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.\nTARGET: One EMPEROR’S CHILDREN unit from your army that was within Engagement Range of that enemy unit at the start of the phase.\nEFFECT: Your unit can make a Normal move of up to 3\"."
+     "Description": "Sublime Strike | Battle Tactic Stratagem | 1CP\nWHEN: Your opponent\u2019s Movement phase, just after an enemy unit ends a Fall Back move.\nTARGET: One EMPEROR\u2019S CHILDREN unit from your army that was within Engagement Range of that enemy unit at the start of the phase.\nEFFECT: Your unit can make a Normal move of up to 3\"."
     }
    ]
   }
