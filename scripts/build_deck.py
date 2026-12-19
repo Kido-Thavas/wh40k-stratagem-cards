@@ -369,20 +369,27 @@ def build_deck(
         deck_kind = "stratagems"
         faction_name = slug
 
-    saved_object = {
-        "ObjectStates": [{
-            "Name": "DeckCustom",
-            "Nickname": f"{faction_name} {deck_kind}",
-            "Transform": {
-                "posX": 0, "posY": 1, "posZ": 0,
-                "rotX": 0, "rotY": 180, "rotZ": 180,
-                "scaleX": 1, "scaleY": 1, "scaleZ": 1,
-            },
-            "DeckIDs": deck_ids,
-            "CustomDeck": custom_decks,
-            "ContainedObjects": contained_objects,
-        }]
-    }
+    if len(contained_objects) == 1:
+        # TTS expects a standalone CardCustom object when there is only one card.
+        # A DeckCustom containing one card does not reliably spawn from Saved Objects.
+        single_card = dict(contained_objects[0])
+        single_card["CustomDeck"] = custom_decks
+        saved_object = {"ObjectStates": [single_card]}
+    else:
+        saved_object = {
+            "ObjectStates": [{
+                "Name": "DeckCustom",
+                "Nickname": f"{faction_name} {deck_kind}",
+                "Transform": {
+                    "posX": 0, "posY": 1, "posZ": 0,
+                    "rotX": 0, "rotY": 180, "rotZ": 180,
+                    "scaleX": 1, "scaleY": 1, "scaleZ": 1,
+                },
+                "DeckIDs": deck_ids,
+                "CustomDeck": custom_decks,
+                "ContainedObjects": contained_objects,
+            }]
+        }
     json_path = output_dir / f"{slug}.tts.json"
     with json_path.open("w", encoding="utf-8") as handle:
         json.dump(saved_object, handle, indent=1, ensure_ascii=False)
