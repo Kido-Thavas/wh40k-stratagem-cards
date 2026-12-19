@@ -32,8 +32,8 @@ class StratagemTitleLayoutTests(unittest.TestCase):
         image = Image.new("RGB", (2926, 4096), (40, 40, 40))
         full_title = "INESCAPABLE VENGEANCE"
 
-        self.assertTrue(title_needs_repair(image, full_title, full_title))
-        self.assertFalse(title_needs_repair(image, "SHORT TITLE", "SHORT TITLE"))
+        self.assertTrue(title_needs_repair(full_title, full_title, 2926))
+        self.assertFalse(title_needs_repair("SHORT TITLE", "SHORT TITLE", 2926))
 
     def test_long_title_wraps_at_word_boundaries_without_truncation(self):
         from PIL import ImageFont
