@@ -41,11 +41,11 @@ class DeckLayoutTests(unittest.TestCase):
         self.assertEqual((layout.card_width, layout.card_height), (819, 819))
         self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 4095))
 
-    def test_landscape_layout_uses_high_detail_5_by_6_sheet(self):
+    def test_landscape_art_uses_portrait_texture_cells_for_sideways_tts_cards(self):
         layout = deck_layout("landscape", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 6, 29))
-        self.assertEqual((layout.card_width, layout.card_height), (819, 585))
-        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3510))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 3, 14))
+        self.assertEqual((layout.card_width, layout.card_height), (819, 1147))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3441))
 
     def test_special_move_root_folder_is_selected_separately(self):
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -73,7 +73,9 @@ class DeckLayoutTests(unittest.TestCase):
             special_dir = cards_dir / "special-move-types"
             special_dir.mkdir(parents=True)
             card_path = special_dir / "01_shock-disembark-move.png"
-            Image.new("RGB", (512, 512), (235, 235, 230)).save(card_path)
+            landscape_card = Image.new("RGB", (252, 180), (235, 235, 230))
+            ImageDraw.Draw(landscape_card).rectangle((0, 0, 35, 35), fill=(255, 0, 0))
+            landscape_card.save(card_path)
             (cards_dir / "index-special-moves.json").write_text(
                 json.dumps([{
                     "file": "special-move-types/01_shock-disembark-move.png",
@@ -101,9 +103,11 @@ class DeckLayoutTests(unittest.TestCase):
             )
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
-                self.assertEqual(sheet.size, (700, 600))
+                self.assertEqual(sheet.size, (700, 588))
+                # The landscape source is rotated into a portrait texture cell.
+                self.assertEqual(sheet.getpixel((5, 560)), (255, 0, 0))
             with Image.open(output_dir / "back.png") as landscape_back:
-                self.assertEqual(landscape_back.size, (140, 100))
+                self.assertEqual(landscape_back.size, (140, 196))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             self.assertEqual(saved_object["Name"], "CardCustom")
