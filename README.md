@@ -80,7 +80,7 @@ Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 20
 |---|---|---|---|---|
 | Core | Core | 47 | 5 | partial (Core only; Boarding Actions, Challenger, etc. todo) |
 | Imperium | Adepta Sororitas | 44 | 9 | cards-done |
-| Imperium | Adeptus Custodes | 49 | 15 | todo |
+| Imperium | Adeptus Custodes | 49 | 15 | cards-done |
 | Imperium | Adeptus Mechanicus | 63 | 13 | todo |
 | Imperium | Astra Militarum | 65 | 13 | todo |
 | Imperium | Grey Knights | 53 | 11 | todo |
