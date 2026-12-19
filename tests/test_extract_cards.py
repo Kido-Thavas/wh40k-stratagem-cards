@@ -23,7 +23,8 @@ class StratagemTitleLayoutTests(unittest.TestCase):
         self.assertEqual(image.getpixel((5, bar_height - 1)), (5, 5, 5))
         self.assertEqual(image.getpixel((5, bar_height + 1)), original)
         self.assertEqual(image.getpixel((bar_width + 1, 20)), original)
-        self.assertIn((220, 236, 210), image.getcolors(maxcolors=5_000_000)[0][1] if False else [p for _, p in image.getcolors(maxcolors=5_000_000)])
+        colors = {color for _, color in image.getcolors(maxcolors=5_000_000)}
+        self.assertIn((220, 236, 210), colors)
 
     def test_long_title_wraps_at_word_boundaries_without_truncation(self):
         from PIL import ImageFont
