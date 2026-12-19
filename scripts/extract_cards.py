@@ -27,13 +27,13 @@ def load_names(faction):
 
 def pick(title, names, used):
     t = norm(title.replace("…", ""))
-    if not t: return None, None
+    if not t: return None, None, None
     for exact in (True, False):          # exact name first, then the truncated-title prefix match
         for i, (det, detachment_name, name, full) in enumerate(names):
             if i in used: continue
             if (name == t) if exact else (name.startswith(t) or t.startswith(name)):
                 used.add(i); return det, detachment_name, full
-    return None, None
+    return None, None, None
 
 def cell_text(tp, ph, r, c, top_off=0, height=CH, left_pad=0, right_pad=0):
     left = X0 + c * CW + left_pad
