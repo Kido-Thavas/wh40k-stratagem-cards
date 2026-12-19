@@ -13,6 +13,7 @@ import csv
 import json
 import pathlib
 import re
+import shutil
 
 import rules_lib as rc
 from common import ROOT, load_factions, slugify
@@ -190,6 +191,7 @@ def main() -> None:
         )
 
     index: dict[str, list[dict[str, str]]] = {}
+    special_move_index: dict[str, list[dict[str, str]]] = {}
     counters: dict[tuple[str, str], int] = {}
 
     def add_index(slug: str, paths: list[pathlib.Path], kind: str, title: str, context: str) -> None:
@@ -242,26 +244,29 @@ def main() -> None:
 
         add_index(slug, rendered_files, kind, title, subtitle)
 
-    # Special moves are a separate visual card type but live in the army-rule
-    # deck folder so the existing faction rules-deck command includes them.
+    # Special moves live in their own root folder and get their own square TTS deck.
+    # Remove the previous nested location so old portrait cards cannot be included
+    # in the standard rules deck after a rebuild on an existing working directory.
     special_counts: dict[str, int] = {}
     for faction_id, _intro, move in special_move_jobs:
         slug = faction_slug[faction_id]
-        subdir = "army-rule/special-move-types"
-        special_dir = ROOT / "cards" / slug / subdir
+        legacy_dir = ROOT / "cards" / slug / "army-rule" / "special-move-types"
+        if legacy_dir.exists():
+            shutil.rmtree(legacy_dir)
+        special_dir = ROOT / "cards" / slug / "special-move-types"
         special_dir.mkdir(parents=True, exist_ok=True)
         special_counts[slug] = special_counts.get(slug, 0) + 1
         output_file = special_dir / f"{special_counts[slug]:02d}_{slugify(move.title)}.png"
-        if not output_file.exists():
-            render_special_move_card(move, output_file, height=args.height)
-            print(output_file.name, flush=True)
-        add_index(
-            slug,
+        # Always regenerate this small set so a renderer update cannot leave stale PNGs.
+        render_special_move_card(move, output_file, height=args.height)
+        print(output_file.name, flush=True)
+        special_move_index.setdefault(slug, []).extend(index_rendered_files(
+            ROOT / "cards" / slug,
             [output_file],
-            "army",
-            f"{move.title.title()} (Special Move Type)",
-            "Army Rule – Special Move Types",
-        )
+            kind="special-move-types",
+            title=f"{move.title.title()} (Special Move Type)",
+            context="Special Move Types",
+        ))
 
     for slug, entries in index.items():
         index_path = ROOT / "cards" / slug / "index-rules.json"
@@ -271,10 +276,22 @@ def main() -> None:
             encoding="utf-8",
         )
 
+    for slug, entries in special_move_index.items():
+        index_path = ROOT / "cards" / slug / "index-special-moves.json"
+        index_path.parent.mkdir(parents=True, exist_ok=True)
+        index_path.write_text(
+            json.dumps(entries, indent=1, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
     print(
-        f"{sum(len(entries) for entries in index.values())} rules cards indexed across "
-        f"{len(index)} faction(s): "
-        + ", ".join(f"{slug}={len(entries)}" for slug, entries in sorted(index.items()))
+        f"{sum(len(entries) for entries in index.values())} rules cards and "
+        f"{sum(len(entries) for entries in special_move_index.values())} special-move cards "
+        f"indexed across {len(set(index) | set(special_move_index))} faction(s): "
+        + ", ".join(
+            f"{slug}=rules:{len(index.get(slug, []))},special:{len(special_move_index.get(slug, []))}"
+            for slug in sorted(set(index) | set(special_move_index))
+        )
     )
 
 
