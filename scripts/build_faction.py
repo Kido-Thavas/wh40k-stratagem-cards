@@ -84,11 +84,11 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.slug == "core" or args.no_rules:
         cleanup_legacy_deck_layout(
-        args.slug,
-        stratagems_built=stratagems_built,
-        rules_built=rules_built,
-    )
-    print("done:", args.slug)
+            args.slug,
+            stratagems_built=stratagems_built,
+            rules_built=rules_built,
+        )
+        print("done:", args.slug)
         return
 
     run("make_rules_cards.py", args.slug, "--height", args.height)
@@ -115,6 +115,11 @@ def main(argv: list[str] | None = None) -> None:
             "--format", args.format,
         )
 
+    cleanup_legacy_deck_layout(
+        args.slug,
+        stratagems_built=stratagems_built,
+        rules_built=rules_built,
+    )
     print("done:", args.slug)
 
 
