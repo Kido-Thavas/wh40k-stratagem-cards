@@ -35,7 +35,11 @@ python scripts/make_rules_cards.py necrons emperors-children         # 4K, ~1 mi
 python scripts/make_rules_cards.py --all --height 2048               # everything, smaller/faster
 python scripts/build_deck.py necrons-rules --cards cards/necrons --kinds army-rule,detachment-rule,enhancements --back necrons
 ```
-Card styles: army rule (teal, ARMY tag), detachment rule (purple, DP cost + force disposition footer),
+For a Vue-rendered preview, run `npm install && npm run setup` once in `render/`, then
+`npm run cards -- <faction-slug> --height 2048`. It replaces rule-card PNGs in the folders it renders;
+it does not touch stratagems or the separate Special Move Types folder. The Vue renderer is not yet
+the default in `build_faction.py`; see [render/README.md](../render/README.md).
+Pillow card styles: army rule (teal, ARMY tag), detachment rule (purple, DP cost + force disposition footer),
 enhancement (gold, points cost, UPGRADE / LEADER info). `build_faction.py` runs this step and packages those cards separately in `decks/<faction>-rules/`. Add `--include-boarding` for Boarding Actions items.
 Update the CSVs from https://wahapedia.ru/wh40k11ed/the-rules/data-export/ whenever rules change.
 

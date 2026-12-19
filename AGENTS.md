@@ -7,6 +7,7 @@ and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted 
 ## Setup
 - Python 3.10+, `pip install -r requirements.txt` (pypdfium2, pillow, numpy).
 - `scripts/rules_lib.py` uses available system fonts, with fallbacks if Archivo Black or the configured Linux fonts are missing.
+- Optional Vue renderer: Node.js/npm; in `render/`, run `npm install && npm run setup`.
 
 ## Commands (run from repo root)
 - Stratagem cards from a print-tool PDF: `python scripts/extract_cards.py sources/<group>/<faction>/<faction>.pdf cards/<faction>`
@@ -32,3 +33,10 @@ The chat sandbox has no network, GitHub/DeepSeek block fetching, and web_fetch c
 
 ## Card folder layout
 `cards/<faction>/army-rule/` and `cards/<faction>/<detachment>/{detachment-rule,stratagems,enhancements}/`. `extract_cards.py` files each stratagem by matching its title against `data/stratagems/<faction>.json`; unmatched PDF cards are skipped with a warning. Old flat or `rules/...` layouts are moved into place on the next run. One detachment as a TTS deck: `build_deck.py <faction>-<det> --cards cards/<faction> --detachment <det> --kinds all --back <faction>`.
+
+## Vue rules-card renderer
+`render/` is a Node project that renders army rules, detachment rules and enhancements into the same `cards/<faction>/` folders.
+Run `npm run cards -- <slug>` from `render/`; it clears PNGs only in the rule-card folders it regenerates and leaves `stratagems/` untouched.
+Special Move Types remain on the Python path and are packaged as a separate square deck. The Vue renderer is not yet wired into
+`scripts/build_faction.py`; see `render/README.md`. Templates are in `render/src/cards/*.vue` and `render/src/style.css`, planning/splitting
+in `render/src/plan.js`, and HTML cleanup in `render/src/clean.js`.

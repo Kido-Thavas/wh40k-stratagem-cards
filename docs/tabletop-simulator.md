@@ -6,7 +6,7 @@ A faction build can produce up to three separate decks:
 |---|---|---|
 | decks/<faction>/ | Portrait | Stratagems |
 | decks/<faction>-rules/ | Portrait | Army rules, detachment rules, enhancements |
-| decks/<faction>-special-moves/ | Square | Special Move Types (only for factions with these rules) |
+| decks/<faction>-special-moves/ | Landscape | Special Move Types (only for factions with these rules) |
 
 Each deck folder contains its card sheet(s), a matching back.png, and a saved-object JSON file. PNG is the default lossless format; JPG remains an optional smaller-file setting.
 
@@ -42,20 +42,20 @@ For the ordinary portrait decks:
 
 For a Special Move Types deck:
 - Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.png.
-- Back: the raw URL of the square deck's back.png.
+- Back: the raw URL of the landscape deck's back.png.
 - Width: 7; Height: 7.
 - Set the card count to the number of special-move cards on the sheet.
 - Enable Back is hidden.
 
-Tabletop Simulator supports square as well as rectangular custom decks. The special-move cards use square faces so the rule layout can follow the supplied near-square reference without shrinking the text into a portrait card. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
+Tabletop Simulator supports rectangular custom decks. Special Move Types use landscape faces (7×7 tiles, 48 cards per sheet); the back is padded to landscape without stretching. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
 
 ## Sheet resolution
 
 Sheets default to a 4096 px maximum dimension:
 - Portrait sheets use a 10×7 grid; each card is about 409×573 px.
-- Square special-move sheets use a 7×7 grid; each card is about 585×585 px and the complete sheet is 4095×4095 px.
+- Landscape special-move sheets use a 7×7 grid; each card is about 585×418 px and the complete sheet is 4095×2926 px.
 
-The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/. PNG sheets avoid JPEG compression artifacts. The sheet grid still determines the per-card pixel area (about 409×573 px for portrait cards and 585×585 px for square cards).
+The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/. PNG sheets avoid JPEG compression artifacts. The sheet grid still determines the per-card pixel area (about 409×573 px for portrait cards and 585×418 px for landscape cards).
 
 ## Detachment sorting
 

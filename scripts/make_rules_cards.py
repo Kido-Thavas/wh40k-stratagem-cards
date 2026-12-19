@@ -79,12 +79,24 @@ def main() -> None:
         if args.all or slug in args.slugs
     }
     template = rc.template(args.template_pdf, 8, 4, args.height)
+    stratagem_detachments: dict[str, set[str]] = {}
 
     def is_boarding(detachment_id: str) -> bool:
-        return (
-            detachment_by_id.get(detachment_id, {}).get("type") == "Boarding Actions"
-            and not args.include_boarding
-        )
+        detachment = detachment_by_id.get(detachment_id, {})
+        if detachment.get("type") != "Boarding Actions" or args.include_boarding:
+            return False
+        slug = faction_slug.get(detachment.get("faction_id"))
+        if not slug:
+            return True
+        if slug not in stratagem_detachments:
+            path = ROOT / "data" / "stratagems" / f"{slug}.json"
+            entries = json.loads(path.read_text(encoding="utf-8"))["detachments"] if path.is_file() else []
+            stratagem_detachments[slug] = {
+                slugify(entry["name"])
+                for entry in entries
+                if entry.get("stratagems")
+            }
+        return slugify(detachment.get("name", "")) not in stratagem_detachments[slug]
 
     def leader_restriction(enhancement: dict[str, str]) -> list[str]:
         value = re.sub(
@@ -223,18 +235,21 @@ def main() -> None:
             old_file.rename(output_file)
             print("moved", old_file.name, flush=True)
 
-        split_files = [
-            output_file.with_name(output_file.stem + "_1.png"),
-            output_file.with_name(output_file.stem + "_2.png"),
-        ]
+        split_prefix = f"{output_file.stem}_"
+        split_files = sorted(
+            (
+                path for path in output_file.parent.glob(f"{output_file.stem}_*.png")
+                if path.stem[len(split_prefix):].isdigit()
+            ),
+            key=lambda path: int(path.stem[len(split_prefix):]),
+        )
         if output_file.exists():
+            for path in split_files:
+                path.unlink()
             rendered_files = [output_file]
-        elif all(path.exists() for path in split_files):
+        elif split_files:
             rendered_files = split_files
         else:
-            for path in split_files:
-                if path.exists():
-                    path.unlink()
             generated, _images = rc.build(
                 template, kind, title.upper(), subtitle, legend, description,
                 output_file, point_box, footer, chips, extra, H=args.height,
@@ -244,7 +259,7 @@ def main() -> None:
 
         add_index(slug, rendered_files, kind, title, subtitle)
 
-    # Special moves live in their own root folder and get their own square TTS deck.
+    # Special moves live in their own root folder and get their own landscape TTS deck.
     # Remove the previous nested location so old portrait cards cannot be included
     # in the standard rules deck after a rebuild on an existing working directory.
     special_counts: dict[str, int] = {}

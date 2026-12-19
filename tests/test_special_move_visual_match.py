@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from scripts.special_move_cards import parse_special_move_types, render_special_move_card
-from scripts.special_move_style import calculate_section_layout
+from scripts.special_move_style import _draw_rail, calculate_section_layout
 
 
 REFERENCE_MOVE = '''
@@ -24,6 +24,22 @@ REFERENCE_MOVE = '''
 
 
 class SpecialMoveVisualMatchTests(unittest.TestCase):
+    def test_maroon_rail_texture_is_stable_per_card_and_varies_between_cards(self):
+        rails = []
+        seeds = (
+            "SHOCK DISEMBARK MOVE:18.07",
+            "SHOCK DISEMBARK MOVE:18.07",
+            "OTHER MOVE:01.01",
+        )
+        for seed in seeds:
+            image = Image.new("RGB", (100, 200), (0, 0, 0))
+            _draw_rail(image, (0, 0, 100, 200), seed)
+            rails.append(image)
+
+        self.assertEqual(rails[0].tobytes(), rails[1].tobytes())
+        self.assertNotEqual(rails[0].tobytes(), rails[2].tobytes())
+        self.assertGreater(len(rails[0].getcolors(maxcolors=100_000)), 10)
+
     def test_reference_emphasis_is_preserved_for_move_keywords_and_links(self):
         _intro, moves = parse_special_move_types(REFERENCE_MOVE)
         text = " ".join(block for _, parts in moves[0].sections for block in parts)
@@ -36,11 +52,11 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
         _intro, moves = parse_special_move_types(REFERENCE_MOVE)
         canvas = Image.new("RGB", (4096, 4096), (0, 0, 0))
         draw = ImageDraw.Draw(canvas)
-        body_height = round(4096 * (0.992 - 0.347))
+        body_height = round(4096 * (0.992 - 0.128))
         layout = calculate_section_layout(
             moves[0].sections,
             body_height=body_height,
-            text_width=round(4096 * 0.74),
+            text_width=round(4096 * 1.4 * 0.74),
             card_height=4096,
             draw=draw,
         )
@@ -56,7 +72,7 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
             path = Path(temp_dir) / "move.png"
             render_special_move_card(moves[0], path, height=1024)
             image = Image.open(path).convert("RGB")
-            self.assertEqual(image.size, (1024, 1024))
+            self.assertEqual(image.size, (1434, 1024))
             self.assertEqual(image.getpixel((10, 4)), (41, 41, 41))
             self.assertEqual(image.getpixel((image.width - 5, 15)), (41, 41, 41))
             self.assertNotEqual(image.getpixel((30, 30)), (41, 41, 41))
@@ -67,9 +83,10 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
             path = Path(temp_dir) / "move.png"
             render_special_move_card(moves[0], path, height=1024)
             image = Image.open(path).convert("RGB")
-            body_y = int(image.height * 0.355)
-            self.assertEqual(image.getpixel((10, body_y + 100)), (40, 40, 40))
-            rail_pixel = image.getpixel((int(image.width * 0.96), body_y + 100))
+            body_y = int(image.height * 0.135)
+            sample_y = body_y + 200
+            self.assertEqual(image.getpixel((20, sample_y)), (40, 40, 40))
+            rail_pixel = image.getpixel((int(image.width * 0.96), sample_y))
             self.assertGreater(rail_pixel[0], rail_pixel[1])
             self.assertGreater(rail_pixel[0], rail_pixel[2])
 

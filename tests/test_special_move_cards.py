@@ -89,13 +89,13 @@ class SpecialMoveParsingTests(unittest.TestCase):
         self.assertIn("WHEN", " ".join(panels[0].blocks))
         self.assertIn("EFFECT", " ".join(panels[1].blocks))
 
-    def test_special_move_renderer_writes_square_tts_card_png(self):
+    def test_special_move_renderer_writes_landscape_tts_card_png(self):
         _intro, moves = parse_special_move_types(SHOCK_MOVE)
         with tempfile.TemporaryDirectory() as temp_dir:
             output = Path(temp_dir) / "special-move.png"
             render_special_move_card(moves[0], output, height=1024)
             with Image.open(output) as image:
-                self.assertEqual(image.size, (1024, 1024))
+                self.assertEqual(image.size, (1434, 1024))
                 self.assertEqual(image.format, "PNG")
 
 

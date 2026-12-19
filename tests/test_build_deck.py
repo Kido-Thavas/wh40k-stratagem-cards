@@ -27,6 +27,12 @@ class DeckLayoutTests(unittest.TestCase):
         self.assertEqual((layout.card_width, layout.card_height), (585, 585))
         self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 4095))
 
+    def test_landscape_layout_uses_wide_tiles_on_7_by_7_sheet(self):
+        layout = deck_layout("landscape", 4096)
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (7, 7, 48))
+        self.assertEqual((layout.card_width, layout.card_height), (585, 418))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 2926))
+
     def test_special_move_root_folder_is_selected_separately(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             cards_dir = Path(temp_dir) / "cards"
@@ -46,7 +52,7 @@ class DeckLayoutTests(unittest.TestCase):
                 ("", "special-move-types", special_card.name),
             )
 
-    def test_square_special_move_deck_has_square_sheet_back_and_saved_object(self):
+    def test_landscape_special_move_deck_has_landscape_sheet_back_and_saved_object(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
             cards_dir = root / "cards" / "adeptus-custodes"
@@ -77,13 +83,13 @@ class DeckLayoutTests(unittest.TestCase):
                 {"special-move-types"},
                 "https://raw.example/decks/adeptus-custodes-special-moves",
                 sheet_width=700,
-                shape="square",
+                shape="landscape",
             )
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
-                self.assertEqual(sheet.size, (700, 700))
-            with Image.open(output_dir / "back.png") as square_back:
-                self.assertEqual(square_back.size, (100, 100))
+                self.assertEqual(sheet.size, (700, 497))
+            with Image.open(output_dir / "back.png") as landscape_back:
+                self.assertEqual(landscape_back.size, (100, 71))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             custom = saved_object["CustomDeck"]["1"]

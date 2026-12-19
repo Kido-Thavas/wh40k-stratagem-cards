@@ -1,6 +1,6 @@
 # Warhammer 40,000 11th Edition Stratagem Cards for Tabletop Simulator
 
-4K portrait stratagem and rules cards (2.5:3.5), square Special Move Type cards, faction backs and **lossless PNG TTS deck sheets**.
+4K portrait stratagem and rules cards (2.5:3.5), landscape Special Move Type cards, faction backs and **lossless PNG TTS deck sheets**.
 Card text is rendered at high resolution rather than upscaled; PNG is the default sheet format to avoid JPEG compression blur.
 
 > Unofficial fan project. Warhammer 40,000 and all associated rules text are (c) Games Workshop.
@@ -20,7 +20,7 @@ cards/<faction>/          full-resolution PNGs (git-ignored): army-rule/, specia
                           and <detachment>/{detachment-rule,stratagems,enhancements}/
 decks/<faction>/          portrait stratagem TTS deck sheets (10x7), back and saved-object JSON
 decks/<faction>-rules/    portrait army/detachment rules and enhancement TTS deck
-decks/<faction>-special-moves/ square 7x7 Special Move Types TTS deck (when present)
+decks/<faction>-special-moves/ landscape 7x7 Special Move Types TTS deck (when present)
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
@@ -32,8 +32,8 @@ Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (
 python scripts/build_faction.py orks
 ```
 That builds the stratagem deck under `decks/<faction>/`, a rules/enhancements deck under
-`decks/<faction>-rules/`, and—when the export contains Special Move Types—a separate square deck
-`decks/<faction>-special-moves/`.
+`decks/<faction>-rules/`, and—when the export contains Special Move Types—a separate landscape deck
+`decks/<faction>-special-moves/` with landscape cards.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
 ## Quick start
@@ -45,6 +45,19 @@ python scripts/build_deck.py necrons --base-url https://raw.githubusercontent.co
 See [docs/tabletop-simulator.md](docs/tabletop-simulator.md) and [docs/adding-a-faction.md](docs/adding-a-faction.md).
 For a reusable guide to creating and maintaining GitHub projects, see
 [docs/repository-creation-playbook.md](docs/repository-creation-playbook.md).
+
+## Vue rules-card renderer
+
+The optional `render/` Vue renderer produces army-rule, detachment-rule and enhancement cards from the Wahapedia CSVs:
+```bash
+cd render
+npm install
+npm run setup
+npm run cards -- adeptus-custodes --height 2048
+```
+It writes PNGs into `cards/<faction>/` and replaces existing rule-card PNGs in the folders it generates; it does not touch
+stratagem cards. Special Move Types remain on the Python path and are packaged as their own landscape deck. The Vue renderer is
+not yet wired into `scripts/build_faction.py`; see [render/README.md](render/README.md). See [CREDITS.md](CREDITS.md) for attribution.
 
 ## GitHub Actions
 
