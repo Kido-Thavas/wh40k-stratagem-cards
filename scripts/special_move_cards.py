@@ -1,4 +1,4 @@
-"""Parse named Wahapedia rule panels and Special Move Types."""
+"""Parse named Wahapedia rule panels and square Special Move Types cards."""
 from __future__ import annotations
 
 import html

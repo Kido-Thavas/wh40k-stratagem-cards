@@ -1,31 +1,89 @@
 #!/usr/bin/env python3
-"""One command to build (or rebuild) everything for a faction. Adding a new faction = drop its print-tool PDF and run this.
+"""Build stratagem, rules, enhancement, and special-move TTS decks for a faction."""
+from __future__ import annotations
 
-  python scripts/build_faction.py necrons                 # stratagems (if a PDF exists) + rules cards + back + TTS decks
-  python scripts/build_faction.py orks --height 2048      # faster, smaller preview run
-Steps are skipped when their input is missing, with a message saying what to provide.
-Faction slugs are listed in data/factions.json (all 23 factions + core are already there)."""
-import argparse, subprocess, sys
+import argparse
+import subprocess
+import sys
+
 from common import ROOT, find_source_pdf, load_factions
-def run(*a): print("->", " ".join(a), flush=True); subprocess.run([sys.executable, *a], cwd=ROOT / "scripts", check=True)
-ap = argparse.ArgumentParser(); ap.add_argument("slug"); ap.add_argument("--height", default="4096")
-ap.add_argument("--user", default="Kido-Thavas"); ap.add_argument("--repo", default="wh40k-stratagem-cards")
-ap.add_argument("--no-rules", action="store_true", help="skip army, detachment, and enhancement rule cards")
-a = ap.parse_args()
-factions = {f["slug"]: f for f in load_factions()}
-if a.slug not in factions: sys.exit(f"unknown faction '{a.slug}' - see data/factions.json")
-base = f"https://raw.githubusercontent.com/{a.user}/{a.repo}/main/decks"
-run("scaffold.py")
-try:
-    pdf = find_source_pdf(factions[a.slug])
-except ValueError as exc:
-    sys.exit(str(exc))
-if pdf:
-    run("extract_cards.py", str(pdf), f"../cards/{a.slug}", "--height", a.height)
-    run("build_deck.py", a.slug, "--base-url", f"{base}/{a.slug}")
-else:
-    print(f"! no stratagem PDF found under sources/{factions[a.slug]['group'].lower()}/{a.slug} - add the combined faction PDF")
-if a.slug != "core" and not a.no_rules:
-    run("make_rules_cards.py", a.slug, "--height", a.height)
-    run("build_deck.py", f"{a.slug}-rules", "--cards", f"../cards/{a.slug}", "--kinds", "army-rule,detachment-rule,enhancements", "--back", a.slug, "--base-url", f"{base}/{a.slug}-rules")
-print("done:", a.slug)
+
+
+def run(*arguments: str) -> None:
+    command = [sys.executable, *arguments]
+    print("->", " ".join(command), flush=True)
+    subprocess.run(command, cwd=ROOT / "scripts", check=True)
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("slug")
+    parser.add_argument("--height", default="4096")
+    parser.add_argument("--user", default="Kido-Thavas")
+    parser.add_argument("--repo", default="wh40k-stratagem-cards")
+    parser.add_argument(
+        "--no-rules", action="store_true",
+        help="skip army, detachment, enhancement, and special-move cards",
+    )
+    args = parser.parse_args(argv)
+
+    factions = {faction["slug"]: faction for faction in load_factions()}
+    if args.slug not in factions:
+        parser.error(f"unknown faction '{args.slug}' - see data/factions.json")
+
+    base_url = (
+        f"https://raw.githubusercontent.com/{args.user}/{args.repo}/main/decks"
+    )
+    run("scaffold.py")
+
+    try:
+        source_pdf = find_source_pdf(factions[args.slug])
+    except ValueError as exc:
+        parser.error(str(exc))
+
+    if source_pdf:
+        run(
+            "extract_cards.py", str(source_pdf), f"../cards/{args.slug}",
+            "--height", args.height,
+        )
+        run(
+            "build_deck.py", args.slug,
+            "--base-url", f"{base_url}/{args.slug}",
+        )
+    else:
+        group = factions[args.slug]["group"].lower()
+        print(
+            f"! no stratagem PDF found under sources/{group}/{args.slug}; "
+            "add the combined faction PDF to build the stratagem deck"
+        )
+
+    if args.slug == "core" or args.no_rules:
+        print("done:", args.slug)
+        return
+
+    run("make_rules_cards.py", args.slug, "--height", args.height)
+    run(
+        "build_deck.py", f"{args.slug}-rules",
+        "--cards", f"../cards/{args.slug}",
+        "--kinds", "army-rule,detachment-rule,enhancements",
+        "--back", args.slug,
+        "--base-url", f"{base_url}/{args.slug}-rules",
+    )
+
+    special_move_dir = ROOT / "cards" / args.slug / "special-move-types"
+    special_move_cards = sorted(special_move_dir.glob("*.png")) if special_move_dir.is_dir() else []
+    if special_move_cards:
+        run(
+            "build_deck.py", f"{args.slug}-special-moves",
+            "--cards", f"../cards/{args.slug}",
+            "--kinds", "special-move-types",
+            "--back", args.slug,
+            "--shape", "square",
+            "--base-url", f"{base_url}/{args.slug}-special-moves",
+        )
+
+    print("done:", args.slug)
+
+
+if __name__ == "__main__":
+    main()
