@@ -1,26 +1,58 @@
 # Using the decks in Tabletop Simulator
 
-Each `decks/<faction>/` folder contains the deck sheet(s) (`<faction>_01.jpg`, ...), a shared `back.jpg`
-and `<faction>.tts.json`.
+A faction build can produce up to three separate decks:
 
-## Fastest: saved object
-1. Run `python scripts/rewrite_urls.py Kido-Thavas wh40k-stratagem-cards` once, commit and push (so the JSON points at your raw URLs).
-2. Copy `decks/<faction>/<faction>.tts.json` into
-   `Documents/My Games/Tabletop Simulator/Saves/Saved Objects/`
-   (macOS: `~/Library/Tabletop Simulator/Saves/Saved Objects/`).
-3. In TTS: Objects > Saved Objects, spawn the deck.
+| Folder | Card shape | Contents |
+|---|---|---|
+| decks/<faction>/ | Portrait | Stratagems |
+| decks/<faction>-rules/ | Portrait | Army rules, detachment rules, enhancements |
+| decks/<faction>-special-moves/ | Square | Special Move Types (only for factions with these rules) |
 
-(The saved-object JSON was generated to TTS's documented format but has not been verified in the game yet. If it misbehaves, use the manual route below.)
+Each deck folder contains its card sheet(s), a matching back.jpg, and a saved-object JSON file.
 
-## Manual route (always works)
-Objects > Components > Cards > Custom Deck, then:
-- Face: raw URL of `<faction>_01.jpg`, Back: raw URL of `back.jpg`
-- Number of cards: width 10, height 7, count = cards on that sheet, tick "Back is hidden".
-- Repeat per extra sheet; the deck sizes are in `decks/<faction>/*.tts.json` (`CustomDeck`) and the card counts in the README table.
+## Build and publish a faction
 
-Raw URL pattern: `https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/<faction>/<file>`
+1. Open Actions → Build faction → Run workflow in the GitHub repository.
+2. Choose the faction, use 4096 for card height, and leave Include rules enabled.
+3. When the workflow completes, download its artifact if you want a local copy.
+4. Open the Deck publication pull request linked in the workflow run summary and merge it.
+
+The publication pull request places the generated TTS sheets, matching backs and saved-object JSON under decks/ on the main branch. Merge it before importing the saved-object JSON: its FaceURL and BackURL point to the public raw files on main. The workflow artifact is a backup/download, not a replacement for publishing those URLs.
+
+## Load the saved object
+
+After the deck-publication pull request has been merged:
+
+1. Copy the relevant faction JSON file into Documents/My Games/Tabletop Simulator/Saves/Saved Objects/.
+   On macOS, use ~/Library/Tabletop Simulator/Saves/Saved Objects/.
+2. In Tabletop Simulator, choose Objects → Saved Objects and spawn the deck.
+
+The saved-object JSON is generated in TTS format. The saved-object load path has not yet been confirmed in an actual game session; use the manual route below if TTS rejects it.
+
+## Manual import
+
+Choose Objects → Components → Cards → Custom Deck.
+
+For the ordinary portrait decks:
+- Face: the raw URL of the faction sheet, for example adeptus-custodes_01.jpg.
+- Back: the raw URL of back.jpg.
+- Width: 10; Height: 7.
+- Set the card count to the number of cards on that sheet, using the saved-object JSON CustomDeck and ContainedObjects entries.
+- Enable Back is hidden.
+
+For a Special Move Types deck:
+- Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.jpg.
+- Back: the raw URL of the square deck's back.jpg.
+- Width: 7; Height: 7.
+- Set the card count to the number of special-move cards on the sheet.
+- Enable Back is hidden.
+
+Tabletop Simulator supports square as well as rectangular custom decks. The special-move cards use square faces so the rule layout can follow the supplied near-square reference without shrinking the text into a portrait card. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
 
 ## Sheet resolution
-Sheets default to 4096 px wide (safe for every TTS setup), which makes each card ~409 px wide. For crisper text:
-`python scripts/build_deck.py necrons --sheet-width 8192` (check it loads on your machine).
-The full-resolution 2926x4096 PNGs stay in `cards/` (git-ignored) and are great for printing or zooming.
+
+Sheets default to a 4096 px maximum dimension:
+- Portrait sheets use a 10×7 grid; each card is about 409×573 px.
+- Square special-move sheets use a 7×7 grid; each card is about 585×585 px and the complete sheet is 4095×4095 px.
+
+The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/.

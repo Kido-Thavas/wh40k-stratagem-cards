@@ -22,7 +22,8 @@ on:
         type: boolean
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
   actions: read
 
 jobs:
@@ -32,10 +33,10 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.10"
           cache: pip
@@ -85,17 +86,65 @@ jobs:
       - name: Rewrite TTS URLs
         env:
           FACTION: ${{ inputs.faction }}
-        run: python scripts/rewrite_urls.py "${{ github.repository_owner }}" "${{ github.event.repository.name }}" "${{ github.ref_name }}"
+        run: python scripts/rewrite_urls.py "${{ github.repository_owner }}" "${{ github.event.repository.name }}" "main"
 
       - name: Print status
         run: python scripts/status.py
 
+      - name: Collect generated deck directories
+        id: deck_paths
+        env:
+          FACTION: ${{ steps.validate.outputs.slug }}
+        run: |
+          paths=()
+          for path in "decks/$FACTION" "decks/$FACTION-rules" "decks/$FACTION-special-moves"; do
+            if [ -d "$path" ]; then
+              paths+=("$path/")
+            fi
+          done
+          {
+            echo "paths<<EOF"
+            printf '%s\n' "${paths[@]}"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Propose publishing generated TTS decks
+        id: publish
+        uses: peter-evans/create-pull-request@v8.1.4
+        with:
+          branch: generated-decks/${{ steps.validate.outputs.slug }}
+          base: main
+          delete-branch: false
+          commit-message: "Publish ${{ steps.validate.outputs.slug }} TTS decks"
+          title: "Publish ${{ steps.validate.outputs.slug }} TTS decks"
+          body: |
+            ## Generated TTS deck assets
+
+            This pull request contains the deck sheets, faction backs, and saved-object JSON
+            produced by the Build faction workflow.
+
+            The saved-object JSON uses raw URLs on main. Merge this pull request before
+            loading the JSON in Tabletop Simulator so those image URLs resolve.
+
+            To refresh these files after a rules or card update, rerun the faction build.
+          add-paths: ${{ steps.deck_paths.outputs.paths }}
+
+      - name: Add publication link to run summary
+        if: steps.publish.outputs.pull-request-url != ''
+        env:
+          PULL_REQUEST_URL: ${{ steps.publish.outputs.pull-request-url }}
+        run: |
+          {
+            echo "## Deck publication pull request"
+            echo
+            echo "Review and merge this pull request to publish the generated image URLs:"
+            echo "$PULL_REQUEST_URL"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload build artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ inputs.faction }}-${{ github.run_id }}
-          path: |
-            decks/${{ inputs.faction }}/
-            decks/${{ inputs.faction }}-rules/
+          path: ${{ steps.deck_paths.outputs.paths }}
           if-no-files-found: warn
           retention-days: 30

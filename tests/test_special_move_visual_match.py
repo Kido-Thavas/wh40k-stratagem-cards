@@ -2,9 +2,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from scripts.special_move_cards import parse_special_move_types, render_special_move_card
+from scripts.special_move_style import calculate_section_layout
 
 
 REFERENCE_MOVE = '''
@@ -31,13 +32,31 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
         self.assertIn("[[", text)
         self.assertIn("[[eligible to declare a charge]]", text)
 
+    def test_section_measurements_reserve_enough_height_for_every_wrapped_line(self):
+        _intro, moves = parse_special_move_types(REFERENCE_MOVE)
+        canvas = Image.new("RGB", (4096, 4096), (0, 0, 0))
+        draw = ImageDraw.Draw(canvas)
+        body_height = round(4096 * (0.992 - 0.347))
+        layout = calculate_section_layout(
+            moves[0].sections,
+            body_height=body_height,
+            text_width=round(4096 * 0.74),
+            card_height=4096,
+            draw=draw,
+        )
+        self.assertEqual(sum(layout.row_heights), body_height)
+        self.assertEqual(len(layout.row_heights), len(moves[0].sections))
+        self.assertTrue(
+            all(actual >= required for actual, required in zip(layout.row_heights, layout.required_heights))
+        )
+
     def test_header_has_dark_top_margin_and_beveled_upper_right(self):
         _intro, moves = parse_special_move_types(REFERENCE_MOVE)
         with tempfile.TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "move.png"
-            render_special_move_card(moves[0], path, height=700)
+            render_special_move_card(moves[0], path, height=1024)
             image = Image.open(path).convert("RGB")
-            # The reference has a dark page margin above the teal, clipped banner.
+            self.assertEqual(image.size, (1024, 1024))
             self.assertEqual(image.getpixel((10, 4)), (41, 41, 41))
             self.assertEqual(image.getpixel((image.width - 5, 15)), (41, 41, 41))
             self.assertNotEqual(image.getpixel((30, 30)), (41, 41, 41))
@@ -46,11 +65,11 @@ class SpecialMoveVisualMatchTests(unittest.TestCase):
         _intro, moves = parse_special_move_types(REFERENCE_MOVE)
         with tempfile.TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "move.png"
-            render_special_move_card(moves[0], path, height=700)
+            render_special_move_card(moves[0], path, height=1024)
             image = Image.open(path).convert("RGB")
             body_y = int(image.height * 0.355)
             self.assertEqual(image.getpixel((10, body_y + 100)), (40, 40, 40))
-            rail_pixel = image.getpixel((image.width - 6, body_y + 100))
+            rail_pixel = image.getpixel((int(image.width * 0.96), body_y + 100))
             self.assertGreater(rail_pixel[0], rail_pixel[1])
             self.assertGreater(rail_pixel[0], rail_pixel[2])
 

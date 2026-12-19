@@ -1,4 +1,4 @@
-"""Parse named Wahapedia rule panels and Special Move Types."""
+"""Parse named Wahapedia rule panels and square Special Move Types cards."""
 from __future__ import annotations
 
 import html
@@ -188,7 +188,7 @@ def parse_special_move_types(description: str) -> tuple[tuple[str, ...], list[Sp
 
 
 def render_special_move_card(move: SpecialMove, output: str | Path, *, height: int = 4096) -> Path:
-    """Render one move using the dedicated reference-matched TTS card style."""
+    """Render one square TTS card using the dedicated reference-matched style."""
     try:
         from .special_move_style import render_special_move_card as render
     except ImportError:

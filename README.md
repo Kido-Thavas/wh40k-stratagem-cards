@@ -1,7 +1,7 @@
 # Warhammer 40,000 11th Edition Stratagem Cards for Tabletop Simulator
 
-4K stratagem cards (2926 x 4096 px, 2.5:3.5), faction card backs and ready-to-load TTS deck sheets, built from
-stratagem-print PDFs. Card text is vector, so cards are re-rendered at high resolution rather than upscaled.
+4K portrait stratagem and rules cards (2.5:3.5), square Special Move Type cards, faction backs and TTS deck sheets.
+Card text is rendered at high resolution rather than upscaled.
 
 > Unofficial fan project. Warhammer 40,000 and all associated rules text are (c) Games Workshop.
 > Not endorsed by Games Workshop. Scripts are MIT; card content remains GW's IP.
@@ -16,10 +16,11 @@ stratagem-print PDFs. Card text is vector, so cards are re-rendered at high reso
 ```
 data/factions.json        every faction (+ detachments as you add them), expected counts, status
 sources/<group>/<faction>/ source print-tool PDFs
-cards/<faction>/          full 4K PNGs (git-ignored; regenerate or attach to Releases), filed as
-                          army-rule/ and <detachment>/{detachment-rule,stratagems,enhancements}/
-decks/<faction>/          stratagem TTS deck sheets (10x7), back and saved-object JSON
-decks/<faction>-rules/    separate army/detachment rules and enhancement TTS deck
+cards/<faction>/          full-resolution PNGs (git-ignored): army-rule/, special-move-types/,
+                          and <detachment>/{detachment-rule,stratagems,enhancements}/
+decks/<faction>/          portrait stratagem TTS deck sheets (10x7), back and saved-object JSON
+decks/<faction>-rules/    portrait army/detachment rules and enhancement TTS deck
+decks/<faction>-special-moves/ square 7x7 Special Move Types TTS deck (when present)
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
 docs/                     TTS guide, how to add a faction
@@ -30,8 +31,9 @@ Drop the faction's print-tool PDF at `sources/<group>/<faction>/<faction>.pdf` (
 ```bash
 python scripts/build_faction.py orks
 ```
-That builds the stratagem deck under `decks/<faction>/` and a separate rules/enhancements deck under
-`decks/<faction>-rules/`. The rules deck includes the army rules, detachment rules and enhancements.
+That builds the stratagem deck under `decks/<faction>/`, a rules/enhancements deck under
+`decks/<faction>-rules/`, and—when the export contains Special Move Types—a separate square deck
+`decks/<faction>-special-moves/`.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
 ## Quick start
@@ -51,9 +53,10 @@ JSON validation, and a 2048 px Core smoke build.
 
 Use **Actions > Build faction > Run workflow** for an on-demand faction build.
 Choose a faction slug from `data/factions.json`, a card height, and whether to
-include rules and enhancement cards. The workflow uploads the
-`decks/<faction>/` and `decks/<faction>-rules/` directories as
-downloadable artifacts; it does not commit 4K card PNGs.
+include rules, enhancements and special moves. The workflow uploads the generated deck folders
+as an artifact and opens a deck-publication pull request. Merge that pull request to publish the
+TTS sheets, backs and saved-object JSON to the main branch; the JSON's raw image URLs only work
+after publication. Full-resolution source card PNGs remain git-ignored.
 
 ## Status
 Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 2026-10-21). Every faction's detachments and stratagems are listed in `data/factions.json` and `data/stratagems/<faction>.json`.
