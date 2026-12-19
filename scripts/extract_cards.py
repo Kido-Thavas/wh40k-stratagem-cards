@@ -40,20 +40,22 @@ def restore_title(image, title):
     Long names wrap to two lines before the font is reduced.
     """
     scale = image.width / 180.0
-    bar_width = round(140 * scale)       # right pane ends before the 40px CP rail
-    bar_height = round(36 * image.height / 252.0)
-    title_text_width = round(122 * scale)  # 8px left + 10px right title padding
-    content_height = round(27 * image.height / 252.0)
+    # Convert the source CSS's 96-dpi pixel dimensions to the PDF's 72-dpi points.
+    css_to_points = 0.75
+    bar_width = round(200 * css_to_points * scale)
+    bar_height = round(36 * css_to_points * image.height / 252.0)
+    title_text_width = round(178 * css_to_points * scale)
+    content_height = round(27 * css_to_points * image.height / 252.0)
     draw = ImageDraw.Draw(image)
     draw.polygon(
-        [(0, 0), (bar_width - round(12 * scale), 0),
-         (bar_width, round(10 * image.height / 252.0)),
+        [(0, 0), (bar_width - round(12 * css_to_points * scale), 0),
+         (bar_width, round(10 * css_to_points * image.height / 252.0)),
          (bar_width, bar_height), (0, bar_height)],
         fill="#050505",
     )
 
-    font_size = round(14 * scale)
-    min_size = round(8 * scale)
+    font_size = round(14 * css_to_points * scale)
+    min_size = max(1, round(8 * css_to_points * scale))
     while True:
         font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
         lines = title_lines(title, font, title_text_width)
@@ -70,7 +72,7 @@ def restore_title(image, title):
     line_height = font_size
     text_y = max(0, (bar_height - line_height * len(lines)) // 2)
     for line in lines:
-        draw.text((round(8 * scale), text_y), line, fill="#dcecd2", font=font)
+        draw.text((round(8 * css_to_points * scale), text_y), line, fill="#dcecd2", font=font)
         text_y += line_height
     return image
 
@@ -120,29 +122,30 @@ def main():
         for cell in range(9):
             r, c = divmod(cell, 3)
             if len(cell_text(tp, ph, r, c)) < 20: continue      # empty slot
-            title = cell_text(tp, ph, r, c, height=26, left_pad=3, right_pad=46).replace("\r", " ").replace("\n", " ").strip()
-            if not title: continue                                  # stray text, not a card
+            source_title = cell_text(tp, ph, r, c, height=26, left_pad=3, right_pad=46).replace("\r", " ").replace("\n", " ").strip()
+            if not source_title: continue                            # stray text, not a card
             source_n += 1
-            old_slug = slugify(title.replace("…", "")).replace("-", "_").title() or f"card{source_n}"
+            old_slug = slugify(source_title.replace("…", "")).replace("-", "_").title() or f"card{source_n}"
             seen[old_slug] = seen.get(old_slug, 0) + 1
             if seen[old_slug] > 1: old_slug += f"_{seen[old_slug]}"
             old = out / f"{source_n:02d}_{old_slug}.png"
-            det, detachment_name, full = pick(title, names, used)
+            det, detachment_name, full = pick(source_title, names, used)
             if not full:
                 unsorted.append(title)
                 continue
             n += 1
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
+            title_was_truncated = norm(source_title) != norm(full)
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
             index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "detachment_name": detachment_name, "page": pg, "cell": cell})
             if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
             if fn.exists():
-                # Existing card PNGs also need the title repair; otherwise the resumable
-                # path would preserve the old ellipsis forever.
-                with Image.open(fn) as existing:
-                    repaired = restore_title(existing.convert("RGB"), title)
-                repaired.save(fn, optimize=True)
+                # Repair only cards whose PDF title was actually clipped.
+                if title_was_truncated:
+                    with Image.open(fn) as existing:
+                        repaired = restore_title(existing.convert("RGB"), title)
+                    repaired.save(fn, optimize=True)
                 continue
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
