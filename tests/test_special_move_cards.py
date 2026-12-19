@@ -49,7 +49,7 @@ class SpecialMoveParsingTests(unittest.TestCase):
         self.assertEqual(labels, ["SET-UP DISTANCE", "ELIGIBLE IF", "EFFECT", "WHILE MOVING", "AFTER MOVING"])
         eligible = dict(move.sections)["ELIGIBLE IF"]
         self.assertEqual(len(eligible), 2)
-        self.assertIn("**TRANSPORT**", eligible[0])
+        self.assertIn("[[TRANSPORT]]", eligible[0])
 
     def test_actual_wahapedia_special_move_export_survives_csv_import(self):
         export = (
