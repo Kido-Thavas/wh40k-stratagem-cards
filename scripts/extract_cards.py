@@ -32,6 +32,17 @@ def title_lines(title, font, max_width):
     return lines
 
 
+def title_needs_repair(image, source_title, full_title):
+    """Detect PDF titles clipped by CSS even when PDF text extraction is complete."""
+    if norm(source_title) != norm(full_title):
+        return True
+    scale = image.width / 180.0
+    font_size = round(14 * 0.75 * scale)
+    max_width = round(178 * 0.75 * scale)
+    font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
+    return font.getlength(full_title) > max_width
+
+
 def restore_title(image, title):
     """Replace the source PDF's ellipsized title with its full data-backed name.
 
@@ -135,14 +146,16 @@ def main():
                 continue
             n += 1
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
-            title_was_truncated = norm(source_title) != norm(full)
+            title_needs_repair_flag = title_needs_repair(
+                Image.new("RGB", (width, a.height)), source_title, title
+            )
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
             index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "detachment_name": detachment_name, "page": pg, "cell": cell})
             if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
             if fn.exists():
-                # Repair only cards whose PDF title was actually clipped.
-                if title_was_truncated:
+                # PDF text extraction can return the full string even when CSS clipped its visible title.
+                if title_needs_repair_flag:
                     with Image.open(fn) as existing:
                         repaired = restore_title(existing.convert("RGB"), title)
                     repaired.save(fn, optimize=True)
@@ -151,7 +164,7 @@ def main():
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
             im = page.render(scale=scale, crop=(l, ph - b, page.get_size()[0] - rr, t)).to_pil().convert("RGB")
             im = im.resize((width, a.height), Image.LANCZOS)
-            if title_was_truncated:
+            if title_needs_repair_flag:
                 restore_title(im, title)
             im.save(fn, optimize=True)
             print(fn.name, flush=True)
