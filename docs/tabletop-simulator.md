@@ -47,15 +47,16 @@ For a Special Move Types deck:
 - Set the card count to the number of special-move cards on the sheet.
 - Enable Back is hidden.
 
-Tabletop Simulator supports rectangular custom decks. Special Move Types use landscape faces (7×7 tiles, 48 cards per sheet); the back is padded to landscape without stretching. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
+Tabletop Simulator supports rectangular custom decks. Special Move Types use landscape faces (5×6 high-detail tiles, 29 cards per sheet); the back is padded to landscape without stretching. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
 
 ## Sheet resolution
 
-Sheets default to a 4096 px maximum dimension:
-- Portrait sheets use a 10×7 grid; each card is about 409×573 px.
-- Landscape special-move sheets use a 7×7 grid; each card is about 585×418 px and the complete sheet is 4095×2926 px.
+Sheets stay within TTS's recommended 4096 px maximum dimension, but use fewer cards per sheet to improve clarity:
+- Portrait sheets use a 5×3 grid (14 cards plus the reserved slot); each card is about 819×1147 px and the sheet is 4095×3441 px.
+- Landscape Special Move sheets use a 5×6 grid (29 cards plus the reserved slot); each card is about 819×585 px and the sheet is 4095×3510 px.
+- Square sheets use a 5×5 grid (24 cards plus the reserved slot); each card is about 819×819 px.
 
-The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/. PNG sheets avoid JPEG compression artifacts. The sheet grid still determines the per-card pixel area (about 409×573 px for portrait cards and 585×418 px for landscape cards).
+The full-resolution card PNGs remain in cards/ (git-ignored). PNG sheets avoid JPEG compression artifacts. Smaller sheets mean fewer cards per sheet and more sheet images in TTS, but give each card roughly twice the pixel width compared with the previous layout.
 
 ## Detachment sorting
 
