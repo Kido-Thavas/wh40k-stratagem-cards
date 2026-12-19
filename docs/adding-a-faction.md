@@ -27,7 +27,7 @@ cards/<faction>/<detachment>/detachment-rule/
 cards/<faction>/<detachment>/stratagems/
 cards/<faction>/<detachment>/enhancements/
 ```
-Stratagems are filed by matching each card title against `data/stratagems/<faction>.json`; unmatched PDF cards are skipped with a warning. Check the printed per-detachment counts against `data/factions.json`.
+Stratagems are filed by matching each card title against `data/stratagems/<faction>.json`; the faction build uses strict matching and stops if a PDF card cannot be assigned, rather than silently leaving it out. Check the printed per-detachment counts against `data/factions.json` and fix the export or card-name mapping before rebuilding.
 One detachment as its own TTS deck: `python scripts/build_deck.py necrons-canoptek-court --cards cards/necrons --detachment canoptek-court --kinds all --back necrons`.
 
 ## Army rules, detachment rules and enhancements
