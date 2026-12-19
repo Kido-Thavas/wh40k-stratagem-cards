@@ -4,9 +4,9 @@ A faction build can produce up to three separate decks:
 
 | Folder | Card shape | Contents |
 |---|---|---|
-| decks/<faction>/ | Portrait | Stratagems |
-| decks/<faction>-rules/ | Portrait | Army rules, detachment rules, enhancements |
-| decks/<faction>-special-moves/ | Square | Special Move Types (only for factions with these rules) |
+| decks/<faction>/stratagems/ | Portrait | Stratagems |
+| decks/<faction>/rules/ | Portrait | Army rules, detachment rules, enhancements |
+| decks/<faction>/special-moves/ | Square | Special Move Types (only for factions with these rules) |
 
 Each deck folder contains its card sheet(s), a matching back.png, and a saved-object JSON file. PNG is the default lossless format; JPG remains an optional smaller-file setting.
 
@@ -17,7 +17,7 @@ Each deck folder contains its card sheet(s), a matching back.png, and a saved-ob
 3. When the workflow completes, download its artifact if you want a local copy.
 4. Open the Deck publication pull request linked in the workflow run summary and merge it.
 
-The publication pull request places the generated TTS sheets, matching backs and saved-object JSON under decks/ on the main branch. Merge it before importing the saved-object JSON: its FaceURL and BackURL point to the public raw files on main. The workflow artifact is a backup/download, not a replacement for publishing those URLs.
+The publication pull request places the generated TTS sheets, matching backs and saved-object JSON beneath one faction folder, such as `decks/adeptus-custodes/stratagems/`, `rules/` and `special-moves/`, on the main branch. Merge it before importing the saved-object JSON: its FaceURL and BackURL point to the public raw files on main. The workflow artifact is a backup/download, not a replacement for publishing those URLs.
 
 ## Load the saved object
 
@@ -34,15 +34,15 @@ The saved-object JSON is generated in TTS format. The saved-object load path has
 Choose Objects → Components → Cards → Custom Deck.
 
 For the ordinary portrait decks:
-- Face: the raw URL of the faction sheet, for example adeptus-custodes_01.png.
-- Back: the raw URL of back.png.
+- Face: the raw URL of the faction sheet in `decks/<faction>/stratagems/`, for example adeptus-custodes_01.png.
+- Back: the raw URL of `decks/<faction>/stratagems/back.png`.
 - Width: 10; Height: 7.
 - Set the card count to the number of cards on that sheet, using the saved-object JSON CustomDeck and ContainedObjects entries.
 - Enable Back is hidden.
 
 For a Special Move Types deck:
-- Face: the raw URL of the faction special-moves sheet, for example adeptus-custodes-special-moves_01.png.
-- Back: the raw URL of the square deck's back.png.
+- Face: the raw URL of the faction special-moves sheet in `decks/<faction>/special-moves/`, for example adeptus-custodes-special-moves_01.png.
+- Back: the raw URL of `decks/<faction>/special-moves/back.png`.
 - Width: 7; Height: 7.
 - Set the card count to the number of special-move cards on the sheet.
 - Enable Back is hidden.

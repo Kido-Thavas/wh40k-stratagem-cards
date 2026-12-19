@@ -100,22 +100,11 @@ jobs:
       - name: Print status
         run: python scripts/status.py
 
-      - name: Collect generated deck directories
+      - name: Collect generated faction deck folder
         id: deck_paths
         env:
           FACTION: ${{ steps.validate.outputs.slug }}
-        run: |
-          paths=()
-          for path in "decks/$FACTION" "decks/$FACTION-rules" "decks/$FACTION-special-moves"; do
-            if [ -d "$path" ]; then
-              paths+=("$path/")
-            fi
-          done
-          {
-            echo "paths<<EOF"
-            printf '%s\n' "${paths[@]}"
-            echo "EOF"
-          } >> "$GITHUB_OUTPUT"
+        run: echo "path=decks/$FACTION/" >> "$GITHUB_OUTPUT"
 
       - name: Propose publishing generated TTS decks
         id: publish
@@ -130,13 +119,15 @@ jobs:
             ## Generated TTS deck assets
 
             This pull request contains the deck sheets, faction backs, and saved-object JSON
-            produced by the Build faction workflow.
+            produced by the Build faction workflow. All generated decks are grouped under
+            decks/<faction>/stratagems, decks/<faction>/rules and, when present,
+            decks/<faction>/special-moves.
 
             The saved-object JSON uses raw URLs on main. Merge this pull request before
             loading the JSON in Tabletop Simulator so those image URLs resolve.
 
             To refresh these files after a rules or card update, rerun the faction build.
-          add-paths: ${{ steps.deck_paths.outputs.paths }}
+          add-paths: decks/
 
       - name: Add publication link to run summary
         if: steps.publish.outputs.pull-request-url != ''
@@ -154,6 +145,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: ${{ inputs.faction }}-${{ github.run_id }}
-          path: ${{ steps.deck_paths.outputs.paths }}
+          path: ${{ steps.deck_paths.outputs.path }}
           if-no-files-found: warn
           retention-days: 30
