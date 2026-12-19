@@ -260,7 +260,6 @@ def build_deck(
     json_path = output_dir / f"{slug}.tts.json"
     with json_path.open("w", encoding="utf-8") as handle:
         json.dump(saved_object, handle, indent=1, ensure_ascii=False)
-        handle.write("\\n")
 
     print(f"{len(files)} cards, {len(custom_decks)} sheet(s) -> {output_dir}")
     return json_path
