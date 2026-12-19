@@ -51,8 +51,9 @@ JSON validation, and a 2048 px Core smoke build.
 
 Use **Actions > Build faction > Run workflow** for an on-demand faction build.
 Choose a faction slug from `data/factions.json`, a card height, and whether to
-include rules and enhancement cards. The workflow publishes generated deck files
-and logs as a downloadable artifact; it does not commit 4K card PNGs.
+include rules and enhancement cards. The workflow uploads the
+`decks/<faction>/` and `decks/<faction>-rules/` directories as
+downloadable artifacts; it does not commit 4K card PNGs.
 
 ## Status
 Counts come from `data/source/cards_11e.json` (Wahapedia 11th Edition export, 2026-10-21). Every faction's detachments and stratagems are listed in `data/factions.json` and `data/stratagems/<faction>.json`.
