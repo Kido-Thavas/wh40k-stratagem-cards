@@ -80,18 +80,86 @@ class DeckLayoutTests(unittest.TestCase):
                 shape="square",
             )
 
-            with Image.open(output_dir / "adeptus-custodes-special-moves_01.jpg") as sheet:
+            with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
                 self.assertEqual(sheet.size, (700, 700))
-            with Image.open(output_dir / "back.jpg") as square_back:
+            with Image.open(output_dir / "back.png") as square_back:
                 self.assertEqual(square_back.size, (100, 100))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             custom = saved_object["CustomDeck"]["1"]
             self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (7, 7))
-            self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.jpg")
+            self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
             self.assertEqual(
                 saved_object["ContainedObjects"][0]["Nickname"],
                 "Shock Disembark Move (Special Move Type)",
+            )
+
+
+    def test_collect_card_files_uses_explicit_detachment_order(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            cards_dir = Path(temp_dir) / "cards"
+            zulu = cards_dir / "zulu-force" / "stratagems" / "01_alpha.png"
+            alpha = cards_dir / "alpha-force" / "stratagems" / "01_zulu.png"
+            zulu.parent.mkdir(parents=True)
+            alpha.parent.mkdir(parents=True)
+            zulu.touch()
+            alpha.touch()
+
+            files = collect_card_files(
+                cards_dir,
+                {"stratagems"},
+                detachment_order={"zulu-force": 0, "alpha-force": 1},
+            )
+            self.assertEqual(files, [zulu, alpha])
+
+    def test_build_deck_defaults_to_lossless_png_and_labels_detachments(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            cards_dir = root / "cards" / "test-faction"
+            zulu_card = cards_dir / "zulu-force" / "stratagems" / "01_zulu.png"
+            alpha_card = cards_dir / "alpha-force" / "stratagems" / "01_alpha.png"
+            zulu_card.parent.mkdir(parents=True)
+            alpha_card.parent.mkdir(parents=True)
+            Image.new("RGB", (32, 48), (220, 20, 20)).save(zulu_card)
+            Image.new("RGB", (32, 48), (20, 220, 20)).save(alpha_card)
+            (cards_dir / "index.json").write_text(
+                json.dumps([
+                    {"file": "zulu-force/stratagems/01_zulu.png", "title": "Zulu Card", "detachment_name": "Zulu Force"},
+                    {"file": "alpha-force/stratagems/01_alpha.png", "title": "Alpha Card", "detachment_name": "Alpha Force"},
+                ]),
+                encoding="utf-8",
+            )
+
+            back_path = root / "backs" / "test-faction.png"
+            back_path.parent.mkdir(parents=True)
+            Image.new("RGB", (180, 252), (28, 24, 13)).save(back_path)
+
+            output_dir = root / "decks" / "test-faction"
+            json_path = build_deck(
+                "test-faction",
+                cards_dir,
+                output_dir,
+                back_path,
+                {"stratagems"},
+                "https://raw.example/decks/test-faction",
+                sheet_width=700,
+                detachment_order={"zulu-force": 0, "alpha-force": 1},
+            )
+
+            sheet_path = output_dir / "test-faction_01.png"
+            self.assertTrue(sheet_path.is_file())
+            with Image.open(sheet_path) as sheet:
+                self.assertEqual(sheet.format, "PNG")
+                self.assertEqual(sheet.size, (700, 686))
+            self.assertTrue((output_dir / "back.png").is_file())
+
+            saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
+            self.assertEqual(
+                [card["Nickname"] for card in saved_object["ContainedObjects"]],
+                ["Zulu Card [Zulu Force]", "Alpha Card [Alpha Force]"],
+            )
+            self.assertTrue(
+                saved_object["CustomDeck"]["1"]["FaceURL"].endswith("test-faction_01.png")
             )
 
 
