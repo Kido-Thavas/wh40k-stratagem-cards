@@ -47,7 +47,9 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     elif shape == "square":
         columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
-        columns, rows, ratio = 5, 6, 180 / 252
+        # TTS card textures remain portrait-shaped. Rotate landscape artwork
+        # into portrait atlas cells, then rotate the card object on the table.
+        columns, rows, ratio = 5, 3, 252 / 180
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -232,7 +234,22 @@ def save_card_back(
     with Image.open(source_path) as source:
         back = source.convert("RGB")
         target = (layout.card_width, layout.card_height)
-        if shape in {"square", "landscape"}:
+        if shape == "landscape":
+            landscape_target = (layout.card_height, layout.card_width)
+            sample_points = [
+                (0, 0), (back.width - 1, 0),
+                (0, back.height - 1), (back.width - 1, back.height - 1),
+            ]
+            samples = [back.getpixel(point) for point in sample_points]
+            background = tuple(
+                round(statistics.median(sample[channel] for sample in samples))
+                for channel in range(3)
+            )
+            result = ImageOps.pad(
+                back, landscape_target, method=Image.Resampling.LANCZOS,
+                color=background, centering=(0.5, 0.5),
+            ).transpose(Image.Transpose.ROTATE_90)
+        elif shape == "square":
             sample_points = [
                 (0, 0), (back.width - 1, 0),
                 (0, back.height - 1), (back.width - 1, back.height - 1),
@@ -303,7 +320,10 @@ def build_deck(
         chunk = files[start:start + layout.per_sheet]
         for index, card_path in enumerate(chunk):
             with Image.open(card_path) as source:
-                card = source.convert("RGB").resize(
+                card = source.convert("RGB")
+                if shape == "landscape":
+                    card = card.transpose(Image.Transpose.ROTATE_90)
+                card = card.resize(
                     (layout.card_width, layout.card_height),
                     Image.Resampling.LANCZOS,
                 )
@@ -332,7 +352,7 @@ def build_deck(
                 "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 0, "posZ": 0,
-                    "rotX": 0, "rotY": 180, "rotZ": 180,
+                    "rotX": 0, "rotY": 90 if shape == "landscape" else 180, "rotZ": 180,
                     "scaleX": 1, "scaleY": 1, "scaleZ": 1,
                 },
             })
@@ -384,7 +404,7 @@ def build_deck(
                 "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 1, "posZ": 0,
-                    "rotX": 0, "rotY": 180, "rotZ": 180,
+                    "rotX": 0, "rotY": 90 if shape == "landscape" else 180, "rotZ": 180,
                     "scaleX": 1, "scaleY": 1, "scaleZ": 1,
                 },
                 "DeckIDs": deck_ids,
