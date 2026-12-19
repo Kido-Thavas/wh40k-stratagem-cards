@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import pathlib
 import shutil
 import subprocess
 import sys
@@ -16,9 +17,15 @@ def run(*arguments: str) -> None:
     subprocess.run(command, cwd=ROOT / "scripts", check=True)
 
 
-def cleanup_legacy_deck_layout(slug: str, *, stratagems_built: bool, rules_built: bool) -> None:
+def cleanup_legacy_deck_layout(
+    slug: str,
+    *,
+    stratagems_built: bool,
+    rules_built: bool,
+    decks_root: pathlib.Path = ROOT / "decks",
+) -> None:
     """Remove the pre-nesting files only after their replacements were generated."""
-    faction_dir = ROOT / "decks" / slug
+    faction_dir = decks_root / slug
     if stratagems_built and faction_dir.is_dir():
         for path in faction_dir.iterdir():
             if not path.is_file():
@@ -30,7 +37,7 @@ def cleanup_legacy_deck_layout(slug: str, *, stratagems_built: bool, rules_built
                 path.unlink()
 
     if rules_built:
-        for legacy_dir in (ROOT / "decks" / f"{slug}-rules", ROOT / "decks" / f"{slug}-special-moves"):
+        for legacy_dir in (decks_root / f"{slug}-rules", decks_root / f"{slug}-special-moves"):
             if legacy_dir.is_dir():
                 shutil.rmtree(legacy_dir)
 
