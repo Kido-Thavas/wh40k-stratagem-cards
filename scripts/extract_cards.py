@@ -17,31 +17,33 @@ from common import ROOT, X0, Y0, CW, CH, OUT_W, OUT_H, slugify
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
-def title_font_size(title, font, max_width, min_size=1):
-    """Return the largest smaller font size that keeps a complete title on one line."""
-    size = font.size
-    measured_width = font.getlength(title)
-    if measured_width <= max_width:
-        return size
-    size = max(min_size, int(size * max_width / measured_width))
-    while size > min_size:
-        candidate = ImageFont.truetype(font.path, size)
-        if candidate.getlength(title) <= max_width:
-            return size
-        size -= 1
-    return min_size
+def title_lines(title, font, max_width):
+    """Wrap a title at word boundaries without dropping any of its text."""
+    lines, current = [], ""
+    for word in title.split():
+        candidate = f"{current} {word}".strip()
+        if current and font.getlength(candidate) > max_width:
+            lines.append(current)
+            current = word
+        else:
+            current = candidate
+    if current:
+        lines.append(current)
+    return lines
 
 
 def restore_title(image, title):
     """Replace the source PDF's ellipsized title with its full data-backed name.
 
     The upstream print tool clips long titles with CSS text-overflow: ellipsis.
-    This redraws only the title bar, retaining the CP tab and the original card layout.
+    This redraws only the title bar, retaining the CP tab and original card layout.
+    Long names wrap to two lines before the font is reduced.
     """
     scale = image.width / 180.0
     bar_width = round(140 * scale)       # right pane ends before the 40px CP rail
     bar_height = round(36 * image.height / 252.0)
     title_text_width = round(122 * scale)  # 8px left + 10px right title padding
+    content_height = round(27 * image.height / 252.0)
     draw = ImageDraw.Draw(image)
     draw.polygon(
         [(0, 0), (bar_width - round(12 * scale), 0),
@@ -51,15 +53,25 @@ def restore_title(image, title):
     )
 
     font_size = round(14 * scale)
-    font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
-    fitted_size = title_font_size(title, font, title_text_width, min_size=round(8 * scale))
-    if fitted_size != font_size:
-        font = ImageFont.truetype("DejaVuSans-Bold.ttf", fitted_size)
+    min_size = round(8 * scale)
+    while True:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
+        lines = title_lines(title, font, title_text_width)
+        if (
+            len(lines) <= 2
+            and font_size * len(lines) <= content_height
+            and all(font.getlength(line) <= title_text_width for line in lines)
+        ):
+            break
+        if font_size <= min_size:
+            break
+        font_size -= 1
 
-    bounds = draw.textbbox((0, 0), title, font=font)
-    text_height = bounds[3] - bounds[1]
-    text_y = max(0, (bar_height - text_height) // 2 - bounds[1])
-    draw.text((round(8 * scale), text_y), title, fill="#dcecd2", font=font)
+    line_height = font_size
+    text_y = max(0, (bar_height - line_height * len(lines)) // 2)
+    for line in lines:
+        draw.text((round(8 * scale), text_y), line, fill="#dcecd2", font=font)
+        text_y += line_height
     return image
 
 def load_names(faction):
