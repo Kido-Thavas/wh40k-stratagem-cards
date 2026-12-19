@@ -7,7 +7,20 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from extract_cards import pick, norm
+from extract_cards import pick, norm, title_font_size
+
+
+class StratagemTitleLayoutTests(unittest.TestCase):
+    def test_long_title_shrinks_to_fit_without_truncation(self):
+        from PIL import ImageFont
+
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 140)
+        title = "INESCAPABLE VENGEANCE"
+        size = title_font_size(title, font, max_width=1220, min_size=70)
+
+        fitted = ImageFont.truetype("DejaVuSans-Bold.ttf", size)
+        self.assertLessEqual(fitted.getlength(title), 1220)
+        self.assertLess(size, 140)
 
 
 class StratagemDetachmentMatchingTests(unittest.TestCase):
