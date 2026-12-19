@@ -7,7 +7,7 @@ SCRIPTS = ROOT / "scripts"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from extract_cards import pick, norm, title_lines, restore_title
+from extract_cards import pick, norm, title_lines, restore_title, title_needs_repair
 
 
 class StratagemTitleLayoutTests(unittest.TestCase):
@@ -25,6 +25,15 @@ class StratagemTitleLayoutTests(unittest.TestCase):
         self.assertEqual(image.getpixel((bar_width + 1, 20)), original)
         colors = {color for _, color in image.getcolors(maxcolors=5_000_000)}
         self.assertIn((220, 236, 210), colors)
+
+    def test_detects_visual_title_overflow_when_pdf_text_is_not_truncated(self):
+        from PIL import Image
+
+        image = Image.new("RGB", (2926, 4096), (40, 40, 40))
+        full_title = "INESCAPABLE VENGEANCE"
+
+        self.assertTrue(title_needs_repair(image, full_title, full_title))
+        self.assertFalse(title_needs_repair(image, "SHORT TITLE", "SHORT TITLE"))
 
     def test_long_title_wraps_at_word_boundaries_without_truncation(self):
         from PIL import ImageFont
