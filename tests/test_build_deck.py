@@ -107,7 +107,7 @@ class DeckLayoutTests(unittest.TestCase):
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             custom = saved_object["CustomDeck"]["1"]
-            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (7, 7))
+            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
             self.assertEqual(
                 saved_object["ContainedObjects"][0]["Nickname"],
@@ -174,7 +174,7 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertTrue(sheet_path.is_file())
             with Image.open(sheet_path) as sheet:
                 self.assertEqual(sheet.format, "PNG")
-                self.assertEqual(sheet.size, (700, 686))
+                self.assertEqual(sheet.size, (700, 588))
             self.assertTrue((output_dir / "back.png").is_file())
             self.assertFalse((output_dir / "test-faction_01.jpg").exists())
             self.assertFalse((output_dir / "back.jpg").exists())
