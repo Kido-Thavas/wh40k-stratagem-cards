@@ -47,6 +47,12 @@ class DeckLayoutTests(unittest.TestCase):
         self.assertEqual((layout.card_width, layout.card_height), (819, 585))
         self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3510))
 
+    def test_single_landscape_card_uses_a_full_size_one_by_one_sheet(self):
+        layout = deck_layout("landscape", 4096, card_count=1)
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (1, 1, 1))
+        self.assertEqual((layout.card_width, layout.card_height), (4096, 2926))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4096, 2926))
+
     def test_special_move_root_folder_is_selected_separately(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             cards_dir = Path(temp_dir) / "cards"
@@ -103,11 +109,11 @@ class DeckLayoutTests(unittest.TestCase):
             )
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
-                self.assertEqual(sheet.size, (700, 600))
+                self.assertEqual(sheet.size, (700, 500))
                 # The landscape source stays landscape and is not rotated.
                 self.assertEqual(sheet.getpixel((5, 5)), (255, 0, 0))
             with Image.open(output_dir / "back.png") as landscape_back:
-                self.assertEqual(landscape_back.size, (140, 100))
+                self.assertEqual(landscape_back.size, (700, 500))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             self.assertEqual(saved_object["Name"], "CardCustom")
@@ -116,7 +122,7 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertTrue(saved_object["SidewaysCard"])
             self.assertEqual(saved_object["Transform"]["rotY"], 180)
             custom = saved_object["CustomDeck"]["1"]
-            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
+            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (1, 1))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
 
 
