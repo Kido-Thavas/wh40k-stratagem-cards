@@ -48,8 +48,8 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     elif shape == "square":
         columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
-        # Landscape cards use landscape atlas cells. SidewaysCard tells TTS
-        # to render the card horizontally; artwork itself is not rotated.
+        # Landscape cards use landscape atlas cells. SidewaysCard changes TTS
+        # alternate-view zoom only; the sheet cell aspect ratio sets card shape.
         columns, rows, ratio = 5, 6, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
@@ -330,8 +330,7 @@ def build_deck(
 
             card_id = sheet_number * 100 + index
             deck_ids.append(card_id)
-            relative = card_path.relative_to(cards_dir).as_posix()
-            nickname = titles.get(relative, card_path.stem)
+            nickname = title or card_path.stem
             detachment_name = card_detachments.get(relative)
             if not detachment_name:
                 detachment_slug, _, _ = card_parts(card_path, cards_dir)
