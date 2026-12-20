@@ -37,7 +37,12 @@ class DeckLayout:
         return self.rows * self.card_height
 
 
-def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
+def deck_layout(
+    shape: str,
+    sheet_width: int,
+    *,
+    card_count: int | None = None,
+) -> DeckLayout:
     """Return exact TTS tile and sheet geometry for supported card shapes."""
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
@@ -48,9 +53,13 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     elif shape == "square":
         columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
-        # Landscape cards use landscape atlas cells. SidewaysCard changes TTS
-        # alternate-view zoom only; the sheet cell aspect ratio sets card shape.
-        columns, rows, ratio = 5, 6, 180 / 252
+        # A one-card deck needs no atlas: use the whole texture for the card.
+        # This avoids a single Special Move occupying one tiny cell in a mostly
+        # black sheet. Multi-card factions retain the shared 5x6 atlas.
+        if card_count == 1:
+            columns, rows, ratio = 1, 1, 180 / 252
+        else:
+            columns, rows, ratio = 5, 6, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -59,7 +68,7 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     return DeckLayout(
         columns=columns,
         rows=rows,
-        per_sheet=columns * rows - 1,
+        per_sheet=(columns * rows if shape == "landscape" and card_count == 1 else columns * rows - 1),
         card_width=card_width,
         card_height=card_height,
     )
@@ -282,7 +291,6 @@ def build_deck(
     """Build all image sheets, the correctly shaped back, and saved-object JSON."""
     if image_format not in {"jpg", "png"}:
         raise ValueError("image format must be jpg or png")
-    layout = deck_layout(shape, sheet_width)
     detachment_names, canonical_order = load_detachment_catalog(slug)
     files = collect_card_files(
         cards_dir,
@@ -297,6 +305,7 @@ def build_deck(
             "generate the cards first or check the faction slug and card folders"
         )
 
+    layout = deck_layout(shape, sheet_width, card_count=len(files))
     titles = load_card_titles(cards_dir)
     card_detachments = load_card_detachment_names(cards_dir, detachment_names)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -400,7 +409,7 @@ def build_deck(
                 "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 1, "posZ": 0,
-                    "rotX": 0, "rotY": 90 if shape == "landscape" else 180, "rotZ": 180,
+                    "rotX": 0, "rotY": 180, "rotZ": 180,
                     "scaleX": 1, "scaleY": 1, "scaleZ": 1,
                 },
                 "DeckIDs": deck_ids,
