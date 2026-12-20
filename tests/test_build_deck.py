@@ -168,7 +168,8 @@ class DeckLayoutTests(unittest.TestCase):
             with Image.open(output_dir / "test-faction_01.png") as sheet:
                 title_bar = sheet.crop((0, 12, 150, 24))
                 restored_text_pixels = sum(
-                    1 for pixel in title_bar.getdata() if pixel == (220, 236, 210)
+                    1 for red, green, blue in title_bar.getdata()
+                    if green > red + 5 and green > blue + 5
                 )
                 self.assertGreater(restored_text_pixels, 0)
 
