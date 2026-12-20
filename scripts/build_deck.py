@@ -2,8 +2,8 @@
 """Build TTS decks from rendered faction cards.
 
 High-detail sheets keep every texture within TTS's recommended 4096px limit.
-Portrait cards use the established 10x7 grid, landscape cards use 5x6 cells,
-and square decks use 5x5 cells. Each sheet reserves its final slot.
+Portrait cards use the established 10x7 grid, multi-card landscape decks use
+5x6 cells, single-card landscape decks use 1x1, and square decks use 5x5.
 """
 from __future__ import annotations
 
@@ -47,7 +47,8 @@ def deck_layout(
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
     # Preserve the proven 10x7 portrait layout used by the Stratagem deck.
-    # Only the new landscape Special Move deck uses its own 5x6 grid.
+    # Landscape Special Moves use a full-size 1x1 sheet for one card, or 5x6
+    # for multi-card factions.
     if shape == "portrait":
         columns, rows, ratio = 10, 7, 252 / 180
     elif shape == "square":
