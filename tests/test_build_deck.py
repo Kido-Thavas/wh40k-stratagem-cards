@@ -29,11 +29,11 @@ class DeckLayoutTests(unittest.TestCase):
             deck_output_directory("adeptus-custodes-special-moves", decks_root),
             decks_root / "adeptus-custodes" / "special-moves",
         )
-    def test_portrait_layout_uses_high_detail_5_by_3_sheet(self):
+    def test_portrait_layout_preserves_proven_10_by_7_stratagem_sheet(self):
         layout = deck_layout("portrait", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 3, 14))
-        self.assertEqual((layout.card_width, layout.card_height), (819, 1147))
-        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3441))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (10, 7, 69))
+        self.assertEqual((layout.card_width, layout.card_height), (409, 573))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4090, 4011))
 
     def test_square_layout_uses_high_detail_5_by_5_sheet(self):
         layout = deck_layout("square", 4096)
