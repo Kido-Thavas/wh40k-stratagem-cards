@@ -19,9 +19,9 @@ sources/<group>/<faction>/ source print-tool PDFs
 cards/<faction>/          full-resolution PNGs (git-ignored): army-rule/, special-move-types/,
                           and <detachment>/{detachment-rule,stratagems,enhancements}/
 decks/<faction>/          faction deck folders:
-  stratagems/             portrait stratagem sheets (5x3 high-detail)
+  stratagems/             portrait stratagem sheets (10x7)
   rules/                  portrait army/detachment rules and enhancement sheets
-  special-moves/          landscape 5x6 high-detail Special Move Types sheets (when present)
+  special-moves/          landscape Special Move Types sheets (1x1 for one card; 5x6 for multiple cards)
 Each deck-type folder contains its sheets, back and saved-object JSON.
 backs/<faction>.png       card backs, one per faction (final coloured design, used as-is by build_deck)
 scripts/                  build_faction, extract_cards, make_rules_cards, build_deck, scaffold, rewrite_urls, status
