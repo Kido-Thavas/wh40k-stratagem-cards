@@ -179,7 +179,7 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertTrue(sheet_path.is_file())
             with Image.open(sheet_path) as sheet:
                 self.assertEqual(sheet.format, "PNG")
-                self.assertEqual(sheet.size, (700, 588))
+                self.assertEqual(sheet.size, (700, 686))
             self.assertTrue((output_dir / "back.png").is_file())
             self.assertFalse((output_dir / "test-faction_01.jpg").exists())
             self.assertFalse((output_dir / "back.jpg").exists())
