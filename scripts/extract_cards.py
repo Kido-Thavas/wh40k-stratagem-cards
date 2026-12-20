@@ -17,20 +17,7 @@ from common import ROOT, X0, Y0, CW, CH, OUT_W, OUT_H, slugify
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
-def title_lines(title, font, max_width):
-    """Wrap a title at word boundaries without dropping any of its text."""
-    lines, current = [], ""
-    for word in title.split():
-        candidate = f"{current} {word}".strip()
-        if current and font.getlength(candidate) > max_width:
-            lines.append(current)
-            current = word
-        else:
-            current = candidate
-    if current:
-        lines.append(current)
-    return lines
-
+from card_titles import title_lines, restore_title
 
 def title_needs_repair(source_title, full_title, image_width):
     """Detect PDF titles clipped by CSS even when PDF text extraction is complete."""
