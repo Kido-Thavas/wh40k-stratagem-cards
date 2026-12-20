@@ -439,7 +439,7 @@ def main() -> None:
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
         default="portrait", choices=["portrait", "square", "landscape"],
-        help="portrait 10x7, square 5x5, or landscape 5x6 deck",
+        help="portrait 10x7, square 5x5, or adaptive landscape 1x1/5x6 deck",
     )
     args = parser.parse_args()
 
