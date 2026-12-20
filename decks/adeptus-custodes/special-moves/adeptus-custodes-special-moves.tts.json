@@ -10,7 +10,7 @@
     "posY": 0,
     "posZ": 0,
     "rotX": 0,
-    "rotY": 180,
+    "rotY": 90,
     "rotZ": 180,
     "scaleX": 1,
     "scaleY": 1,
@@ -21,7 +21,7 @@
      "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/special-moves/adeptus-custodes-special-moves_01.png",
      "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/special-moves/back.png",
      "NumWidth": 5,
-     "NumHeight": 6,
+     "NumHeight": 3,
      "BackIsHidden": true,
      "UniqueBack": false,
      "Type": 0
