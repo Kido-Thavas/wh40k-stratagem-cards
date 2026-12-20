@@ -146,27 +146,28 @@ def main():
                 continue
             n += 1
             title = full.upper(); slug = slugify(title).replace("-", "_").title()      # untruncated name from the data file
-            title_needs_repair_flag = title_needs_repair(
-                source_title, title, width
-            )
             per[det] = per.get(det, 0) + 1
             fn = out / det / "stratagems" / f"{per[det]:02d}_{slug}.png"; fn.parent.mkdir(parents=True, exist_ok=True)
             index.append({"file": fn.relative_to(out).as_posix(), "title": title, "detachment": det, "detachment_name": detachment_name, "page": pg, "cell": cell})
             if not fn.exists() and old.exists(): old.rename(fn); print("moved", old.name, "->", fn.relative_to(out).as_posix(), flush=True)
             if fn.exists():
-                # PDF text extraction can return the full string even when CSS clipped its visible title.
-                if title_needs_repair_flag:
-                    with Image.open(fn) as existing:
-                        repaired = restore_title(existing.convert("RGB"), title)
-                    repaired.save(fn, optimize=True)
+                # Always repaint from the authoritative data title. The PDF text layer
+                # can be complete even when the visible CSS title was ellipsized, so
+                # width heuristics must not decide whether a card gets repaired.
+                with Image.open(fn) as existing:
+                    repaired = restore_title(existing.convert("RGB"), title)
+                repaired.save(fn, optimize=True)
+                print(f"title restored: {title}", flush=True)
                 continue
             l, t = X0 + c * CW + 0.6, Y0 + r * CH + 0.6
             rr, b = X0 + (c + 1) * CW - 0.6, Y0 + (r + 1) * CH - 1.45   # trims dotted cut-line
             im = page.render(scale=scale, crop=(l, ph - b, page.get_size()[0] - rr, t)).to_pil().convert("RGB")
             im = im.resize((width, a.height), Image.LANCZOS)
-            if title_needs_repair_flag:
-                restore_title(im, title)
+            # Repaint every title from faction data so long titles are never
+            # dependent on PDF text extraction or CSS overflow heuristics.
+            restore_title(im, title)
             im.save(fn, optimize=True)
+            print(f"title restored: {title}", flush=True)
             print(fn.name, flush=True)
     json.dump(index, open(out / "index.json", "w"), indent=1, ensure_ascii=False)
     print(f"{n} cards -> {out}")
