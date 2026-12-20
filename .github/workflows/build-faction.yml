@@ -181,7 +181,7 @@ jobs:
         id: publish
         uses: peter-evans/create-pull-request@v8.1.4
         with:
-          branch: generated-decks/${{ steps.validate.outputs.slug }}
+          branch: generated-decks/${{ steps.validate.outputs.slug }}-${{ github.run_id }}
           base: main
           delete-branch: false
           commit-message: "Publish ${{ steps.validate.outputs.slug }} TTS decks"
