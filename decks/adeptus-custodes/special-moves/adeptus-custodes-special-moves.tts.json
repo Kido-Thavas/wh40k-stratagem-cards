@@ -20,8 +20,8 @@
     "1": {
      "FaceURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/special-moves/adeptus-custodes-special-moves_01.png",
      "BackURL": "https://raw.githubusercontent.com/Kido-Thavas/wh40k-stratagem-cards/main/decks/adeptus-custodes/special-moves/back.png",
-     "NumWidth": 5,
-     "NumHeight": 3,
+     "NumWidth": 1,
+     "NumHeight": 1,
      "BackIsHidden": true,
      "UniqueBack": false,
      "Type": 0
