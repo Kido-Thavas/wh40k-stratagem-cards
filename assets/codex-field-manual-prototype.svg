@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">Codex Field Manual card design prototype</title>
+<desc id="desc">Three coordinated Warhammer 40,000 card templates: Army Rule, Detachment Rule, and Enhancement. Warm archival paper, black headings, teal, violet, and ochre category accents.</desc>
+<defs>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity=".28"/></filter>
+  <pattern id="grain" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r=".55" fill="#8C8779" opacity=".18"/><circle cx="16" cy="14" r=".45" fill="#8C8779" opacity=".14"/></pattern>
+  <style>
+    .display{font-family:Georgia,'Times New Roman',serif;font-weight:700;letter-spacing:.25px}
+    .body{font-family:Arial,Helvetica,sans-serif}
+    .mono{font-family:'Courier New',monospace;letter-spacing:.65px}
+    .label{font:700 8px Arial,Helvetica,sans-serif;letter-spacing:1.1px}
+    .copy{font:11px Arial,Helvetica,sans-serif;fill:#24251F}
+    .muted{fill:#68685F}
+    .ink{fill:#191A17}
+    .paper{fill:#EEE9DC}
+    .line{stroke:#A8A294;stroke-width:1}
+  </style>
+</defs>
+<rect width="900" height="430" fill="#252923"/>
+<g filter="url(#shadow)">
+  <!-- Army Rule -->
+  <g transform="translate(30 26)">
+    <rect width="270" height="378" rx="3" class="paper"/>
+    <rect width="270" height="378" rx="3" fill="url(#grain)"/>
+    <rect width="270" height="57" fill="#191A17"/>
+    <text x="16" y="16" class="mono" font-size="7.5" fill="#D8D1C2">FIELD MANUAL / NECRONS</text>
+    <text x="16" y="40" class="display" font-size="19" fill="#F2EDE0">REANIMATION</text>
+    <text x="16" y="54" class="display" font-size="19" fill="#F2EDE0">PROTOCOLS</text>
+    <rect y="57" width="270" height="23" fill="#067664"/>
+    <text x="16" y="72" class="label" fill="#FFFFFF">ARMY RULE</text>
+    <g transform="translate(236 68)" fill="none" stroke="#E8E2D4" stroke-width="1.5">
+      <path d="M0 -8 L8 0 L0 8 L-8 0 Z"/><path d="M0 -4 L4 0 L0 4 L-4 0 Z"/>
+    </g>
+    <text x="16" y="105" class="mono muted" font-size="7.5">CORE DOCTRINE / 01</text>
+    <text x="16" y="128" class="label" fill="#067664">RULE SUMMARY</text>
+    <text x="16" y="146" class="copy">Necron formations restore their ranks</text>
+    <text x="16" y="160" class="copy">through self-repair and reassembly.</text>
+    <line x1="16" y1="176" x2="254" y2="176" class="line"/>
+    <rect x="16" y="190" width="238" height="62" rx="2" fill="#D8D1C2"/>
+    <rect x="16" y="190" width="3" height="62" fill="#067664"/>
+    <text x="28" y="207" class="label" fill="#067664">WHEN / CONDITION</text>
+    <text x="28" y="225" class="copy">At the end of the specified phase,</text>
+    <text x="28" y="239" class="copy">check eligible units.</text>
+    <text x="16" y="276" class="label" fill="#067664">EFFECT</text>
+    <text x="16" y="295" class="copy">Restore models according to the</text>
+    <text x="16" y="309" class="copy">current army rule instructions.</text>
+    <line x1="16" y1="340" x2="254" y2="340" class="line"/>
+    <text x="16" y="358" class="mono muted" font-size="7">NECRONS  /  11TH EDITION</text>
+    <text x="254" y="358" class="mono muted" font-size="7" text-anchor="end">ARMY 001</text>
+    <text x="135" y="371" class="mono muted" font-size="5.8" text-anchor="middle">ILLUSTRATIVE LAYOUT COPY</text>
+  </g>
+  <!-- Detachment Rule -->
+  <g transform="translate(315 26)">
+    <rect width="270" height="378" rx="3" class="paper"/>
+    <rect width="270" height="378" rx="3" fill="url(#grain)"/>
+    <rect width="270" height="57" fill="#191A17"/>
+    <text x="16" y="16" class="mono" font-size="7.5" fill="#D8D1C2">FIELD MANUAL / NECRONS</text>
+    <text x="16" y="41" class="display" font-size="21" fill="#F2EDE0">COMMAND</text>
+    <text x="16" y="55" class="display" font-size="16" fill="#F2EDE0">PROTOCOLS</text>
+    <rect y="57" width="270" height="23" fill="#563480"/>
+    <text x="16" y="72" class="label" fill="#FFFFFF">DETACHMENT RULE</text>
+    <g transform="translate(238 68)" fill="none" stroke="#E8E2D4" stroke-width="1.5"><path d="M-8 -6 H8 V1 L0 9 L-8 1 Z"/></g>
+    <text x="16" y="101" class="mono muted" font-size="7.5">AWAKENED DYNASTY</text>
+    <rect x="211" y="88" width="43" height="22" rx="2" fill="#D8D1C2"/>
+    <text x="232.5" y="102" class="mono ink" font-size="8" text-anchor="middle">0 DP</text>
+    <text x="16" y="132" class="label" fill="#563480">RULE SUMMARY</text>
+    <text x="16" y="151" class="copy">A disciplined command structure</text>
+    <text x="16" y="165" class="copy">coordinates the force's actions.</text>
+    <line x1="16" y1="181" x2="254" y2="181" class="line"/>
+    <text x="16" y="203" class="label" fill="#563480">WHEN / CONDITION</text>
+    <text x="16" y="222" class="copy">While a qualifying unit is led by</text>
+    <text x="16" y="236" class="copy">an eligible CHARACTER model.</text>
+    <rect x="16" y="255" width="238" height="67" rx="2" fill="#D8D1C2"/>
+    <rect x="16" y="255" width="3" height="67" fill="#563480"/>
+    <text x="28" y="273" class="label" fill="#563480">EFFECT</text>
+    <text x="28" y="291" class="copy">Apply the detachment's command</text>
+    <text x="28" y="305" class="copy">benefit to the eligible unit.</text>
+    <line x1="16" y1="340" x2="254" y2="340" class="line"/>
+    <text x="16" y="358" class="mono muted" font-size="7">NECRONS  /  AWAKENED DYNASTY</text>
+    <text x="254" y="358" class="mono muted" font-size="7" text-anchor="end">DET. 001</text>
+    <text x="135" y="371" class="mono muted" font-size="5.8" text-anchor="middle">ILLUSTRATIVE LAYOUT COPY</text>
+  </g>
+  <!-- Enhancement -->
+  <g transform="translate(600 26)">
+    <rect width="270" height="378" rx="3" class="paper"/>
+    <rect width="270" height="378" rx="3" fill="url(#grain)"/>
+    <rect width="270" height="57" fill="#191A17"/>
+    <text x="16" y="16" class="mono" font-size="7.5" fill="#D8D1C2">FIELD MANUAL / NECRONS</text>
+    <text x="16" y="43" class="display" font-size="23" fill="#F2EDE0">VEIL OF</text>
+    <text x="16" y="56" class="display" font-size="15" fill="#F2EDE0">DARKNESS</text>
+    <rect y="57" width="270" height="23" fill="#A0700C"/>
+    <text x="16" y="72" class="label" fill="#FFFFFF">ENHANCEMENT</text>
+    <rect x="211" y="61" width="43" height="15" rx="2" fill="#EEE9DC"/>
+    <text x="232.5" y="72" class="mono" font-size="7.5" fill="#191A17" text-anchor="middle">20 PTS*</text>
+    <text x="16" y="101" class="mono muted" font-size="7.5">AWAKENED DYNASTY / EQUIPMENT</text>
+    <rect x="16" y="115" width="238" height="58" rx="2" fill="#D8D1C2"/>
+    <text x="28" y="132" class="label" fill="#A0700C">ELIGIBILITY</text>
+    <text x="28" y="150" class="copy" font-weight="700">LEADER ONLY</text>
+    <text x="28" y="164" class="body" font-size="8" fill="#68685F">Attach to an eligible CHARACTER.</text>
+    <line x1="16" y1="190" x2="254" y2="190" class="line"/>
+    <text x="16" y="213" class="label" fill="#A0700C">TACTICAL EFFECT</text>
+    <text x="16" y="234" class="copy">This upgrade grants its bearer a</text>
+    <text x="16" y="248" class="copy">strategic repositioning capability.</text>
+    <rect x="16" y="270" width="238" height="45" rx="2" fill="#EEE9DC" stroke="#A8A294"/>
+    <text x="28" y="287" class="label" fill="#A0700C">FIELD APPLICATION</text>
+    <text x="28" y="302" class="body" font-size="9.5" fill="#24251F">Resolve using the printed rule text.</text>
+    <line x1="16" y1="340" x2="254" y2="340" class="line"/>
+    <text x="16" y="358" class="mono muted" font-size="7">NECRONS  /  UPGRADE SPEC.</text>
+    <text x="254" y="358" class="mono muted" font-size="7" text-anchor="end">ENH. 001</text>
+    <text x="135" y="371" class="mono muted" font-size="5.8" text-anchor="middle">*LAYOUT PLACEHOLDER COST</text>
+  </g>
+</g>
+<text x="450" y="420" text-anchor="middle" class="mono" font-size="8" fill="#C9C4B7" letter-spacing="1.2">CODEX FIELD MANUAL / VISUAL PROTOTYPE / NOT RULES-ACCURATE</text>
+</svg>
