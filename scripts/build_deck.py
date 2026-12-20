@@ -2,8 +2,8 @@
 """Build TTS decks from rendered faction cards.
 
 High-detail sheets keep every texture within TTS's recommended 4096px limit.
-Portrait and sideways-landscape cards use portrait 5x3 texture cells (14 cards);
-square decks use 5x5 (24 cards), reserving the final slot on each sheet.
+Portrait cards use 5x3 texture cells, landscape cards use 5x6 cells, and
+square decks use 5x5 cells. Each sheet reserves its final slot.
 """
 from __future__ import annotations
 
@@ -47,9 +47,9 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     elif shape == "square":
         columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
-        # TTS card textures remain portrait-shaped. Rotate landscape artwork
-        # into portrait atlas cells, then rotate the card object on the table.
-        columns, rows, ratio = 5, 3, 252 / 180
+        # Landscape cards use landscape atlas cells. SidewaysCard tells TTS
+        # to render the card horizontally; artwork itself is not rotated.
+        columns, rows, ratio = 5, 6, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -226,7 +226,7 @@ def save_card_back(
 
     The original backs/<faction>.png is never modified. Square backs are padded
     without distortion. Landscape backs are first composed at landscape ratio,
-    then rotated into the portrait texture cell used by TTS.
+    and rotated once to match the horizontal card orientation.
     """
     if not source_path.is_file():
         raise FileNotFoundError(f"faction back not found: {source_path}")
@@ -235,20 +235,11 @@ def save_card_back(
         back = source.convert("RGB")
         target = (layout.card_width, layout.card_height)
         if shape == "landscape":
-            landscape_target = (layout.card_height, layout.card_width)
-            sample_points = [
-                (0, 0), (back.width - 1, 0),
-                (0, back.height - 1), (back.width - 1, back.height - 1),
-            ]
-            samples = [back.getpixel(point) for point in sample_points]
-            background = tuple(
-                round(statistics.median(sample[channel] for sample in samples))
-                for channel in range(3)
+            # Faction backs are portrait source art; rotate to landscape before
+            # resizing so the back has the same aspect ratio as the card face.
+            result = back.transpose(Image.Transpose.ROTATE_90).resize(
+                target, Image.Resampling.LANCZOS,
             )
-            result = ImageOps.pad(
-                back, landscape_target, method=Image.Resampling.LANCZOS,
-                color=background, centering=(0.5, 0.5),
-            ).transpose(Image.Transpose.ROTATE_90)
         elif shape == "square":
             sample_points = [
                 (0, 0), (back.width - 1, 0),
@@ -320,10 +311,7 @@ def build_deck(
         chunk = files[start:start + layout.per_sheet]
         for index, card_path in enumerate(chunk):
             with Image.open(card_path) as source:
-                card = source.convert("RGB")
-                if shape == "landscape":
-                    card = card.transpose(Image.Transpose.ROTATE_90)
-                card = card.resize(
+                card = source.convert("RGB").resize(
                     (layout.card_width, layout.card_height),
                     Image.Resampling.LANCZOS,
                 )
@@ -352,7 +340,7 @@ def build_deck(
                 "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 0, "posZ": 0,
-                    "rotX": 0, "rotY": 90 if shape == "landscape" else 180, "rotZ": 180,
+                    "rotX": 0, "rotY": 180, "rotZ": 180,
                     "scaleX": 1, "scaleY": 1, "scaleZ": 1,
                 },
             })
@@ -433,7 +421,7 @@ def main() -> None:
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
         default="portrait", choices=["portrait", "square", "landscape"],
-        help="high-detail portrait/sideways 5x3, square 5x5, or sideways-landscape deck",
+        help="high-detail portrait 5x3, square 5x5, or landscape 5x6 deck",
     )
     args = parser.parse_args()
 
