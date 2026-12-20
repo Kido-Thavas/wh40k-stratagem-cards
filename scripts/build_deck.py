@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from PIL import Image, ImageOps
 
 from common import ROOT, slugify
+from card_titles import restore_title
 
 
 @dataclass(frozen=True)
@@ -315,6 +316,14 @@ def build_deck(
                     (layout.card_width, layout.card_height),
                     Image.Resampling.LANCZOS,
                 )
+            relative = card_path.relative_to(cards_dir).as_posix()
+            title = titles.get(relative)
+            _, card_kind, _ = card_parts(card_path, cards_dir)
+            if title and card_kind == "stratagems":
+                # Repair the final deck tile from the authoritative index, not
+                # only the intermediate source PNG. This protects against stale
+                # cached card images and PDF ellipsis surviving extraction.
+                restore_title(card, title.upper())
             x = (index % layout.columns) * layout.card_width
             y = (index // layout.columns) * layout.card_height
             sheet.paste(card, (x, y))
