@@ -2,8 +2,8 @@
 """Build TTS decks from rendered faction cards.
 
 High-detail sheets keep every texture within TTS's recommended 4096px limit.
-Portrait cards use 5x3 texture cells, landscape cards use 5x6 cells, and
-square decks use 5x5 cells. Each sheet reserves its final slot.
+Portrait cards use the established 10x7 grid, landscape cards use 5x6 cells,
+and square decks use 5x5 cells. Each sheet reserves its final slot.
 """
 from __future__ import annotations
 
@@ -430,7 +430,7 @@ def main() -> None:
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
         default="portrait", choices=["portrait", "square", "landscape"],
-        help="high-detail portrait 5x3, square 5x5, or landscape 5x6 deck",
+        help="portrait 10x7, square 5x5, or landscape 5x6 deck",
     )
     args = parser.parse_args()
 
