@@ -137,6 +137,42 @@ class DeckLayoutTests(unittest.TestCase):
             )
             self.assertEqual(files, [zulu, alpha])
 
+    def test_stratagem_sheet_restores_full_title_from_index_before_packing(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            cards_dir = root / "cards" / "test-faction"
+            card_path = cards_dir / "test-detachment" / "stratagems" / "01_inescapable_vengeance.png"
+            card_path.parent.mkdir(parents=True)
+            source = Image.new("RGB", (180, 252), (220, 220, 210))
+            draw = ImageDraw.Draw(source)
+            draw.rectangle((0, 0, 150, 27), fill=(5, 5, 5))
+            draw.text((8, 7), "INESCAPABLE VENGEAN...", fill=(255, 255, 255))
+            source.save(card_path)
+            relative = "test-detachment/stratagems/01_inescapable_vengeance.png"
+            (cards_dir / "index.json").write_text(
+                json.dumps([{"file": relative, "title": "INESCAPABLE VENGEANCE"}]),
+                encoding="utf-8",
+            )
+
+            back_path = root / "backs" / "test-faction.png"
+            back_path.parent.mkdir(parents=True)
+            Image.new("RGB", (180, 252), (28, 24, 13)).save(back_path)
+
+            output_dir = root / "decks" / "test-faction"
+            build_deck(
+                "test-faction", cards_dir, output_dir, back_path,
+                {"stratagems"}, "https://raw.example/decks/test-faction",
+                sheet_width=1800,
+            )
+
+            with Image.open(output_dir / "test-faction_01.png") as sheet:
+                title_bar = sheet.crop((0, 12, 150, 24))
+                restored_text_pixels = sum(
+                    1 for pixel in title_bar.getdata() if pixel == (220, 236, 210)
+                )
+                self.assertGreater(restored_text_pixels, 0)
+
+
     def test_build_deck_defaults_to_lossless_png_and_labels_detachments(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             root = Path(temp_dir)
