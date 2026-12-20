@@ -126,6 +126,42 @@ class DeckLayoutTests(unittest.TestCase):
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
 
 
+    def test_multiple_landscape_cards_use_shared_grid_and_landscape_deck_orientation(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            cards_dir = root / "cards" / "test-faction"
+            special_dir = cards_dir / "special-move-types"
+            special_dir.mkdir(parents=True)
+            for index in range(2):
+                Image.new("RGB", (252, 180), (80 + index * 40, 40, 40)).save(
+                    special_dir / f"{index + 1:02d}_move-{index + 1}.png"
+                )
+            back_path = root / "backs" / "test-faction.png"
+            back_path.parent.mkdir(parents=True)
+            Image.new("RGB", (180, 252), (28, 24, 13)).save(back_path)
+
+            output_dir = root / "decks" / "test-faction-special-moves"
+            json_path = build_deck(
+                "test-faction-special-moves", cards_dir, output_dir, back_path,
+                {"special-move-types"}, "https://raw.example/decks/test-faction",
+                sheet_width=700, shape="landscape",
+            )
+
+            with Image.open(output_dir / "test-faction-special-moves_01.png") as sheet:
+                self.assertEqual(sheet.size, (700, 600))
+            with Image.open(output_dir / "back.png") as back:
+                self.assertEqual(back.size, (140, 100))
+
+            saved = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
+            self.assertEqual(saved["Name"], "DeckCustom")
+            self.assertTrue(saved["SidewaysCard"])
+            self.assertEqual(saved["Transform"]["rotY"], 180)
+            self.assertEqual(len(saved["ContainedObjects"]), 2)
+            self.assertEqual(
+                (saved["CustomDeck"]["1"]["NumWidth"], saved["CustomDeck"]["1"]["NumHeight"]),
+                (5, 6),
+            )
+
     def test_collect_card_files_uses_explicit_detachment_order(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             cards_dir = Path(temp_dir) / "cards"
