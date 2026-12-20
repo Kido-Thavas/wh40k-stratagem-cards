@@ -40,10 +40,10 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     """Return exact TTS tile and sheet geometry for supported card shapes."""
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
-    # Fewer cards per sheet give each card roughly twice the pixel width
-    # while keeping both sheet dimensions at or below 4096px.
+    # Preserve the proven 10x7 portrait layout used by the Stratagem deck.
+    # Only the new landscape Special Move deck uses its own 5x6 grid.
     if shape == "portrait":
-        columns, rows, ratio = 5, 3, 252 / 180
+        columns, rows, ratio = 10, 7, 252 / 180
     elif shape == "square":
         columns, rows, ratio = 5, 5, 1.0
     elif shape == "landscape":
