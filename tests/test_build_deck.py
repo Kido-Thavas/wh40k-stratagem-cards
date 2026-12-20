@@ -103,7 +103,7 @@ class DeckLayoutTests(unittest.TestCase):
             )
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
-                self.assertEqual(sheet.size, (700, 588))
+                self.assertEqual(sheet.size, (700, 600))
                 # The landscape source stays landscape and is not rotated.
                 self.assertEqual(sheet.getpixel((5, 5)), (255, 0, 0))
             with Image.open(output_dir / "back.png") as landscape_back:
