@@ -97,6 +97,52 @@ jobs:
           FACTION: ${{ inputs.faction }}
         run: python scripts/rewrite_urls.py "${{ github.repository_owner }}" "${{ github.event.repository.name }}" "main"
 
+      - name: Validate generated deck geometry and saved objects
+        env:
+          FACTION: ${{ steps.validate.outputs.slug }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from PIL import Image
+
+          faction = os.environ["FACTION"]
+          special_dir = Path("decks") / faction / "special-moves"
+          special_json = special_dir / f"{faction}-special-moves.tts.json"
+          if special_json.is_file():
+              saved = json.loads(special_json.read_text(encoding="utf-8"))
+              states = saved.get("ObjectStates", [])
+              if len(states) != 1 or states[0].get("Name") != "CardCustom":
+                  raise SystemExit("Special Move must export as one standalone CardCustom")
+              card = states[0]
+              if card.get("SidewaysCard") is not True:
+                  raise SystemExit("Special Move must enable SidewaysCard for alternate-view zoom")
+              if card.get("Transform", {}).get("rotY") != 180:
+                  raise SystemExit("Special Move must spawn face-up with rotY=180")
+              custom = card.get("CustomDeck", {}).get("1", {})
+              if (custom.get("NumWidth"), custom.get("NumHeight")) != (5, 6):
+                  raise SystemExit("Special Move atlas must use a 5x6 landscape grid")
+              with Image.open(special_dir / f"{faction}-special-moves_01.png") as image:
+                  if image.size != (4095, 3510):
+                      raise SystemExit(f"Special Move sheet must be 4095x3510, got {image.size}")
+              with Image.open(special_dir / "back.png") as image:
+                  if image.size != (819, 585):
+                      raise SystemExit(f"Special Move back must be 819x585, got {image.size}")
+              print("Special Move geometry and spawn JSON validated")
+
+          stratagem_dir = Path("decks") / faction / "stratagems"
+          stratagem_json = stratagem_dir / f"{faction}.tts.json"
+          if stratagem_json.is_file():
+              with Image.open(stratagem_dir / f"{faction}_01.png") as image:
+                  if image.size != (4090, 4011):
+                      raise SystemExit(f"Stratagem sheet must retain 10x7 geometry, got {image.size}")
+              custom = json.loads(stratagem_json.read_text(encoding="utf-8"))["ObjectStates"][0]["CustomDeck"]["1"]
+              if (custom.get("NumWidth"), custom.get("NumHeight")) != (10, 7):
+                  raise SystemExit("Stratagem atlas must retain its 10x7 grid")
+              print("Stratagem grid validated")
+          PY
+
       - name: Print status
         run: python scripts/status.py
 
@@ -116,6 +162,14 @@ jobs:
             printf '%s\n' "${paths[@]}"
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.faction }}-${{ github.run_id }}
+          path: ${{ steps.deck_paths.outputs.paths }}
+          if-no-files-found: warn
+          retention-days: 30
 
       - name: Propose publishing generated TTS decks
         id: publish
@@ -150,10 +204,3 @@ jobs:
             echo "$PULL_REQUEST_URL"
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Upload build artifacts
-        uses: actions/upload-artifact@v7
-        with:
-          name: ${{ inputs.faction }}-${{ github.run_id }}
-          path: ${{ steps.deck_paths.outputs.paths }}
-          if-no-files-found: warn
-          retention-days: 30
