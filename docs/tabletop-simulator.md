@@ -6,7 +6,7 @@ A faction build can produce up to three separate decks:
 |---|---|---|
 | decks/<faction>/stratagems/ | Portrait | Stratagems |
 | decks/<faction>/rules/ | Portrait | Army rules, detachment rules, enhancements |
-| decks/<faction>/special-moves/ | Square | Special Move Types (only for factions with these rules) |
+| decks/<faction>/special-moves/ | Landscape | Special Move Types (only for factions with these rules) |
 
 Each deck folder contains its card sheet(s), a matching back.png, and a saved-object JSON file. PNG is the default lossless format; JPG remains an optional smaller-file setting.
 
@@ -17,7 +17,7 @@ Each deck folder contains its card sheet(s), a matching back.png, and a saved-ob
 3. When the workflow completes, download its artifact if you want a local copy.
 4. Open the Deck publication pull request linked in the workflow run summary and merge it.
 
-The publication pull request places the generated TTS sheets, matching backs and saved-object JSON beneath one faction folder, such as `decks/adeptus-custodes/stratagems/`, `rules/` and `special-moves/`, on the main branch. Merge it before importing the saved-object JSON: its FaceURL and BackURL point to the public raw files on main. The workflow artifact is a backup/download, not a replacement for publishing those URLs.
+The publication pull request places the generated TTS sheets, matching backs and saved-object JSON under decks/ on the main branch. Merge it before importing the saved-object JSON: its FaceURL and BackURL point to the public raw files on main. The workflow artifact is a backup/download, not a replacement for publishing those URLs.
 
 ## Load the saved object
 
@@ -34,28 +34,29 @@ The saved-object JSON is generated in TTS format. The saved-object load path has
 Choose Objects → Components → Cards → Custom Deck.
 
 For the ordinary portrait decks:
-- Face: the raw URL of the faction sheet in `decks/<faction>/stratagems/`, for example adeptus-custodes_01.png.
-- Back: the raw URL of `decks/<faction>/stratagems/back.png`.
+- Face: the raw URL of the faction sheet inside `decks/<faction>/stratagems/` or `decks/<faction>/rules/`, for example adeptus-custodes_01.png.
+- Back: the raw URL of back.png.
 - Width: 10; Height: 7.
 - Set the card count to the number of cards on that sheet, using the saved-object JSON CustomDeck and ContainedObjects entries.
 - Enable Back is hidden.
 
 For a Special Move Types deck:
-- Face: the raw URL of the faction special-moves sheet in `decks/<faction>/special-moves/`, for example adeptus-custodes-special-moves_01.png.
-- Back: the raw URL of `decks/<faction>/special-moves/back.png`.
+- Face: the raw URL of the faction special-moves sheet inside `decks/<faction>/special-moves/`, for example adeptus-custodes-special-moves_01.png.
+- Back: the raw URL of the landscape deck's back.png.
 - Width: 7; Height: 7.
 - Set the card count to the number of special-move cards on the sheet.
 - Enable Back is hidden.
 
-Tabletop Simulator supports square as well as rectangular custom decks. The special-move cards use square faces so the rule layout can follow the supplied near-square reference without shrinking the text into a portrait card. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
+Tabletop Simulator supports rectangular custom decks. Special Move Types use landscape faces (5×6 high-detail tiles, 29 cards per sheet); the back is padded to landscape without stretching. See the official Custom Deck guide: https://kb.tabletopsimulator.com/custom-content/custom-deck/.
 
 ## Sheet resolution
 
-Sheets default to a 4096 px maximum dimension:
-- Portrait sheets use a 10×7 grid; each card is about 409×573 px.
-- Square special-move sheets use a 7×7 grid; each card is about 585×585 px and the complete sheet is 4095×4095 px.
+Sheets stay within TTS's recommended 4096 px maximum dimension, but use fewer cards per sheet to improve clarity:
+- Portrait sheets use a 5×3 grid (14 cards plus the reserved slot); each card is about 819×1147 px and the sheet is 4095×3441 px.
+- Landscape Special Move sheets use a 5×6 grid (29 cards plus the reserved slot); each card is about 819×585 px and the sheet is 4095×3510 px.
+- Square sheets use a 5×5 grid (24 cards plus the reserved slot); each card is about 819×819 px.
 
-The full-resolution card PNGs remain in cards/ (git-ignored). TTS uses the downscaled sheets inside decks/. PNG sheets avoid JPEG compression artifacts. The sheet grid still determines the per-card pixel area (about 409×573 px for portrait cards and 585×585 px for square cards).
+The full-resolution card PNGs remain in cards/ (git-ignored). PNG sheets avoid JPEG compression artifacts. Smaller sheets mean fewer cards per sheet and more sheet images in TTS, but give each card roughly twice the pixel width compared with the previous layout.
 
 ## Detachment sorting
 

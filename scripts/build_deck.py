@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build TTS decks from rendered faction cards.
 
-Portrait decks use a 10x7 sheet (69 cards; the last slot is reserved).
-Square decks use a 7x7 sheet (48 cards; the last slot is reserved), producing
-a 4095x4095 sheet at the default 4096px width.
+High-detail sheets keep every texture within TTS's recommended 4096px limit.
+Portrait cards use the established 10x7 grid, multi-card landscape decks use
+5x6 cells, single-card landscape decks use 1x1, and square decks use 5x5.
 """
 from __future__ import annotations
 
@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from PIL import Image, ImageOps
 
 from common import ROOT, slugify
+from card_titles import restore_title
 
 
 @dataclass(frozen=True)
@@ -36,14 +37,30 @@ class DeckLayout:
         return self.rows * self.card_height
 
 
-def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
-    """Return exact TTS tile and sheet geometry for portrait or square cards."""
+def deck_layout(
+    shape: str,
+    sheet_width: int,
+    *,
+    card_count: int | None = None,
+) -> DeckLayout:
+    """Return exact TTS tile and sheet geometry for supported card shapes."""
     if sheet_width < 700:
         raise ValueError("sheet width must be at least 700 pixels")
+    # Preserve the proven 10x7 portrait layout used by the Stratagem deck.
+    # Landscape Special Moves use a full-size 1x1 sheet for one card, or 5x6
+    # for multi-card factions.
     if shape == "portrait":
         columns, rows, ratio = 10, 7, 252 / 180
     elif shape == "square":
-        columns, rows, ratio = 7, 7, 1.0
+        columns, rows, ratio = 5, 5, 1.0
+    elif shape == "landscape":
+        # A one-card deck needs no atlas: use the whole texture for the card.
+        # This avoids a single Special Move occupying one tiny cell in a mostly
+        # black sheet. Multi-card factions retain the shared 5x6 atlas.
+        if card_count == 1:
+            columns, rows, ratio = 1, 1, 180 / 252
+        else:
+            columns, rows, ratio = 5, 6, 180 / 252
     else:
         raise ValueError(f"unknown card shape: {shape}")
 
@@ -52,7 +69,7 @@ def deck_layout(shape: str, sheet_width: int) -> DeckLayout:
     return DeckLayout(
         columns=columns,
         rows=rows,
-        per_sheet=columns * rows - 1,
+        per_sheet=(columns * rows if shape == "landscape" and card_count == 1 else columns * rows - 1),
         card_width=card_width,
         card_height=card_height,
     )
@@ -218,9 +235,9 @@ def save_card_back(
 ) -> None:
     """Create a correctly shaped derivative of the approved faction back.
 
-    The original backs/<faction>.png is never modified. Square move decks
-    contain the complete portrait artwork centered on a sampled background,
-    avoiding distortion or cropping of the emblem, frame, or faction name.
+    The original backs/<faction>.png is never modified. Square backs are padded
+    without distortion. Landscape backs are first composed at landscape ratio,
+    and rotated once to match the horizontal card orientation.
     """
     if not source_path.is_file():
         raise FileNotFoundError(f"faction back not found: {source_path}")
@@ -228,7 +245,13 @@ def save_card_back(
     with Image.open(source_path) as source:
         back = source.convert("RGB")
         target = (layout.card_width, layout.card_height)
-        if shape == "square":
+        if shape == "landscape":
+            # Faction backs are portrait source art; rotate to landscape before
+            # resizing so the back has the same aspect ratio as the card face.
+            result = back.transpose(Image.Transpose.ROTATE_90).resize(
+                target, Image.Resampling.LANCZOS,
+            )
+        elif shape == "square":
             sample_points = [
                 (0, 0), (back.width - 1, 0),
                 (0, back.height - 1), (back.width - 1, back.height - 1),
@@ -269,7 +292,6 @@ def build_deck(
     """Build all image sheets, the correctly shaped back, and saved-object JSON."""
     if image_format not in {"jpg", "png"}:
         raise ValueError("image format must be jpg or png")
-    layout = deck_layout(shape, sheet_width)
     detachment_names, canonical_order = load_detachment_catalog(slug)
     files = collect_card_files(
         cards_dir,
@@ -284,6 +306,7 @@ def build_deck(
             "generate the cards first or check the faction slug and card folders"
         )
 
+    layout = deck_layout(shape, sheet_width, card_count=len(files))
     titles = load_card_titles(cards_dir)
     card_detachments = load_card_detachment_names(cards_dir, detachment_names)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -303,14 +326,21 @@ def build_deck(
                     (layout.card_width, layout.card_height),
                     Image.Resampling.LANCZOS,
                 )
+            relative = card_path.relative_to(cards_dir).as_posix()
+            title = titles.get(relative)
+            _, card_kind, _ = card_parts(card_path, cards_dir)
+            if title and card_kind == "stratagems":
+                # Repair the final deck tile from the authoritative index, not
+                # only the intermediate source PNG. This protects against stale
+                # cached card images and PDF ellipsis surviving extraction.
+                restore_title(card, title.upper())
             x = (index % layout.columns) * layout.card_width
             y = (index // layout.columns) * layout.card_height
             sheet.paste(card, (x, y))
 
             card_id = sheet_number * 100 + index
             deck_ids.append(card_id)
-            relative = card_path.relative_to(cards_dir).as_posix()
-            nickname = titles.get(relative, card_path.stem)
+            nickname = title or card_path.stem
             detachment_name = card_detachments.get(relative)
             if not detachment_name:
                 detachment_slug, _, _ = card_parts(card_path, cards_dir)
@@ -325,6 +355,7 @@ def build_deck(
                 "Name": "CardCustom",
                 "Nickname": nickname,
                 "CardID": card_id,
+                "SidewaysCard": shape == "landscape",
                 "Transform": {
                     "posX": 0, "posY": 0, "posZ": 0,
                     "rotX": 0, "rotY": 180, "rotZ": 180,
@@ -365,20 +396,28 @@ def build_deck(
         deck_kind = "stratagems"
         faction_name = slug
 
-    saved_object = {
-        "ObjectStates": [{
-            "Name": "DeckCustom",
-            "Nickname": f"{faction_name} {deck_kind}",
-            "Transform": {
-                "posX": 0, "posY": 1, "posZ": 0,
-                "rotX": 0, "rotY": 180, "rotZ": 180,
-                "scaleX": 1, "scaleY": 1, "scaleZ": 1,
-            },
-            "DeckIDs": deck_ids,
-            "CustomDeck": custom_decks,
-            "ContainedObjects": contained_objects,
-        }]
-    }
+    if len(contained_objects) == 1:
+        # TTS expects a standalone CardCustom object when there is only one card.
+        # A DeckCustom containing one card does not reliably spawn from Saved Objects.
+        single_card = dict(contained_objects[0])
+        single_card["CustomDeck"] = custom_decks
+        saved_object = {"ObjectStates": [single_card]}
+    else:
+        saved_object = {
+            "ObjectStates": [{
+                "Name": "DeckCustom",
+                "Nickname": f"{faction_name} {deck_kind}",
+                "SidewaysCard": shape == "landscape",
+                "Transform": {
+                    "posX": 0, "posY": 1, "posZ": 0,
+                    "rotX": 0, "rotY": 180, "rotZ": 180,
+                    "scaleX": 1, "scaleY": 1, "scaleZ": 1,
+                },
+                "DeckIDs": deck_ids,
+                "CustomDeck": custom_decks,
+                "ContainedObjects": contained_objects,
+            }]
+        }
     json_path = output_dir / f"{slug}.tts.json"
     with json_path.open("w", encoding="utf-8") as handle:
         json.dump(saved_object, handle, indent=1, ensure_ascii=False)
@@ -399,8 +438,8 @@ def main() -> None:
     parser.add_argument("--detachment", default=None)
     parser.add_argument(
         "--shape", "--card-shape", dest="shape",
-        default="portrait", choices=["portrait", "square"],
-        help="portrait 10x7 deck or square 7x7 deck",
+        default="portrait", choices=["portrait", "square", "landscape"],
+        help="portrait 10x7, square 5x5, or adaptive landscape 1x1/5x6 deck",
     )
     args = parser.parse_args()
 

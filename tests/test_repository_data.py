@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.common import ROOT, load_factions
+from scripts.common import ROOT, load_factions, slugify
 
 
 class RepositoryDataTests(unittest.TestCase):
@@ -34,6 +34,9 @@ class RepositoryDataTests(unittest.TestCase):
         factions = load_factions()
         self.assertEqual(factions[0]["slug"], "core")
         self.assertTrue(all(faction["slug"] for faction in factions))
+
+    def test_slugify_normalizes_curly_apostrophes(self):
+        self.assertEqual(slugify("Emperor’s Children"), "emperors-children")
 
 
 if __name__ == "__main__":
