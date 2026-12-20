@@ -41,11 +41,11 @@ class DeckLayoutTests(unittest.TestCase):
         self.assertEqual((layout.card_width, layout.card_height), (819, 819))
         self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 4095))
 
-    def test_landscape_art_uses_portrait_texture_cells_for_sideways_tts_cards(self):
+    def test_landscape_cards_use_landscape_texture_cells_for_sideways_tts_cards(self):
         layout = deck_layout("landscape", 4096)
-        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 3, 14))
-        self.assertEqual((layout.card_width, layout.card_height), (819, 1147))
-        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3441))
+        self.assertEqual((layout.columns, layout.rows, layout.per_sheet), (5, 6, 29))
+        self.assertEqual((layout.card_width, layout.card_height), (819, 585))
+        self.assertEqual((layout.sheet_width, layout.sheet_height), (4095, 3510))
 
     def test_special_move_root_folder_is_selected_separately(self):
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -104,19 +104,19 @@ class DeckLayoutTests(unittest.TestCase):
 
             with Image.open(output_dir / "adeptus-custodes-special-moves_01.png") as sheet:
                 self.assertEqual(sheet.size, (700, 588))
-                # The landscape source is rotated into a portrait texture cell.
-                self.assertEqual(sheet.getpixel((5, 180)), (255, 0, 0))
+                # The landscape source stays landscape and is not rotated.
+                self.assertEqual(sheet.getpixel((5, 5)), (255, 0, 0))
             with Image.open(output_dir / "back.png") as landscape_back:
-                self.assertEqual(landscape_back.size, (140, 196))
+                self.assertEqual(landscape_back.size, (140, 100))
 
             saved_object = json.loads(json_path.read_text(encoding="utf-8"))["ObjectStates"][0]
             self.assertEqual(saved_object["Name"], "CardCustom")
             self.assertEqual(saved_object["Nickname"], "Shock Disembark Move (Special Move Type)")
             self.assertEqual(saved_object["CardID"], 100)
             self.assertTrue(saved_object["SidewaysCard"])
-            self.assertEqual(saved_object["Transform"]["rotY"], 90)
+            self.assertEqual(saved_object["Transform"]["rotY"], 180)
             custom = saved_object["CustomDeck"]["1"]
-            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 3))
+            self.assertEqual((custom["NumWidth"], custom["NumHeight"]), (5, 6))
             self.assertEqual(custom["FaceURL"], "https://raw.example/decks/adeptus-custodes-special-moves/adeptus-custodes-special-moves_01.png")
 
 
