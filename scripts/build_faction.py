@@ -117,7 +117,7 @@ def main(argv: list[str] | None = None) -> None:
             "--cards", f"../cards/{args.slug}",
             "--kinds", "special-move-types",
             "--back", args.slug,
-            "--shape", "square",
+            "--shape", "landscape",
             "--base-url", f"{base_url}/{args.slug}/special-moves",
             "--format", args.format,
         )

@@ -7,7 +7,7 @@ OUT_W, OUT_H = 2926, 4096          # "4K tall" card, exact 2.5:3.5 ratio
 GROUP_COLORS = {"Core": (12, 62, 122), "Imperium": (150, 105, 10),
                 "Chaos": (158, 10, 14), "Xenos": (6, 118, 100)}
 def slugify(s):
-    return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "")).strip("-")
+    return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "").replace("’", "")).strip("-")
 def load_factions():
     with (ROOT / "data" / "factions.json").open() as handle:
         d = json.load(handle)

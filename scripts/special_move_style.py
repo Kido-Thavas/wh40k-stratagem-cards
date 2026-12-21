@@ -1,11 +1,14 @@
-"""Measured square-card renderer for Wahapedia Special Move Types."""
+"""Measured landscape-card renderer for Wahapedia Special Move Types."""
 from __future__ import annotations
 
+import math
+import random
 import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 
@@ -21,16 +24,11 @@ BOLD = (
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
     "C:/Windows/Fonts/arialbd.ttf",
 )
-HEADER = (
-    "/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/RobotoCondensed-Bold.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
-    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-    "C:/Windows/Fonts/arialbd.ttf",
-)
 TITLE = (
     "/usr/share/fonts/truetype/noto/NotoSansDisplay-ExtraCondensedBlack.ttf",
     "/usr/share/fonts/truetype/paratype/PTN77F.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
+    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
     "C:/Windows/Fonts/arialbd.ttf",
 )
 
@@ -38,14 +36,11 @@ PAGE = (41, 41, 41)
 PANEL = (40, 40, 40)
 PANEL_TEXT = (225, 225, 225)
 LABEL_TEXT = (244, 244, 240)
-BANNER = (76, 94, 93)
 TITLE_STRIP = (218, 218, 218)
 DISTANCE = (100, 122, 131)
 DIVIDER = (211, 213, 211)
 ACCENT = (126, 132, 240)
-RAIL_BASE = (67, 43, 46)
-RAIL_DARK = (47, 34, 38)
-RAIL_LINE = (110, 68, 72)
+RAIL_BASE = (86, 27, 33)
 
 
 @dataclass(frozen=True)
@@ -54,6 +49,16 @@ class SectionLayout:
     line_height: int
     row_heights: tuple[int, ...]
     required_heights: tuple[int, ...]
+
+
+@dataclass(frozen=True)
+class IntroLayout:
+    font_size: int
+    line_height: int
+    block_heights: tuple[int, ...]
+    padding: int
+    block_gap: int
+    required_height: int
 
 
 def _font(candidates: tuple[str, ...], size: int) -> ImageFont.FreeTypeFont:
@@ -179,11 +184,11 @@ def calculate_section_layout(
     weights = [_section_weight(label, content) for label, content in sections]
     total_weight = sum(weights)
     for scale in (1.0, 0.96, 0.92, 0.88, 0.84, 0.80, 0.76, 0.72):
-        font_size = max(16, round(card_height * 0.0258 * scale))
+        font_size = max(16, round(card_height * 0.043 * scale))
         regular = _font(REGULAR, font_size)
         bold = _font(BOLD, font_size)
         label_font = _font(BOLD, round(font_size * 1.08))
-        line_height = round(card_height * 0.043 * scale)
+        line_height = round(card_height * 0.055 * scale)
         top_pad = round(card_height * 0.012)
         bottom_pad = round(card_height * 0.012)
         heading_gap = round(card_height * 0.010)
@@ -233,36 +238,142 @@ def calculate_section_layout(
             )
 
     raise ValueError(
-        "Special Move Types text is too long to fit legibly on one square card; "
+        "Special Move Types text is too long to fit legibly on one landscape card; "
         "split this move into two cards instead of allowing text to overlap."
     )
 
 
-def _draw_rail(image: Image.Image, box: tuple[int, int, int, int]) -> None:
+def calculate_intro_layout(
+    intro: Iterable[str],
+    available_height: int,
+    text_width: int,
+    card_height: int,
+    draw: ImageDraw.ImageDraw,
+) -> IntroLayout | None:
+    """Measure shared introductory text without overlap with the rule sections."""
+    blocks = tuple(block for block in intro if block.strip())
+    if not blocks:
+        return None
+
+    for scale in (1.0, 0.94, 0.88, 0.82, 0.76, 0.70):
+        font_size = max(15, round(card_height * 0.030 * scale))
+        line_height = max(font_size + 2, round(card_height * 0.038 * scale))
+        padding = max(5, round(card_height * 0.012 * scale))
+        block_gap = max(3, round(card_height * 0.006 * scale))
+        regular = _font(REGULAR, font_size)
+        bold = _font(BOLD, font_size)
+        block_heights = tuple(
+            max(1, len(_wrap(block, regular, bold, text_width, draw))) * line_height
+            for block in blocks
+        )
+        required_height = padding * 2 + sum(block_heights) + block_gap * max(0, len(blocks) - 1)
+        if required_height <= available_height:
+            return IntroLayout(
+                font_size=font_size,
+                line_height=line_height,
+                block_heights=block_heights,
+                padding=padding,
+                block_gap=block_gap,
+                required_height=required_height,
+            )
+
+    raise ValueError(
+        "Special Move Types introduction is too long for the landscape card; "
+        "shorten or split the introduction rather than dropping its text."
+    )
+
+
+def _stable_seed(value: str) -> int:
+    seed = 2166136261
+    for char in value:
+        seed = ((seed ^ ord(char)) * 16777619) & 0xFFFFFFFF
+    return seed
+
+
+def _draw_rail(
+    image: Image.Image,
+    box: tuple[int, int, int, int],
+    seed_text: str = "",
+) -> None:
     x0, y0, x1, y1 = box
     width, height = x1 - x0, y1 - y0
-    rail = Image.new("RGB", (width, height), RAIL_BASE)
-    pattern = ImageDraw.Draw(rail)
-    step = max(16, round(width * 0.30))
-    for offset in range(-height, width + height, step):
-        pattern.line(
-            (offset, 0, offset - height, height),
-            fill=RAIL_DARK, width=max(2, round(width * 0.018)),
+    seed = _stable_seed(seed_text)
+    rng = np.random.default_rng(seed)
+    variation = np.zeros((height, width), dtype=np.float32)
+    for cell_size, strength in (
+        (width * 0.70, 17.0),
+        (width * 0.24, 11.0),
+        (width * 0.075, 6.0),
+    ):
+        cell_size = max(2, round(cell_size))
+        shape = (
+            max(2, math.ceil(height / cell_size) + 1),
+            max(2, math.ceil(width / cell_size) + 1),
         )
-        pattern.line(
-            (offset, 0, offset + height, height),
-            fill=RAIL_LINE, width=max(1, round(width * 0.012)),
+        field = rng.normal(128, 34, size=shape).clip(0, 255).astype(np.uint8)
+        layer = Image.fromarray(field).resize(
+            (width, height), Image.Resampling.BICUBIC,
         )
-    for row in range(-step, height + step, step * 2):
-        for col in range(-step, width + step, step * 2):
-            pattern.line(
-                (col, row, col + step, row + step),
-                fill=(83, 53, 58), width=max(1, round(width * 0.01)),
-            )
-            pattern.line(
-                (col + step, row + step, col, row + step * 2),
-                fill=(83, 53, 58), width=max(1, round(width * 0.01)),
-            )
+        variation += (np.asarray(layer, dtype=np.float32) - 128) / 34 * strength
+    variation += rng.normal(0, 3.0, size=(height, width))
+    x_gradient = np.linspace(-1, 1, width, dtype=np.float32)[None, :]
+    y_gradient = np.linspace(0, 2 * math.pi, height, dtype=np.float32)[:, None]
+    variation += -4.0 * np.abs(x_gradient) + 2.5 * np.cos(y_gradient)
+    base = np.asarray(RAIL_BASE, dtype=np.float32)
+    color_shift = variation[:, :, None] * np.array((2.3, 1.25, 1.3))
+    pixels = np.clip(base + color_shift, 0, 255).astype(np.uint8)
+    rail = Image.fromarray(pixels)
+
+    motif = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    pattern = ImageDraw.Draw(motif)
+    motif_rng = random.Random(seed ^ 0x5EED)
+    line_width = max(1, round(width * 0.004))
+    grid_step = max(5, round(width * 0.055))
+
+    def warped_line(points, color, stroke):
+        pattern.line(points, fill=color, width=stroke, joint="curve")
+
+    for x in range(-grid_step, width + grid_step, grid_step):
+        points = []
+        for y in range(-grid_step, height + grid_step, grid_step):
+            points.append((
+                x + motif_rng.randint(-grid_step // 3, grid_step // 3),
+                y,
+            ))
+        alpha = motif_rng.randint(58, 112)
+        color = motif_rng.choice(((190, 75, 78, alpha), (37, 18, 22, alpha)))
+        warped_line(points, color, motif_rng.choice((line_width, line_width * 2)))
+
+    for y in range(-grid_step, height + grid_step, grid_step):
+        points = []
+        for x in range(-grid_step, width + grid_step, grid_step):
+            points.append((
+                x,
+                y + motif_rng.randint(-grid_step // 3, grid_step // 3),
+            ))
+        alpha = motif_rng.randint(48, 100)
+        color = motif_rng.choice(((176, 67, 73, alpha), (35, 17, 21, alpha)))
+        warped_line(points, color, motif_rng.choice((line_width, line_width * 2)))
+
+    for _ in range(round(width * 0.16)):
+        start = (
+            motif_rng.randint(-width // 2, width),
+            motif_rng.randint(-height // 4, height),
+        )
+        end = (
+            start[0] + motif_rng.randint(-width // 2, width // 2),
+            start[1] + motif_rng.randint(-height // 7, height // 7),
+        )
+        bend = motif_rng.randint(-grid_step, grid_step)
+        points = []
+        for step in range(9):
+            t = step / 8
+            x = start[0] + (end[0] - start[0]) * t
+            y = start[1] + (end[1] - start[1]) * t + math.sin(t * math.pi) * bend
+            points.append((round(x), round(y)))
+        color = motif_rng.choice(((220, 92, 96, 95), (28, 12, 16, 110)))
+        warped_line(points, color, motif_rng.choice((line_width, line_width * 2, line_width * 3)))
+    rail = Image.alpha_composite(rail.convert("RGBA"), motif).convert("RGB")
     image.paste(rail, (x0, y0))
 
     draw = ImageDraw.Draw(image)
@@ -294,155 +405,100 @@ def _draw_header(image: Image.Image, move_title: str, number: str) -> None:
     width, height = image.size
     draw = ImageDraw.Draw(image)
     header = [
-        (round(width * 0.007), round(height * 0.018)),
-        (round(width * 0.982), round(height * 0.018)),
-        (round(width * 0.995), round(height * 0.035)),
-        (round(width * 0.995), round(height * 0.094)),
-        (round(width * 0.007), round(height * 0.094)),
+        (round(width * 0.008), round(height * 0.018)),
+        (round(width * 0.972), round(height * 0.018)),
+        (round(width * 0.992), round(height * 0.045)),
+        (round(width * 0.992), round(height * 0.118)),
+        (round(width * 0.008), round(height * 0.118)),
     ]
-    draw.polygon(header, fill=BANNER)
-
-    header_font = _font(HEADER, round(height * 0.037))
-    layer = Image.new(
-        "RGBA", (round(width * 0.58), round(height * 0.055)),
-        (0, 0, 0, 0),
-    )
-    ImageDraw.Draw(layer).text(
-        (0, 0), "SPECIAL MOVE TYPES",
-        font=header_font, fill=(239, 241, 235, 255),
-    )
-    bounds = layer.getbbox()
-    glyph = layer.crop(bounds)
-    glyph = glyph.resize(
-        (round(glyph.width * 0.89), glyph.height),
-        Image.Resampling.LANCZOS,
-    )
-    image.paste(
-        glyph, (round(width * 0.018), round(height * 0.030) + bounds[1]), glyph,
-    )
-
-    draw = ImageDraw.Draw(image)
-    left_x = round(width * 0.008)
-    panel_right = round(width * 0.824)
+    draw.polygon(header, fill=TITLE_STRIP)
     margin = round(width * 0.020)
-    title_top = round(height * 0.258)
-    title_bottom = round(height * 0.347)
-    title_strip = [
-        (left_x, title_top),
-        (round(width * 0.981), title_top),
-        (round(width * 0.995), round(height * 0.285)),
-        (round(width * 0.995), title_bottom),
-        (left_x, title_bottom),
-    ]
-    draw.polygon(title_strip, fill=TITLE_STRIP)
-
-    title_size = round(height * 0.043)
+    title_size = round(height * 0.058)
     title_font = _font(TITLE, title_size)
-    title = move_title.upper()
-    title_limit = panel_right - margin * 2
+    title = move_title.upper().strip()
+    title_limit = width * 0.96 - margin * 2
+    number_font = _font(REGULAR, round(height * 0.038))
+    number_width = draw.textlength(number, font=number_font) if number else 0
     while (
-        draw.textlength(title, font=title_font) > title_limit * 0.83
-        and title_size > round(height * 0.026)
+        draw.textlength(title, font=title_font) + number_width > title_limit * 0.9
+        and title_size > round(height * 0.038)
     ):
         title_size -= 1
         title_font = _font(TITLE, title_size)
 
-    title_layer = Image.new(
-        "RGBA", (max(2, round(title_limit * 1.5)), round(height * 0.07)),
-        (0, 0, 0, 0),
-    )
-    ImageDraw.Draw(title_layer).text(
-        (0, 0), title, font=title_font, fill=(10, 10, 10, 255),
-    )
-    title_bounds = title_layer.getbbox()
-    title_glyph = title_layer.crop(title_bounds)
-    title_width = round(title_glyph.width * 0.82)
-    title_glyph = title_glyph.resize(
-        (title_width, title_glyph.height), Image.Resampling.LANCZOS,
-    )
-    image.paste(
-        title_glyph,
-        (margin, round(height * 0.276) + title_bounds[1]),
-        title_glyph,
-    )
-
+    title_y = round(height * 0.047)
+    draw.text((margin, title_y), title, font=title_font, fill=(10, 10, 10))
     if number:
-        draw = ImageDraw.Draw(image)
-        number_font = _font(REGULAR, round(height * 0.025))
-        number_x = margin + title_width + round(width * 0.012)
-        if number_x + draw.textlength(number, font=number_font) <= panel_right - margin:
-            draw.text(
-                (number_x, round(height * 0.282)),
-                number, font=number_font, fill=(20, 20, 20),
-            )
+        number_x = margin + draw.textlength(title, font=title_font) + round(width * 0.012)
+        if number_x + number_width <= width * 0.96:
+            draw.text((number_x, title_y + round(height * 0.014)), number, font=number_font, fill=(20, 20, 20))
 
 
 def render_special_move_card(move, output: str | Path, *, height: int = 4096) -> Path:
-    """Render a TTS-ready square card that follows the supplied reference."""
+    """Render a landscape Special Move card in the supplied reference style."""
     if height < 1024:
-        raise ValueError("square special-move cards require at least 1024 pixels")
+        raise ValueError("landscape special-move cards require at least 1024 pixels high")
 
-    width = height
+    width = round(height * 252 / 180)
     image = Image.new("RGB", (width, height), PAGE)
     _draw_header(image, move.title, move.number)
     draw = ImageDraw.Draw(image)
-
-    # The introduction uses the full card width, as in the supplied reference.
-    margin = round(width * 0.020)
-    intro_top = round(height * 0.128)
-    title_top = round(height * 0.258)
-    intro_layout = None
-    for scale in (1.0, 0.95, 0.90, 0.85, 0.80):
-        size = max(18, round(height * 0.0225 * scale))
-        line_height = round(height * 0.041 * scale)
-        regular, bold = _font(REGULAR, size), _font(BOLD, size)
-        y = intro_top
-        for block in move.intro:
-            lines = _wrap(block, regular, bold, width - margin * 2, draw)
-            y += max(1, len(lines)) * line_height
-        if y <= title_top - round(height * 0.018):
-            intro_layout = (regular, bold, line_height, size)
-            break
-    if intro_layout is None:
-        raise ValueError("Special Move Types introduction does not fit above the title strip")
-
-    intro_regular, intro_bold, intro_line_height, _ = intro_layout
-    intro_y = intro_top
-    for block in move.intro:
-        intro_y = _draw_inline(
-            draw, block, margin, intro_y, width - margin * 2,
-            intro_regular, intro_bold, (223, 223, 223), intro_line_height,
-            bullet=block.startswith("• "),
-        )
 
     left_x = round(width * 0.008)
     left_right = round(width * 0.824)
     rail_left = round(width * 0.835)
     rail_right = round(width * 0.992)
-    body_top = round(height * 0.347)
+    body_top = round(height * 0.128)
     body_bottom = round(height * 0.992)
     body_height = body_bottom - body_top
     body_margin = round(width * 0.020)
     text_width = left_right - left_x - body_margin * 2 - round(width * 0.014)
 
     draw.rectangle((left_x, body_top, left_right, body_bottom), fill=PANEL)
-    _draw_rail(image, (rail_left, body_top, rail_right, body_bottom))
+    _draw_rail(
+        image, (rail_left, body_top, rail_right, body_bottom),
+        f"{move.title}:{move.number}",
+    )
     draw = ImageDraw.Draw(image)
     draw.rectangle(
         (left_right, body_top, rail_left - 1, body_bottom),
         fill=DIVIDER,
     )
 
+    intro_blocks = tuple(block for block in move.intro if block.strip())
+    intro_layout = calculate_intro_layout(
+        intro_blocks, round(body_height * 0.28), text_width, height, draw,
+    )
+    sections_top = body_top
+    if intro_layout is not None:
+        intro_regular = _font(REGULAR, intro_layout.font_size)
+        intro_bold = _font(BOLD, intro_layout.font_size)
+        intro_y = body_top + intro_layout.padding
+        for block, block_height in zip(intro_blocks, intro_layout.block_heights):
+            _draw_inline(
+                draw, block, left_x + body_margin, intro_y, text_width,
+                intro_regular, intro_bold, PANEL_TEXT, intro_layout.line_height,
+                bullet=block.startswith("• "),
+            )
+            intro_y += block_height + intro_layout.block_gap
+        sections_top = body_top + intro_layout.required_height + round(height * 0.006)
+        separator_y = sections_top - round(height * 0.003)
+        draw.line(
+            (left_x + body_margin, separator_y, left_right - body_margin, separator_y),
+            fill=DIVIDER, width=max(1, round(height * 0.001)),
+        )
+
+    section_height = body_bottom - sections_top
     plan = calculate_section_layout(
-        move.sections, body_height, text_width, height, draw,
+        move.sections, section_height, text_width, height, draw,
     )
     regular = _font(REGULAR, plan.font_size)
     bold = _font(BOLD, plan.font_size)
     label_font = _font(BOLD, round(plan.font_size * 1.08))
-    top_pad = round(height * 0.012)
-    heading_gap = round(height * 0.010)
-    block_gap = round(height * 0.007)
-    y = body_top
+    top_pad = round(height * 0.018)
+    heading_gap = round(height * 0.014)
+    block_gap = round(height * 0.010)
+    y = sections_top
 
     for index, (label, content) in enumerate(move.sections):
         row_top = y

@@ -1,0 +1,22 @@
+{
+  "name": "wh40k-card-render",
+  "private": true,
+  "type": "module",
+  "description": "Renders army rules, detachment rules, and enhancements from the Wahapedia export with a Vue 3 template.",
+  "scripts": {
+    "setup": "playwright install chromium",
+    "cards": "node build-cards.mjs",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "playwright": "^1.45.0",
+    "vite": "^6.4.6"
+  }
+}
