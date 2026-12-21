@@ -2,7 +2,7 @@
 
 Unofficial fan project: 4K Warhammer 40,000 11th Edition cards (stratagems, army rules, detachment rules, enhancements)
 and faction card backs, packaged as Tabletop Simulator (TTS) deck sheets hosted from this GitHub repo
-(`Kido-Thavas/wh40k-stratagem-cards`). Read `docs/HANDOFF.md` first for decisions, status and open questions.
+(`Kido-Thavas/wh40k-stratagem-cards`). Read `docs/project-context/README.md` first for current status, architecture, decisions, backlog and workflow. `docs/HANDOFF.md` is historical context and must be reconciled against current code before relying on it.
 
 ## Setup
 - Python 3.10+, `pip install -r requirements.txt` (pypdfium2, pillow, numpy).
