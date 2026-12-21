@@ -37,6 +37,10 @@ That builds all generated decks beneath one faction folder:
 Special Move Types—`decks/<faction>/special-moves/`.
 Editions: 11th Edition first, 10th Edition afterwards (see `docs/HANDOFF.md`).
 
+## Project context and contributing
+
+The living project guide is in [`docs/project-context/`](docs/project-context/README.md). Start there before planning features, removing code, changing workflows or handing work to another coding assistant. It includes verified status, architecture, accepted decisions, a prioritised backlog and testing/release rules.
+
 ## Quick start
 ```bash
 pip install -r requirements.txt
